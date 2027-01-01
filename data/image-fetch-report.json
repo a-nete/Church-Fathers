@@ -1,0 +1,66 @@
+{
+  "candidateCount": 91,
+  "added": 79,
+  "failures": [
+    {
+      "id": "emperor-leo-i",
+      "file": "Leo I Louvre Ma1012 n2.jpg",
+      "error": "License requires review: CC BY 2.5"
+    },
+    {
+      "id": "emperor-zeno",
+      "file": "Tremissis-Zeno-RIC 0914.jpg",
+      "error": "Attribution author unavailable"
+    },
+    {
+      "id": "emperor-basiliscus",
+      "file": "Solidus Basiliscus-RIC 1003.jpg",
+      "error": "Attribution author unavailable"
+    },
+    {
+      "id": "emperor-justin-i",
+      "file": "Tremissis-Justin I-sb0058.jpg",
+      "error": "License requires review: CC BY-SA 3.0"
+    },
+    {
+      "id": "emperor-maurice",
+      "file": "Solidus-Maurice Tiberius-sb0481.jpg",
+      "error": "Attribution author unavailable"
+    },
+    {
+      "id": "emperor-constans-ii",
+      "file": "Hexagram-Constans II and Constantine IV-sb0995.jpg",
+      "error": "Attribution author unavailable"
+    },
+    {
+      "id": "emperor-constantine-iv",
+      "file": "Constantine IV.jpeg",
+      "error": "Attribution author unavailable"
+    },
+    {
+      "id": "emperor-tiberius-iii",
+      "file": "Solidus-Tiberius III-sb1360.4.jpg",
+      "error": "Attribution author unavailable"
+    },
+    {
+      "id": "emperor-leo-iv",
+      "file": "Leo iv constantine vi coin.jpg",
+      "error": "License requires review: CC BY-SA 2.5"
+    },
+    {
+      "id": "emperor-constantine-vi",
+      "file": "Leo iv constantine vi coin.jpg",
+      "error": "License requires review: CC BY-SA 2.5"
+    },
+    {
+      "id": "emperor-theodosius-ii",
+      "file": "Theodosius II Louvre Ma1036.jpg",
+      "error": "License requires review: CC BY 2.5"
+    },
+    {
+      "id": "emperor-marcian",
+      "file": "Solidus Marcian RIC 0509.jpg",
+      "error": "Attribution author unavailable"
+    }
+  ]
+}
