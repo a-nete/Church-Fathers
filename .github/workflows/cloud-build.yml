@@ -1,0 +1,41 @@
+name: Build catalogue and map in cloud
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: church-map-catalogue
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Source licensed historical images
+        run: npm run images:fetch
+      - run: npm run build
+      - run: npm test
+      - name: Persist generated SQLite, catalogue, and new licensed assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/early-church.sqlite data/commons-images.json data/image-fetch-report.json src/data/catalogue.json public/images/people/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate historical catalogue and licensed image assets [skip ci]'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: early-church-map-100-787
+          path: |
+            dist/
+            data/early-church.sqlite
+            data/image-fetch-report.json

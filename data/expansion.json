@@ -1,0 +1,2988 @@
+[
+  {
+    "id": "constantinople-553",
+    "type": "council",
+    "name": "Second Council of Constantinople",
+    "dates": "553",
+    "start": 553,
+    "end": 553,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Ecumenical Council",
+    "councilLevel": "ecumenical",
+    "councilNumber": 5,
+    "tags": [
+      "Three Chapters",
+      "Christology",
+      "Chalcedon"
+    ],
+    "summary": "Justinian convened the fifth ecumenical council to address continuing disputes over Chalcedon.",
+    "keyFacts": [
+      "Condemned the Three Chapters: Theodore of Mopsuestia, specified writings of Theodoret, and the letter attributed to Ibas",
+      "Pope Vigilius initially resisted the proceedings and later accepted their outcome",
+      "The council sought to interpret Chalcedon in continuity with Cyril of Alexandria."
+    ],
+    "sourceIds": [
+      "c5",
+      "price5",
+      "tanner"
+    ],
+    "imageQuery": "Second Council of Constantinople",
+    "provenance": "expanded"
+  },
+  {
+    "id": "constantinople-680",
+    "type": "council",
+    "name": "Third Council of Constantinople",
+    "dates": "680–681",
+    "start": 680,
+    "end": 681,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Ecumenical Council",
+    "councilLevel": "ecumenical",
+    "councilNumber": 6,
+    "tags": [
+      "Christology",
+      "Monothelitism",
+      "Two wills"
+    ],
+    "summary": "The sixth ecumenical council rejected the doctrine of a single will in Christ and articulated the relation of his human and divine wills.",
+    "keyFacts": [
+      "Affirmed two natural wills and two natural operations in the one Christ",
+      "The council condemned several proponents of Monothelitism, including Sergius and Honorius",
+      "Constantine IV convened the council following exchanges with Rome."
+    ],
+    "sourceIds": [
+      "c6",
+      "tanner"
+    ],
+    "imageQuery": "Third Council of Constantinople",
+    "provenance": "expanded"
+  },
+  {
+    "id": "nicaea-787",
+    "type": "council",
+    "name": "Second Council of Nicaea",
+    "dates": "787",
+    "start": 787,
+    "end": 787,
+    "location": "Nicaea / İznik",
+    "lat": 40.4286,
+    "lng": 29.7211,
+    "region": "Bithynia",
+    "tradition": "Ecumenical Council",
+    "councilLevel": "ecumenical",
+    "councilNumber": 7,
+    "tags": [
+      "Icons",
+      "Iconoclasm",
+      "Incarnation",
+      "Tradition"
+    ],
+    "summary": "The seventh ecumenical council reversed the iconoclast council of Hieria and affirmed the veneration of sacred images.",
+    "keyFacts": [
+      "Distinguished the honour accorded to images from worship owed to God alone",
+      "Grounded images of Christ in the reality of the Incarnation",
+      "Convened under Irene and Constantine VI, presided over by Tarasius, with Roman legates present",
+      "Its definition did not permanently settle iconoclasm: the second period began in 815."
+    ],
+    "sourceIds": [
+      "c7",
+      "def7",
+      "price7",
+      "tanner",
+      "icon"
+    ],
+    "imageQuery": "Second Council of Nicaea",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-rome-484",
+    "type": "council",
+    "name": "Synod of Rome (484)",
+    "dates": "484",
+    "start": 484,
+    "end": 484,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Acacian schism",
+      "Chalcedon"
+    ],
+    "summary": "Pope Felix III's synod condemned Acacius of Constantinople after the Henotikon.",
+    "keyFacts": [
+      "The rupture in communion is known as the Acacian schism",
+      "The breach was healed in 519."
+    ],
+    "sourceIds": [
+      "meyendorff",
+      "cp"
+    ],
+    "imageQuery": "Synod of Rome (484)",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-dvin-506",
+    "type": "council",
+    "name": "First Council of Dvin",
+    "dates": "506",
+    "start": 506,
+    "end": 506,
+    "location": "Dvin",
+    "lat": 40.003,
+    "lng": 44.58,
+    "region": "Armenia",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Armenian Church",
+      "Christology"
+    ],
+    "summary": "Armenian bishops met at Dvin in the early sixth century amid disputes over the reception of Chalcedon.",
+    "keyFacts": [
+      "The precise implications for the reception of Chalcedon remain debated",
+      "Distinguish this meeting from the later councils of Dvin."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "First Council of Dvin",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-orleans-511",
+    "type": "council",
+    "name": "First Council of Orléans",
+    "dates": "511",
+    "start": 511,
+    "end": 511,
+    "location": "Orléans",
+    "lat": 47.902,
+    "lng": 1.909,
+    "region": "Gaul",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Frankish Church",
+      "Canon law"
+    ],
+    "summary": "A council of bishops convened under Clovis to address church discipline in the Frankish kingdom.",
+    "keyFacts": [
+      "Its canons address clergy, church property, and sanctuary",
+      "The meeting illustrates ecclesiastical life under early Merovingian kings."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "First Council of Orléans",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-orange-529",
+    "type": "council",
+    "name": "Second Council of Orange",
+    "dates": "529",
+    "start": 529,
+    "end": 529,
+    "location": "Orange",
+    "lat": 44.138,
+    "lng": 4.81,
+    "region": "Gaul",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Grace",
+      "Free will",
+      "Augustine"
+    ],
+    "summary": "A Gallic council under Caesarius of Arles treated the relation of divine grace to human initiative.",
+    "keyFacts": [
+      "Rejected the notion that the beginning of faith originates independently of grace",
+      "Its canons were confirmed by Pope Boniface II."
+    ],
+    "sourceIds": [
+      "brown",
+      "meyendorff"
+    ],
+    "imageQuery": "Second Council of Orange",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-constantinople-536",
+    "type": "council",
+    "name": "Synod of Constantinople (536)",
+    "dates": "536",
+    "start": 536,
+    "end": 536,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Chalcedon",
+      "Christology"
+    ],
+    "summary": "A synod presided over by Mennas condemned Anthimus, Severus and other opponents of Chalcedon.",
+    "keyFacts": [
+      "Part of Justinian's policy toward ecclesiastical division",
+      "The condemnation deepened the separation of rival ecclesiastical communities."
+    ],
+    "sourceIds": [
+      "meyendorff",
+      "cp"
+    ],
+    "imageQuery": "Synod of Constantinople (536)",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-toledo-589",
+    "type": "council",
+    "name": "Third Council of Toledo",
+    "dates": "589",
+    "start": 589,
+    "end": 589,
+    "location": "Toledo",
+    "lat": 39.862,
+    "lng": -4.027,
+    "region": "Hispania",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Visigothic Church",
+      "Trinity",
+      "Filioque"
+    ],
+    "summary": "The council marked the public adherence of King Reccared and the Visigothic kingdom to Nicene Christianity.",
+    "keyFacts": [
+      "Renounced Arian Christianity",
+      "A key stage in the Western reception of the Filioque, though later textual transmission deserves care."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Third Council of Toledo",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-toledo-633",
+    "type": "council",
+    "name": "Fourth Council of Toledo",
+    "dates": "633",
+    "start": 633,
+    "end": 633,
+    "location": "Toledo",
+    "lat": 39.862,
+    "lng": -4.027,
+    "region": "Hispania",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Visigothic Church",
+      "Canon law"
+    ],
+    "summary": "A major Iberian council presided over by Isidore of Seville.",
+    "keyFacts": [
+      "Promoted ecclesiastical and liturgical uniformity",
+      "Its canons addressed clergy and royal succession."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Fourth Council of Toledo",
+    "provenance": "expanded"
+  },
+  {
+    "id": "lateran-649",
+    "type": "council",
+    "name": "Lateran Synod (649)",
+    "dates": "649",
+    "start": 649,
+    "end": 649,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Monothelitism",
+      "Christology",
+      "Two wills"
+    ],
+    "summary": "Pope Martin I presided at a Roman synod rejecting Monothelitism and Monoenergism.",
+    "keyFacts": [
+      "Maximus the Confessor was closely associated with its theological programme",
+      "Rejected Heraclius's Ecthesis and Constans II's Typos",
+      "Not ordinarily numbered among the seven ecumenical councils."
+    ],
+    "sourceIds": [
+      "lateran",
+      "meyendorff"
+    ],
+    "imageQuery": "Lateran Synod (649)",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-whitby-664",
+    "type": "council",
+    "name": "Synod of Whitby",
+    "dates": "664",
+    "start": 664,
+    "end": 664,
+    "location": "Whitby",
+    "lat": 54.486,
+    "lng": -0.608,
+    "region": "Britain",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Easter",
+      "Britain",
+      "Liturgy"
+    ],
+    "summary": "Northumbrian clergy assembled at Hilda's monastery to settle disagreements over the calculation of Easter.",
+    "keyFacts": [
+      "King Oswiu accepted the Roman reckoning",
+      "Bede preserves the best-known account."
+    ],
+    "sourceIds": [
+      "bede",
+      "brown"
+    ],
+    "imageQuery": "Synod of Whitby",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-hatfield-680",
+    "type": "council",
+    "name": "Synod of Hatfield",
+    "dates": "680",
+    "start": 680,
+    "end": 680,
+    "location": "Hatfield (site uncertain; modern Hatfield representative)",
+    "lat": 51.76,
+    "lng": -0.22,
+    "region": "Britain",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Monothelitism",
+      "Britain",
+      "Christology"
+    ],
+    "summary": "Theodore of Canterbury presided over an English synod affirming the inherited Christological faith.",
+    "keyFacts": [
+      "Bede transmits its professions in Ecclesiastical History IV.17",
+      "The synod anticipated the sixth ecumenical council."
+    ],
+    "sourceIds": [
+      "bede"
+    ],
+    "imageQuery": "Synod of Hatfield",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-trullo-692",
+    "type": "council",
+    "name": "Quinisext Council (in Trullo)",
+    "dates": "691–692",
+    "start": 691,
+    "end": 692,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Canon law",
+      "Liturgy",
+      "East–West relations"
+    ],
+    "summary": "Justinian II convened a council principally concerned with ecclesiastical discipline.",
+    "keyFacts": [
+      "The Eastern Orthodox tradition receives its 102 canons as supplementing the fifth and sixth councils",
+      "Roman reception was qualified and disputed",
+      "Not a separately numbered ecumenical council."
+    ],
+    "sourceIds": [
+      "councils",
+      "louth"
+    ],
+    "imageQuery": "Quinisext Council (in Trullo)",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-hieria-754",
+    "type": "council",
+    "name": "Council of Hieria",
+    "dates": "754",
+    "start": 754,
+    "end": 754,
+    "location": "Hieria (Asian shore of the Bosphorus, approximate)",
+    "lat": 40.98,
+    "lng": 29.03,
+    "region": "Bithynia",
+    "tradition": "Disputed council",
+    "councilLevel": "regional",
+    "tags": [
+      "Iconoclasm",
+      "Icons",
+      "Christology"
+    ],
+    "summary": "Constantine V convened an iconoclast assembly which rejected the religious veneration of images.",
+    "keyFacts": [
+      "Claimed ecumenical authority, but its status was repudiated at Nicaea II",
+      "Its decree is preserved through refutation in the acts of Nicaea II",
+      "Hieria was an imperial palace on the Asian shore of the Bosphorus."
+    ],
+    "sourceIds": [
+      "c7",
+      "price7",
+      "icon"
+    ],
+    "imageQuery": "Council of Hieria",
+    "provenance": "expanded"
+  },
+  {
+    "id": "council-rome-731",
+    "type": "council",
+    "name": "Roman Synod (731)",
+    "dates": "731",
+    "start": 731,
+    "end": 731,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Regional council",
+    "councilLevel": "regional",
+    "tags": [
+      "Iconoclasm",
+      "Icons",
+      "Papacy"
+    ],
+    "summary": "Gregory III's Roman synod condemned the destruction of sacred images.",
+    "keyFacts": [
+      "Represents Roman resistance to imperial iconoclast policy",
+      "Precedes the assembly at Hieria by more than two decades."
+    ],
+    "sourceIds": [
+      "c7",
+      "louth"
+    ],
+    "imageQuery": "Roman Synod (731)",
+    "provenance": "expanded"
+  },
+  {
+    "id": "narsai",
+    "type": "father",
+    "name": "Narsai",
+    "dates": "c. 399–c. 500",
+    "start": 450,
+    "end": 500,
+    "location": "Nisibis / Nusaybin",
+    "lat": 37.075,
+    "lng": 41.218,
+    "region": "Upper Mesopotamia",
+    "tradition": "Church of the East / Syriac",
+    "tags": [
+      "Christology",
+      "Syriac",
+      "Exegesis"
+    ],
+    "summary": "A poet, exegete and school leader whose verse homilies shaped the East Syriac theological tradition.",
+    "keyFacts": [
+      "Associated with the school of Nisibis",
+      "His metrical homilies address Scripture, Christology and liturgy."
+    ],
+    "sourceIds": [
+      "narsai",
+      "syriac",
+      "brock"
+    ],
+    "imageQuery": "Narsai",
+    "provenance": "expanded"
+  },
+  {
+    "id": "jacob-serugh",
+    "type": "father",
+    "name": "Jacob of Serugh",
+    "dates": "c. 451–521",
+    "start": 480,
+    "end": 521,
+    "location": "Batnan of Serugh / Suruç",
+    "lat": 36.975,
+    "lng": 38.425,
+    "region": "Upper Mesopotamia",
+    "tradition": "Syriac / non-Chalcedonian",
+    "tags": [
+      "Syriac",
+      "Poetry",
+      "Mariology"
+    ],
+    "summary": "A Syriac poet and bishop whose extensive metrical homilies expound Scripture and the mysteries of the faith.",
+    "keyFacts": [
+      "Became bishop of Batnan late in life",
+      "His homilies are especially valuable for Syriac biblical and Marian theology."
+    ],
+    "sourceIds": [
+      "jacob",
+      "syriac",
+      "brock"
+    ],
+    "imageQuery": "Jacob of Serugh",
+    "provenance": "expanded"
+  },
+  {
+    "id": "philoxenus-mabbug",
+    "type": "father",
+    "name": "Philoxenus of Mabbug",
+    "dates": "c. 440–523",
+    "start": 485,
+    "end": 523,
+    "location": "Mabbug / Manbij",
+    "lat": 36.528,
+    "lng": 37.954,
+    "region": "Syria",
+    "tradition": "Syriac / non-Chalcedonian",
+    "tags": [
+      "Christology",
+      "Syriac",
+      "Asceticism"
+    ],
+    "summary": "Bishop of Mabbug, a leading non-Chalcedonian theologian and ascetical writer.",
+    "keyFacts": [
+      "Associated with a new Syriac biblical translation",
+      "His discourses integrate doctrine and spiritual formation."
+    ],
+    "sourceIds": [
+      "syriac",
+      "brock",
+      "meyendorff"
+    ],
+    "imageQuery": "Philoxenus of Mabbug",
+    "provenance": "expanded"
+  },
+  {
+    "id": "severus-antioch",
+    "type": "father",
+    "name": "Severus of Antioch",
+    "dates": "c. 465–538",
+    "start": 500,
+    "end": 538,
+    "location": "Antioch",
+    "lat": 36.202,
+    "lng": 36.161,
+    "region": "Syria",
+    "tradition": "Greek / non-Chalcedonian",
+    "tags": [
+      "Christology",
+      "Chalcedon",
+      "Miaphysite tradition"
+    ],
+    "summary": "Patriarch of Antioch and influential defender of Cyrilline Christology outside the Chalcedonian communion.",
+    "keyFacts": [
+      "Patriarch 512–518",
+      "Much of his Greek work is preserved in Syriac translation",
+      "He distinguished his position from Eutychian teaching."
+    ],
+    "sourceIds": [
+      "severus",
+      "ant",
+      "meyendorff"
+    ],
+    "imageQuery": "Severus of Antioch",
+    "provenance": "expanded"
+  },
+  {
+    "id": "dioscorus-alexandria",
+    "type": "father",
+    "name": "Dioscorus of Alexandria",
+    "dates": "d. 454",
+    "start": 444,
+    "end": 454,
+    "location": "Alexandria",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "region": "Egypt",
+    "tradition": "Greek / non-Chalcedonian",
+    "tags": [
+      "Chalcedon",
+      "Christology"
+    ],
+    "summary": "Patriarch of Alexandria deposed at Chalcedon, remembered as a saint in Oriental Orthodox traditions.",
+    "keyFacts": [
+      "Presided at the contested Council of Ephesus in 449",
+      "Exiled after Chalcedon and died in 454."
+    ],
+    "sourceIds": [
+      "alex",
+      "meyendorff"
+    ],
+    "imageQuery": "Dioscorus of Alexandria",
+    "provenance": "expanded"
+  },
+  {
+    "id": "timothy-aelurus",
+    "type": "father",
+    "name": "Timothy II Aelurus",
+    "dates": "d. 477",
+    "start": 457,
+    "end": 477,
+    "location": "Alexandria",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "region": "Egypt",
+    "tradition": "Greek / non-Chalcedonian",
+    "tags": [
+      "Christology",
+      "Chalcedon"
+    ],
+    "summary": "Non-Chalcedonian patriarch of Alexandria who challenged the Chalcedonian settlement.",
+    "keyFacts": [
+      "His career includes periods of exile and restoration",
+      "His polemical writings survive in translation."
+    ],
+    "sourceIds": [
+      "alex",
+      "meyendorff"
+    ],
+    "imageQuery": "Timothy II Aelurus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "jacob-baradaeus",
+    "type": "father",
+    "name": "Jacob Baradaeus",
+    "dates": "c. 500–578",
+    "start": 542,
+    "end": 578,
+    "location": "Edessa / Şanlıurfa",
+    "lat": 37.16,
+    "lng": 38.79,
+    "region": "Upper Mesopotamia",
+    "tradition": "Syriac Orthodox",
+    "tags": [
+      "Ecclesiology",
+      "Syriac",
+      "Bishops"
+    ],
+    "summary": "Bishop whose ordinations sustained non-Chalcedonian ecclesiastical networks in the sixth-century East.",
+    "keyFacts": [
+      "Consecrated numerous clergy despite imperial pressure",
+      "His work helped consolidate the Syriac Orthodox hierarchy."
+    ],
+    "sourceIds": [
+      "brock",
+      "meyendorff"
+    ],
+    "imageQuery": "Jacob Baradaeus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "john-ephesus",
+    "type": "father",
+    "name": "John of Ephesus",
+    "dates": "c. 507–c. 588",
+    "start": 540,
+    "end": 588,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Syriac / non-Chalcedonian",
+    "tags": [
+      "Church history",
+      "Syriac",
+      "Mission"
+    ],
+    "summary": "Bishop and Syriac historian with close knowledge of Justinian's reign and its aftermath.",
+    "keyFacts": [
+      "Wrote an Ecclesiastical History and Lives of the Eastern Saints",
+      "His accounts preserve non-Chalcedonian experiences of imperial policy."
+    ],
+    "sourceIds": [
+      "brock",
+      "meyendorff"
+    ],
+    "imageQuery": "John of Ephesus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "pseudo-dionysius",
+    "type": "father",
+    "name": "Pseudo-Dionysius the Areopagite",
+    "dates": "fl. c. 500",
+    "start": 480,
+    "end": 530,
+    "location": "Antioch",
+    "lat": 36.202,
+    "lng": 36.161,
+    "region": "Syria",
+    "tradition": "Greek (provenance uncertain)",
+    "tags": [
+      "Mystical theology",
+      "Hierarchy",
+      "Apophatic theology"
+    ],
+    "summary": "An anonymous late antique Christian author writing under the name of Dionysius the Areopagite.",
+    "keyFacts": [
+      "The corpus includes Divine Names and Mystical Theology",
+      "Its precise origin is uncertain: Syria is a scholarly hypothesis, not a documented residence",
+      "Highly influential in Byzantine and Latin theology."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "Pseudo-Dionysius the Areopagite",
+    "provenance": "expanded"
+  },
+  {
+    "id": "roman-melodist",
+    "type": "father",
+    "name": "Romanos the Melodist",
+    "dates": "c. 490–c. 560",
+    "start": 515,
+    "end": 560,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "tags": [
+      "Hymnography",
+      "Poetry",
+      "Liturgy"
+    ],
+    "summary": "A Constantinopolitan hymnographer associated with the development of the kontakion.",
+    "keyFacts": [
+      "His works dramatize biblical narratives and liturgical feasts",
+      "Tradition associates him with Beirut before Constantinople."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "Romanos the Melodist",
+    "provenance": "expanded"
+  },
+  {
+    "id": "leontius-byzantium",
+    "type": "father",
+    "name": "Leontius of Byzantium",
+    "dates": "fl. sixth century",
+    "start": 530,
+    "end": 545,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "tags": [
+      "Christology",
+      "Chalcedon"
+    ],
+    "summary": "A sixth-century theologian associated with the philosophical defence of Chalcedonian Christology.",
+    "keyFacts": [
+      "The identity and corpus of the various authors called Leontius require scholarly care",
+      "Associated with discussion of nature and hypostasis."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "Leontius of Byzantium",
+    "provenance": "expanded"
+  },
+  {
+    "id": "caesarius-arles",
+    "type": "father",
+    "name": "Caesarius of Arles",
+    "dates": "c. 470–542",
+    "start": 502,
+    "end": 542,
+    "location": "Arles",
+    "lat": 43.677,
+    "lng": 4.63,
+    "region": "Gaul",
+    "tradition": "Latin",
+    "tags": [
+      "Grace",
+      "Preaching",
+      "Monasticism"
+    ],
+    "summary": "Bishop of Arles whose sermons, monastic rules and council activity shaped Gallic Christianity.",
+    "keyFacts": [
+      "Presided at the Second Council of Orange",
+      "His rule for women is an important witness to female monastic organization."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Caesarius of Arles",
+    "provenance": "expanded"
+  },
+  {
+    "id": "benedict-nursia",
+    "type": "father",
+    "name": "Benedict of Nursia",
+    "dates": "c. 480–c. 547",
+    "start": 520,
+    "end": 547,
+    "location": "Monte Cassino",
+    "lat": 41.49,
+    "lng": 13.813,
+    "region": "Italy",
+    "tradition": "Latin / Monastic",
+    "tags": [
+      "Monasticism",
+      "Rule",
+      "Prayer"
+    ],
+    "summary": "Associated with the foundation of Monte Cassino and a rule that became foundational for Western monasticism.",
+    "keyFacts": [
+      "The Rule balances communal prayer, work and obedience",
+      "Gregory the Great's Dialogues are an important source for his life."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Benedict of Nursia",
+    "provenance": "expanded"
+  },
+  {
+    "id": "cassiodorus",
+    "type": "father",
+    "name": "Cassiodorus",
+    "dates": "c. 485–c. 580",
+    "start": 540,
+    "end": 580,
+    "location": "Vivarium (near Squillace, approximate)",
+    "lat": 38.78,
+    "lng": 16.57,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Exegesis",
+      "Education",
+      "Manuscripts"
+    ],
+    "summary": "Roman official and Christian scholar who fostered the study and preservation of sacred and secular learning.",
+    "keyFacts": [
+      "Founded the Vivarium monastery in southern Italy after his public career",
+      "His Institutiones guided monastic study and copying."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Cassiodorus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "gregory-great",
+    "type": "father",
+    "name": "Gregory the Great",
+    "dates": "c. 540–604",
+    "start": 590,
+    "end": 604,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Papacy",
+      "Pastoral theology",
+      "Mission"
+    ],
+    "summary": "Pope whose pastoral writings, letters and missions shaped the Western Church.",
+    "keyFacts": [
+      "Wrote the Pastoral Rule and Moralia in Job",
+      "Sent Augustine's mission to the English",
+      "His letters illuminate ecclesiastical relations with Constantinople."
+    ],
+    "sourceIds": [
+      "brown",
+      "meyendorff"
+    ],
+    "imageQuery": "Gregory the Great",
+    "provenance": "expanded"
+  },
+  {
+    "id": "gregory-tours",
+    "type": "father",
+    "name": "Gregory of Tours",
+    "dates": "538–594",
+    "start": 573,
+    "end": 594,
+    "location": "Tours",
+    "lat": 47.394,
+    "lng": 0.684,
+    "region": "Gaul",
+    "tradition": "Latin",
+    "tags": [
+      "Church history",
+      "Gaul",
+      "Hagiography"
+    ],
+    "summary": "Bishop and historian of the Merovingian kingdoms.",
+    "keyFacts": [
+      "His Histories provide a major source for Frankish ecclesiastical and political life",
+      "His hagiographical works document cults of saints and miracles."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Gregory of Tours",
+    "provenance": "expanded"
+  },
+  {
+    "id": "columba-iona",
+    "type": "father",
+    "name": "Columba of Iona",
+    "dates": "c. 521–597",
+    "start": 563,
+    "end": 597,
+    "location": "Iona",
+    "lat": 56.334,
+    "lng": -6.393,
+    "region": "Britain",
+    "tradition": "Irish / Latin",
+    "tags": [
+      "Monasticism",
+      "Mission",
+      "Britain"
+    ],
+    "summary": "Irish monk associated with the foundation of Iona and Christian networks in northern Britain.",
+    "keyFacts": [
+      "Iona became a major monastic and missionary centre",
+      "Adomnán's Life is a major later source."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Columba of Iona",
+    "provenance": "expanded"
+  },
+  {
+    "id": "columbanus",
+    "type": "father",
+    "name": "Columbanus",
+    "dates": "c. 543–615",
+    "start": 590,
+    "end": 615,
+    "location": "Bobbio",
+    "lat": 44.77,
+    "lng": 9.385,
+    "region": "Italy",
+    "tradition": "Irish / Latin",
+    "tags": [
+      "Monasticism",
+      "Mission",
+      "Penance"
+    ],
+    "summary": "Irish monk who established monasteries on the Continent, including Luxeuil and Bobbio.",
+    "keyFacts": [
+      "His rules and letters illuminate ascetic discipline and ecclesiastical disagreement",
+      "His foundations linked Ireland, Gaul and Italy."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Columbanus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "augustine-canterbury",
+    "type": "father",
+    "name": "Augustine of Canterbury",
+    "dates": "d. c. 604",
+    "start": 597,
+    "end": 604,
+    "location": "Canterbury",
+    "lat": 51.2798,
+    "lng": 1.083,
+    "region": "Britain",
+    "tradition": "Latin",
+    "tags": [
+      "Mission",
+      "Britain",
+      "Bishops"
+    ],
+    "summary": "Leader of the mission sent by Gregory the Great to the kingdom of Kent.",
+    "keyFacts": [
+      "Arrived in 597",
+      "Established the episcopal centre at Canterbury."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Augustine of Canterbury",
+    "provenance": "expanded"
+  },
+  {
+    "id": "isidore-seville",
+    "type": "father",
+    "name": "Isidore of Seville",
+    "dates": "c. 560–636",
+    "start": 600,
+    "end": 636,
+    "location": "Seville",
+    "lat": 37.389,
+    "lng": -5.984,
+    "region": "Hispania",
+    "tradition": "Latin",
+    "tags": [
+      "Education",
+      "Trinity",
+      "Visigothic Church"
+    ],
+    "summary": "Bishop and compiler whose works transmitted classical and Christian learning to the medieval West.",
+    "keyFacts": [
+      "His Etymologies is an encyclopedic work",
+      "Presided over the Fourth Council of Toledo in 633."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Isidore of Seville",
+    "provenance": "expanded"
+  },
+  {
+    "id": "john-climacus",
+    "type": "father",
+    "name": "John Climacus",
+    "dates": "dates debated, sixth–seventh century",
+    "start": 600,
+    "end": 650,
+    "location": "Mount Sinai / St Catherine",
+    "lat": 28.556,
+    "lng": 33.975,
+    "region": "Sinai",
+    "tradition": "Greek / Monastic",
+    "tags": [
+      "Asceticism",
+      "Monasticism",
+      "Prayer"
+    ],
+    "summary": "Author of the Ladder of Divine Ascent, a foundational work of Eastern monastic spirituality.",
+    "keyFacts": [
+      "Associated with the monastery at Sinai",
+      "The Ladder describes spiritual formation through a sequence of steps",
+      "Dates of his life remain uncertain."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "John Climacus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "dorotheus-gaza",
+    "type": "father",
+    "name": "Dorotheus of Gaza",
+    "dates": "fl. sixth century",
+    "start": 540,
+    "end": 580,
+    "location": "Gaza",
+    "lat": 31.502,
+    "lng": 34.467,
+    "region": "Palestine",
+    "tradition": "Greek / Monastic",
+    "tags": [
+      "Asceticism",
+      "Monasticism",
+      "Gaza"
+    ],
+    "summary": "Monastic teacher whose discourses emphasize humility, obedience and self-knowledge.",
+    "keyFacts": [
+      "Associated with the Gaza monastic tradition and Barsanuphius and John",
+      "His Instructions became influential in Eastern monastic practice."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "Dorotheus of Gaza",
+    "provenance": "expanded"
+  },
+  {
+    "id": "barsanuphius-gaza",
+    "type": "father",
+    "name": "Barsanuphius of Gaza",
+    "dates": "fl. sixth century",
+    "start": 520,
+    "end": 550,
+    "location": "Gaza",
+    "lat": 31.502,
+    "lng": 34.467,
+    "region": "Palestine",
+    "tradition": "Greek / Monastic",
+    "tags": [
+      "Spiritual direction",
+      "Monasticism"
+    ],
+    "summary": "A recluse associated with the monastery of Seridus near Gaza.",
+    "keyFacts": [
+      "His replies, transmitted with those of John the Prophet, illuminate spiritual direction",
+      "Correspondence links monastic discipline and daily life."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "Barsanuphius of Gaza",
+    "provenance": "expanded"
+  },
+  {
+    "id": "sophronius-jerusalem",
+    "type": "father",
+    "name": "Sophronius of Jerusalem",
+    "dates": "c. 560–638",
+    "start": 633,
+    "end": 638,
+    "location": "Jerusalem",
+    "lat": 31.778,
+    "lng": 35.235,
+    "region": "Palestine",
+    "tradition": "Greek",
+    "tags": [
+      "Monothelitism",
+      "Christology",
+      "Jerusalem"
+    ],
+    "summary": "Patriarch of Jerusalem who resisted attempts to settle Christological divisions through a single operation in Christ.",
+    "keyFacts": [
+      "His synodical letter defended two natural operations",
+      "His patriarchate coincided with the surrender of Jerusalem to Arab rule."
+    ],
+    "sourceIds": [
+      "jlem",
+      "meyendorff",
+      "c6"
+    ],
+    "imageQuery": "Sophronius of Jerusalem",
+    "provenance": "expanded"
+  },
+  {
+    "id": "maximus-confessor",
+    "type": "father",
+    "name": "Maximus the Confessor",
+    "dates": "c. 580–662",
+    "start": 630,
+    "end": 662,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek / Chalcedonian",
+    "tags": [
+      "Christology",
+      "Two wills",
+      "Monothelitism",
+      "Asceticism"
+    ],
+    "summary": "Monk and theologian who defended Christ's full humanity through the confession of two natural wills and operations.",
+    "keyFacts": [
+      "Worked in North Africa and Rome as well as the Byzantine East",
+      "Associated with the Lateran Synod of 649",
+      "Died in exile in Lazica after condemnation by imperial authorities."
+    ],
+    "sourceIds": [
+      "lateran",
+      "c6",
+      "meyendorff"
+    ],
+    "imageQuery": "Maximus the Confessor",
+    "provenance": "expanded"
+  },
+  {
+    "id": "martin-i",
+    "type": "father",
+    "name": "Pope Martin I",
+    "dates": "d. 655",
+    "start": 649,
+    "end": 655,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Monothelitism",
+      "Papacy",
+      "Confessors"
+    ],
+    "summary": "Pope who presided at the Lateran Synod and resisted imperial religious policy.",
+    "keyFacts": [
+      "Arrested and removed to Constantinople",
+      "Died in exile at Cherson",
+      "Venerated as a martyr in Catholic and Orthodox traditions."
+    ],
+    "sourceIds": [
+      "lateran",
+      "meyendorff"
+    ],
+    "imageQuery": "Pope Martin I",
+    "provenance": "expanded",
+    "isMartyr": true,
+    "martyrNote": "Venerated as a martyr; the location marks the principal ecclesiastical association rather than the place of death."
+  },
+  {
+    "id": "agatho",
+    "type": "father",
+    "name": "Pope Agatho",
+    "dates": "d. 681",
+    "start": 678,
+    "end": 681,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Two wills",
+      "Christology",
+      "Papacy"
+    ],
+    "summary": "Pope whose letter of faith was received at the sixth ecumenical council.",
+    "keyFacts": [
+      "His representatives participated at Constantinople III",
+      "The letter affirmed Christ's two natural wills and operations."
+    ],
+    "sourceIds": [
+      "c6"
+    ],
+    "imageQuery": "Pope Agatho",
+    "provenance": "expanded"
+  },
+  {
+    "id": "sergius-constantinople",
+    "type": "teacher",
+    "name": "Sergius I of Constantinople",
+    "dates": "d. 638",
+    "start": 610,
+    "end": 638,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek / imperial church",
+    "tags": [
+      "Monoenergism",
+      "Monothelitism",
+      "Christology"
+    ],
+    "summary": "Patriarch who worked with Heraclius on formulas intended to reconcile communities divided over Christology.",
+    "keyFacts": [
+      "Promoted the use of a single operation and later a single will in Christ",
+      "Posthumously condemned at Constantinople III."
+    ],
+    "sourceIds": [
+      "c6",
+      "cp",
+      "meyendorff"
+    ],
+    "imageQuery": "Sergius I of Constantinople",
+    "provenance": "expanded"
+  },
+  {
+    "id": "cyrus-alexandria",
+    "type": "teacher",
+    "name": "Cyrus of Alexandria",
+    "dates": "d. 642",
+    "start": 631,
+    "end": 642,
+    "location": "Alexandria",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "region": "Egypt",
+    "tradition": "Greek / imperial church",
+    "tags": [
+      "Monoenergism",
+      "Christology"
+    ],
+    "summary": "Patriarch associated with Heraclius's attempt to reunite divided Egyptian Christians.",
+    "keyFacts": [
+      "The Pact of Union of 633 employed language of one operation",
+      "Posthumously condemned at the sixth ecumenical council."
+    ],
+    "sourceIds": [
+      "alex",
+      "c6",
+      "meyendorff"
+    ],
+    "imageQuery": "Cyrus of Alexandria",
+    "provenance": "expanded"
+  },
+  {
+    "id": "honorius-i",
+    "type": "teacher",
+    "name": "Pope Honorius I",
+    "dates": "d. 638",
+    "start": 625,
+    "end": 638,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Monothelitism",
+      "Papacy",
+      "Christology"
+    ],
+    "summary": "Pope whose correspondence with Sergius became controversial during the debates over Christ's wills.",
+    "keyFacts": [
+      "Urged avoidance of disputed terminology about operations",
+      "Posthumously condemned at Constantinople III",
+      "Later theological assessment of his letters and responsibility differs between traditions."
+    ],
+    "sourceIds": [
+      "c6",
+      "meyendorff"
+    ],
+    "imageQuery": "Pope Honorius I",
+    "provenance": "expanded"
+  },
+  {
+    "id": "babai-great",
+    "type": "father",
+    "name": "Babai the Great",
+    "dates": "c. 551–628",
+    "start": 590,
+    "end": 628,
+    "location": "Nisibis / Nusaybin",
+    "lat": 37.075,
+    "lng": 41.218,
+    "region": "Upper Mesopotamia",
+    "tradition": "Church of the East / Syriac",
+    "tags": [
+      "Christology",
+      "Monasticism",
+      "Syriac"
+    ],
+    "summary": "East Syriac monk and theologian whose writings systematized the Christological vocabulary of the Church of the East.",
+    "keyFacts": [
+      "His Book of Union is a principal theological work",
+      "He defended the distinction of Christ's two qnome within one parsopa, terms requiring interpretation in their Syriac context."
+    ],
+    "sourceIds": [
+      "syriac",
+      "brock"
+    ],
+    "imageQuery": "Babai the Great",
+    "provenance": "expanded"
+  },
+  {
+    "id": "isaac-nineveh",
+    "type": "father",
+    "name": "Isaac of Nineveh",
+    "dates": "fl. seventh century",
+    "start": 660,
+    "end": 700,
+    "location": "Nineveh / Mosul",
+    "lat": 36.36,
+    "lng": 43.15,
+    "region": "Mesopotamia",
+    "tradition": "Church of the East / Syriac",
+    "tags": [
+      "Prayer",
+      "Asceticism",
+      "Syriac"
+    ],
+    "summary": "East Syriac ascetical writer briefly associated with the episcopal see of Nineveh.",
+    "keyFacts": [
+      "His spiritual discourses are widely read in several Christian traditions",
+      "They emphasize divine mercy, prayer and inner transformation."
+    ],
+    "sourceIds": [
+      "brock",
+      "syriac"
+    ],
+    "imageQuery": "Isaac of Nineveh",
+    "provenance": "expanded"
+  },
+  {
+    "id": "jacob-edessa",
+    "type": "father",
+    "name": "Jacob of Edessa",
+    "dates": "c. 633–708",
+    "start": 684,
+    "end": 708,
+    "location": "Edessa / Şanlıurfa",
+    "lat": 37.16,
+    "lng": 38.79,
+    "region": "Upper Mesopotamia",
+    "tradition": "Syriac Orthodox",
+    "tags": [
+      "Syriac",
+      "Exegesis",
+      "Canon law"
+    ],
+    "summary": "Bishop, scholar and translator whose writings shaped the Syriac Orthodox intellectual tradition.",
+    "keyFacts": [
+      "Revised biblical texts and wrote on grammar, canon law and theology",
+      "His literary work reflects the transition to Islamic rule."
+    ],
+    "sourceIds": [
+      "brock",
+      "syriac",
+      "louth"
+    ],
+    "imageQuery": "Jacob of Edessa",
+    "provenance": "expanded"
+  },
+  {
+    "id": "germanus-constantinople",
+    "type": "father",
+    "name": "Germanus I of Constantinople",
+    "dates": "c. 650–c. 733",
+    "start": 715,
+    "end": 730,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "tags": [
+      "Icons",
+      "Iconoclasm",
+      "Mariology"
+    ],
+    "summary": "Patriarch who resisted early imperial iconoclasm.",
+    "keyFacts": [
+      "Left the patriarchal see in 730",
+      "His writings and letters contributed to the theology of images and Marian feast days."
+    ],
+    "sourceIds": [
+      "cp",
+      "c7",
+      "louth"
+    ],
+    "imageQuery": "Germanus I of Constantinople",
+    "provenance": "expanded"
+  },
+  {
+    "id": "john-damascus",
+    "type": "father",
+    "name": "John of Damascus",
+    "dates": "c. 675–c. 749",
+    "start": 710,
+    "end": 749,
+    "location": "Mar Saba",
+    "lat": 31.7045,
+    "lng": 35.331,
+    "region": "Judaean Desert",
+    "tradition": "Greek / Melkite",
+    "tags": [
+      "Icons",
+      "Iconoclasm",
+      "Systematic theology",
+      "Incarnation"
+    ],
+    "summary": "Christian theologian in the Islamic-ruled East whose defence of images became central to iconophile theology.",
+    "keyFacts": [
+      "His Fountain of Knowledge includes the Exposition of the Orthodox Faith",
+      "His three treatises defend religious images on incarnational grounds",
+      "The council of Hieria condemned him and Nicaea II honoured his memory."
+    ],
+    "sourceIds": [
+      "c7",
+      "price7",
+      "louth"
+    ],
+    "imageQuery": "John of Damascus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "andrew-crete",
+    "type": "father",
+    "name": "Andrew of Crete",
+    "dates": "c. 660–c. 740",
+    "start": 690,
+    "end": 740,
+    "location": "Gortyn, Crete (approximate episcopal centre)",
+    "lat": 35.06,
+    "lng": 24.95,
+    "region": "Crete",
+    "tradition": "Greek",
+    "tags": [
+      "Hymnography",
+      "Liturgy",
+      "Penitence"
+    ],
+    "summary": "Hymnographer and later archbishop of Crete who received monastic formation in Jerusalem.",
+    "keyFacts": [
+      "Associated with the Great Canon of repentance",
+      "Important for Byzantine liturgical poetry."
+    ],
+    "sourceIds": [
+      "louth"
+    ],
+    "imageQuery": "Andrew of Crete",
+    "provenance": "expanded"
+  },
+  {
+    "id": "cosmas-maiuma",
+    "type": "father",
+    "name": "Cosmas of Maiuma",
+    "dates": "fl. eighth century",
+    "start": 730,
+    "end": 760,
+    "location": "Gaza",
+    "lat": 31.502,
+    "lng": 34.467,
+    "region": "Palestine",
+    "tradition": "Greek",
+    "tags": [
+      "Hymnography",
+      "Liturgy"
+    ],
+    "summary": "Bishop of Maiuma and hymnographer associated with the Palestinian liturgical tradition.",
+    "keyFacts": [
+      "Remembered alongside John of Damascus in Byzantine hymnography",
+      "Dates and attribution of hymns are not always secure."
+    ],
+    "sourceIds": [
+      "louth"
+    ],
+    "imageQuery": "Cosmas of Maiuma",
+    "provenance": "expanded"
+  },
+  {
+    "id": "tarasius-constantinople",
+    "type": "father",
+    "name": "Tarasius of Constantinople",
+    "dates": "c. 730–806",
+    "start": 784,
+    "end": 806,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "tags": [
+      "Icons",
+      "Iconoclasm",
+      "Nicaea II"
+    ],
+    "summary": "Patriarch who presided over the Second Council of Nicaea.",
+    "keyFacts": [
+      "Elevated to the patriarchal see in 784",
+      "Directed proceedings restoring the veneration of sacred images",
+      "His later life extends beyond the map's cutoff."
+    ],
+    "sourceIds": [
+      "c7",
+      "price7",
+      "cp"
+    ],
+    "imageQuery": "Tarasius of Constantinople",
+    "provenance": "expanded"
+  },
+  {
+    "id": "hadrian-i",
+    "type": "father",
+    "name": "Pope Hadrian I",
+    "dates": "d. 795",
+    "start": 772,
+    "end": 795,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Icons",
+      "Papacy",
+      "Nicaea II"
+    ],
+    "summary": "Pope whose legates participated at Nicaea II in 787.",
+    "keyFacts": [
+      "His letters were read at the council",
+      "His pontificate continued beyond 787",
+      "Relations with the Frankish court complicated Western reception of the council."
+    ],
+    "sourceIds": [
+      "c7",
+      "price7",
+      "louth"
+    ],
+    "imageQuery": "Pope Hadrian I",
+    "provenance": "expanded"
+  },
+  {
+    "id": "theodore-canterbury",
+    "type": "father",
+    "name": "Theodore of Canterbury",
+    "dates": "602–690",
+    "start": 668,
+    "end": 690,
+    "location": "Canterbury",
+    "lat": 51.2798,
+    "lng": 1.083,
+    "region": "Britain",
+    "tradition": "Greek / Latin",
+    "tags": [
+      "Britain",
+      "Canon law",
+      "Education"
+    ],
+    "summary": "Greek-born archbishop who reorganized the English Church and presided at several synods.",
+    "keyFacts": [
+      "Held the see from 668",
+      "His synod at Hatfield affirmed the inherited Christological tradition."
+    ],
+    "sourceIds": [
+      "bede",
+      "brown"
+    ],
+    "imageQuery": "Theodore of Canterbury",
+    "provenance": "expanded"
+  },
+  {
+    "id": "hilda-whitby",
+    "type": "father",
+    "name": "Hilda of Whitby",
+    "dates": "614–680",
+    "start": 657,
+    "end": 680,
+    "location": "Whitby",
+    "lat": 54.486,
+    "lng": -0.608,
+    "region": "Britain",
+    "tradition": "Anglo-Saxon / Monastic",
+    "tags": [
+      "Women",
+      "Monasticism",
+      "Britain"
+    ],
+    "summary": "Abbess of the double monastery at Whitby and a major figure in Northumbrian Christianity.",
+    "keyFacts": [
+      "Whitby hosted the synod of 664",
+      "Bede describes her influence on religious formation and clergy."
+    ],
+    "sourceIds": [
+      "bede",
+      "brown"
+    ],
+    "imageQuery": "Hilda of Whitby",
+    "provenance": "expanded"
+  },
+  {
+    "id": "bede",
+    "type": "father",
+    "name": "Bede the Venerable",
+    "dates": "c. 673–735",
+    "start": 702,
+    "end": 735,
+    "location": "Jarrow",
+    "lat": 54.98,
+    "lng": -1.48,
+    "region": "Northumbria",
+    "tradition": "Latin",
+    "tags": [
+      "Church history",
+      "Exegesis",
+      "Britain"
+    ],
+    "summary": "Northumbrian monk, biblical exegete and historian based at Wearmouth–Jarrow.",
+    "keyFacts": [
+      "Completed the Ecclesiastical History in 731",
+      "His writings address chronology, Scripture and ecclesiastical tradition."
+    ],
+    "sourceIds": [
+      "bede",
+      "brown"
+    ],
+    "imageQuery": "Bede the Venerable",
+    "provenance": "expanded"
+  },
+  {
+    "id": "boniface",
+    "type": "father",
+    "name": "Boniface",
+    "dates": "c. 675–754",
+    "start": 716,
+    "end": 754,
+    "location": "Fulda",
+    "lat": 50.55,
+    "lng": 9.677,
+    "region": "Germania",
+    "tradition": "Latin",
+    "tags": [
+      "Mission",
+      "Martyrdom",
+      "Germania"
+    ],
+    "summary": "Anglo-Saxon missionary bishop who promoted Frankish ecclesiastical reform and Christianity east of the Rhine.",
+    "keyFacts": [
+      "Associated with Fulda, a major monastic centre",
+      "Killed near Dokkum in 754",
+      "Willibald's Life is a major narrative source."
+    ],
+    "sourceIds": [
+      "boniface",
+      "brown"
+    ],
+    "imageQuery": "Boniface",
+    "provenance": "expanded",
+    "isMartyr": true,
+    "martyrNote": "Venerated as a martyr; the location marks the principal ecclesiastical association rather than the place of death."
+  },
+  {
+    "id": "martyrs-najran",
+    "type": "martyr",
+    "name": "Martyrs of Najran",
+    "dates": "523",
+    "start": 523,
+    "end": 523,
+    "location": "Najran",
+    "lat": 17.49,
+    "lng": 44.13,
+    "region": "Arabia",
+    "tradition": "Arabian Christian",
+    "tags": [
+      "Martyrdom",
+      "Arabia",
+      "Syriac"
+    ],
+    "summary": "Christian inhabitants of Najran were persecuted under the Himyarite ruler Yusuf As'ar Yath'ar.",
+    "keyFacts": [
+      "The events are attested in Syriac and other late antique sources",
+      "They illuminate Christianity in pre-Islamic Arabia."
+    ],
+    "sourceIds": [
+      "brock",
+      "meyendorff"
+    ],
+    "imageQuery": "Martyrs of Najran",
+    "provenance": "expanded"
+  },
+  {
+    "id": "proterius-alexandria",
+    "type": "martyr",
+    "name": "Proterius of Alexandria",
+    "dates": "d. 457",
+    "start": 457,
+    "end": 457,
+    "location": "Alexandria",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "region": "Egypt",
+    "tradition": "Greek / Chalcedonian",
+    "tags": [
+      "Chalcedon",
+      "Martyrdom"
+    ],
+    "summary": "Chalcedonian patriarch whose violent death in Alexandria formed part of the struggle over episcopal succession.",
+    "keyFacts": [
+      "Installed after Chalcedon",
+      "Remembered as a martyr in Chalcedonian traditions",
+      "The political and ecclesiastical contexts should not be conflated."
+    ],
+    "sourceIds": [
+      "alex",
+      "meyendorff"
+    ],
+    "imageQuery": "Proterius of Alexandria",
+    "provenance": "expanded"
+  },
+  {
+    "id": "anastasius-persian",
+    "type": "martyr",
+    "name": "Anastasius the Persian",
+    "dates": "d. 628",
+    "start": 628,
+    "end": 628,
+    "location": "Jerusalem",
+    "lat": 31.778,
+    "lng": 35.235,
+    "region": "Palestine",
+    "tradition": "Persian / Chalcedonian",
+    "tags": [
+      "Martyrdom",
+      "Persia",
+      "Monasticism"
+    ],
+    "summary": "A convert from the Sasanian military and monk associated with Jerusalem, executed in Persia.",
+    "keyFacts": [
+      "His death is attested by hagiographical accounts",
+      "The map marker represents his monastic association rather than the place of death."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "Anastasius the Persian",
+    "provenance": "expanded"
+  },
+  {
+    "id": "emperor-leo-i",
+    "type": "emperor",
+    "name": "Leo I",
+    "dates": "r. 457–474",
+    "start": 457,
+    "end": 474,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Succeeded Marcian and governed the Eastern Roman Empire in the aftermath of Chalcedon.",
+    "keyFacts": [
+      "Reign: 457–474."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Leo I"
+  },
+  {
+    "id": "emperor-leo-ii",
+    "type": "emperor",
+    "name": "Leo II",
+    "dates": "r. 474",
+    "start": 474,
+    "end": 474,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Child emperor and grandson of Leo I; Zeno became co-emperor.",
+    "keyFacts": [
+      "Reign: 474."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Leo II"
+  },
+  {
+    "id": "emperor-zeno",
+    "type": "emperor",
+    "name": "Zeno",
+    "dates": "r. 474–475, 476–491",
+    "start": 474,
+    "end": 491,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Issued the Henotikon (482), an attempted compromise over Chalcedon that led to the Acacian schism.",
+    "keyFacts": [
+      "Reign: 474–475, 476–491."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Zeno",
+    "periods": [
+      [
+        474,
+        475
+      ],
+      [
+        476,
+        491
+      ]
+    ]
+  },
+  {
+    "id": "emperor-basiliscus",
+    "type": "emperor",
+    "name": "Basiliscus",
+    "dates": "r. 475–476",
+    "start": 475,
+    "end": 476,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Displaced Zeno briefly and issued an encyclical rejecting Chalcedon.",
+    "keyFacts": [
+      "Reign: 475–476."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Basiliscus"
+  },
+  {
+    "id": "emperor-anastasius-i",
+    "type": "emperor",
+    "name": "Anastasius I",
+    "dates": "r. 491–518",
+    "start": 491,
+    "end": 518,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "His religious policy favoured non-Chalcedonian Christians, amid tensions over ecclesiastical communion.",
+    "keyFacts": [
+      "Reign: 491–518."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Anastasius I"
+  },
+  {
+    "id": "emperor-justin-i",
+    "type": "emperor",
+    "name": "Justin I",
+    "dates": "r. 518–527",
+    "start": 518,
+    "end": 527,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Supported Chalcedonian communion and presided over reconciliation with Rome in 519.",
+    "keyFacts": [
+      "Reign: 518–527."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Justin I"
+  },
+  {
+    "id": "emperor-justinian-i",
+    "type": "emperor",
+    "name": "Justinian I",
+    "dates": "r. 527–565",
+    "start": 527,
+    "end": 565,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Sponsored church construction and theological legislation, and convened Constantinople II in 553.",
+    "keyFacts": [
+      "Reign: 527–565."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "justinian",
+      "c5"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Justinian I"
+  },
+  {
+    "id": "emperor-justin-ii",
+    "type": "emperor",
+    "name": "Justin II",
+    "dates": "r. 565–578",
+    "start": 565,
+    "end": 578,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Inherited unresolved Christological divisions and pursued shifting policies towards rival church communities.",
+    "keyFacts": [
+      "Reign: 565–578."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Justin II"
+  },
+  {
+    "id": "emperor-tiberius-ii",
+    "type": "emperor",
+    "name": "Tiberius II Constantine",
+    "dates": "r. 578–582",
+    "start": 578,
+    "end": 582,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Succeeded Justin II as emperor during the late sixth century.",
+    "keyFacts": [
+      "Reign: 578–582."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Tiberius II Constantine"
+  },
+  {
+    "id": "emperor-maurice",
+    "type": "emperor",
+    "name": "Maurice",
+    "dates": "r. 582–602",
+    "start": 582,
+    "end": 602,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Presided over the empire before the overthrow of his dynasty in 602.",
+    "keyFacts": [
+      "Reign: 582–602."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Maurice"
+  },
+  {
+    "id": "emperor-phocas",
+    "type": "emperor",
+    "name": "Phocas",
+    "dates": "r. 602–610",
+    "start": 602,
+    "end": 610,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Ruled between the dynasties of Maurice and Heraclius; his reign saw continuing warfare with Persia.",
+    "keyFacts": [
+      "Reign: 602–610."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Phocas"
+  },
+  {
+    "id": "emperor-heraclius",
+    "type": "emperor",
+    "name": "Heraclius",
+    "dates": "r. 610–641",
+    "start": 610,
+    "end": 641,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Sponsored formulas of a single operation and later a single will in Christ as part of ecclesiastical reconciliation efforts.",
+    "keyFacts": [
+      "Reign: 610–641."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "c6",
+      "heraclius"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Heraclius"
+  },
+  {
+    "id": "emperor-constantine-iii",
+    "type": "emperor",
+    "name": "Constantine III",
+    "dates": "r. 641",
+    "start": 641,
+    "end": 641,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Son of Heraclius, whose short reign followed his father's death.",
+    "keyFacts": [
+      "Reign: 641."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Constantine III"
+  },
+  {
+    "id": "emperor-heraklonas",
+    "type": "emperor",
+    "name": "Heraklonas",
+    "dates": "r. 641",
+    "start": 641,
+    "end": 641,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Son of Heraclius and Martina; briefly ruled during the succession crisis of 641.",
+    "keyFacts": [
+      "Reign: 641."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Heraklonas"
+  },
+  {
+    "id": "emperor-constans-ii",
+    "type": "emperor",
+    "name": "Constans II",
+    "dates": "r. 641–668",
+    "start": 641,
+    "end": 668,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Issued the Typos of 648 forbidding discussion of Christ's wills and operations; Martin I and Maximus opposed this policy.",
+    "keyFacts": [
+      "Reign: 641–668."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "c6",
+      "heraclius"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Constans II"
+  },
+  {
+    "id": "emperor-constantine-iv",
+    "type": "emperor",
+    "name": "Constantine IV",
+    "dates": "r. 668–685",
+    "start": 668,
+    "end": 685,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Convened Constantinople III (680–681), which rejected Monothelitism.",
+    "keyFacts": [
+      "Reign: 668–685."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "c6"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Constantine IV"
+  },
+  {
+    "id": "emperor-justinian-ii",
+    "type": "emperor",
+    "name": "Justinian II",
+    "dates": "r. 685–695, 705–711",
+    "start": 685,
+    "end": 711,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Convened the Quinisext Council in 691–692, whose canons became especially important in Eastern Orthodoxy.",
+    "keyFacts": [
+      "Reign: 685–695, 705–711."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Justinian II",
+    "periods": [
+      [
+        685,
+        695
+      ],
+      [
+        705,
+        711
+      ]
+    ]
+  },
+  {
+    "id": "emperor-leontios",
+    "type": "emperor",
+    "name": "Leontios",
+    "dates": "r. 695–698",
+    "start": 695,
+    "end": 698,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Deposed Justinian II during the political instability of the late seventh century.",
+    "keyFacts": [
+      "Reign: 695–698."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Leontios"
+  },
+  {
+    "id": "emperor-tiberius-iii",
+    "type": "emperor",
+    "name": "Tiberius III",
+    "dates": "r. 698–705",
+    "start": 698,
+    "end": 705,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Succeeded Leontios and ruled until Justinian II's restoration.",
+    "keyFacts": [
+      "Reign: 698–705."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Tiberius III"
+  },
+  {
+    "id": "emperor-philippikos",
+    "type": "emperor",
+    "name": "Philippikos Bardanes",
+    "dates": "r. 711–713",
+    "start": 711,
+    "end": 713,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Attempted to reverse the doctrinal settlement of the sixth ecumenical council.",
+    "keyFacts": [
+      "Reign: 711–713."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "c6"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Philippikos Bardanes"
+  },
+  {
+    "id": "emperor-anastasios-ii",
+    "type": "emperor",
+    "name": "Anastasios II",
+    "dates": "r. 713–715",
+    "start": 713,
+    "end": 715,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Reversed Philippikos's Monothelite policy and restored recognition of Constantinople III.",
+    "keyFacts": [
+      "Reign: 713–715."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Anastasios II"
+  },
+  {
+    "id": "emperor-theodosios-iii",
+    "type": "emperor",
+    "name": "Theodosios III",
+    "dates": "r. 715–717",
+    "start": 715,
+    "end": 717,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "The last ruler before the accession of Leo III.",
+    "keyFacts": [
+      "Reign: 715–717."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Theodosios III"
+  },
+  {
+    "id": "emperor-leo-iii",
+    "type": "emperor",
+    "name": "Leo III",
+    "dates": "r. 717–741",
+    "start": 717,
+    "end": 741,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Traditionally associated with the beginning of imperial iconoclasm; the chronology of its initial measures is debated.",
+    "keyFacts": [
+      "Reign: 717–741."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire",
+      "Iconoclasm"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "icon",
+      "c7"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Leo III"
+  },
+  {
+    "id": "emperor-constantine-v",
+    "type": "emperor",
+    "name": "Constantine V",
+    "dates": "r. 741–775",
+    "start": 741,
+    "end": 775,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Convened the iconoclast Council of Hieria in 754 and supported policies against image veneration.",
+    "keyFacts": [
+      "Reign: 741–775."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire",
+      "Iconoclasm"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "icon",
+      "c7"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Constantine V"
+  },
+  {
+    "id": "emperor-artabasdos",
+    "type": "emperor",
+    "name": "Artabasdos",
+    "dates": "r. 741/742–743",
+    "start": 742,
+    "end": 743,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Briefly displaced Constantine V in a civil conflict; traditionally associated with support for images, though the issue is debated.",
+    "keyFacts": [
+      "Reign: 741/742–743."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire",
+      "Iconoclasm"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "icon",
+      "c7"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Artabasdos"
+  },
+  {
+    "id": "emperor-leo-iv",
+    "type": "emperor",
+    "name": "Leo IV",
+    "dates": "r. 775–780",
+    "start": 775,
+    "end": 780,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "Succeeded Constantine V and was husband of Irene and father of Constantine VI.",
+    "keyFacts": [
+      "Reign: 775–780."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire",
+      "Iconoclasm"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "icon",
+      "c7"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Leo IV"
+  },
+  {
+    "id": "emperor-constantine-vi",
+    "type": "emperor",
+    "name": "Constantine VI",
+    "dates": "r. 780–797",
+    "start": 780,
+    "end": 797,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman emperor",
+    "summary": "The child emperor under whose authority, together with Irene's, Nicaea II met in 787.",
+    "keyFacts": [
+      "Reign: 780–797."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire",
+      "Iconoclasm"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "icon",
+      "c7"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Constantine VI"
+  },
+  {
+    "id": "emperor-irene",
+    "type": "emperor",
+    "name": "Irene of Athens",
+    "dates": "regent 780–790; later empress",
+    "start": 780,
+    "end": 790,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman empress",
+    "summary": "As regent for Constantine VI, supported the restoration of sacred images and convened Nicaea II.",
+    "keyFacts": [
+      "Regency during Constantine VI's minority; authority at Nicaea II is attested in its acts."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire",
+      "Iconoclasm"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "icon",
+      "c7"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Irene of Athens"
+  },
+  {
+    "id": "emperor-theodora",
+    "type": "emperor",
+    "name": "Theodora (wife of Justinian I)",
+    "dates": "empress 527–548",
+    "start": 527,
+    "end": 548,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman empress",
+    "summary": "Co-ruler in imperial life and influential patron of non-Chalcedonian Christians during Justinian's reign.",
+    "keyFacts": [
+      "Associated with the sixth-century imperial court."
+    ],
+    "tags": [
+      "emperor",
+      "Roman Empire"
+    ],
+    "sourceIds": [
+      "rulers",
+      "met",
+      "justinian",
+      "c5"
+    ],
+    "provenance": "expanded",
+    "imageQuery": "Theodora (wife of Justinian I)"
+  },
+  {
+    "id": "vigilius",
+    "type": "father",
+    "name": "Pope Vigilius",
+    "dates": "537–555 (pontificate)",
+    "start": 537,
+    "end": 555,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Three Chapters",
+      "Papacy",
+      "Christology"
+    ],
+    "summary": "Pope at the time of Constantinople II whose position on the Three Chapters shifted under intense imperial and ecclesiastical pressure.",
+    "keyFacts": [
+      "Issued Constituta on the Three Chapters",
+      "Eventually accepted the outcome of the fifth council."
+    ],
+    "sourceIds": [
+      "c5",
+      "price5",
+      "meyendorff"
+    ],
+    "imageQuery": "Pope Vigilius",
+    "provenance": "expanded"
+  },
+  {
+    "id": "eutychius-constantinople",
+    "type": "father",
+    "name": "Eutychius of Constantinople",
+    "dates": "c. 512–582",
+    "start": 552,
+    "end": 582,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "tags": [
+      "Three Chapters",
+      "Christology"
+    ],
+    "summary": "Patriarch of Constantinople who presided at the fifth ecumenical council.",
+    "keyFacts": [
+      "His patriarchates were interrupted by exile",
+      "He was restored after the reign of Justinian."
+    ],
+    "sourceIds": [
+      "c5",
+      "cp",
+      "price5"
+    ],
+    "imageQuery": "Eutychius of Constantinople",
+    "provenance": "expanded",
+    "periods": [
+      [
+        552,
+        565
+      ],
+      [
+        577,
+        582
+      ]
+    ]
+  },
+  {
+    "id": "theodore-mopsuestia",
+    "type": "teacher",
+    "name": "Theodore of Mopsuestia",
+    "dates": "c. 350–428",
+    "start": 392,
+    "end": 428,
+    "location": "Mopsuestia / Misis",
+    "lat": 36.96,
+    "lng": 35.62,
+    "region": "Cilicia",
+    "tradition": "Greek / Antiochene",
+    "tags": [
+      "Three Chapters",
+      "Exegesis",
+      "Christology"
+    ],
+    "summary": "Bishop and biblical exegete whose theological writings later became central to the Three Chapters controversy.",
+    "keyFacts": [
+      "His writings deeply influenced East Syriac Christianity",
+      "He was condemned posthumously at Constantinople II in 553."
+    ],
+    "sourceIds": [
+      "c5",
+      "price5",
+      "brock"
+    ],
+    "imageQuery": "Theodore of Mopsuestia",
+    "provenance": "expanded"
+  },
+  {
+    "id": "theodoret-cyrrhus",
+    "type": "father",
+    "name": "Theodoret of Cyrrhus",
+    "dates": "c. 393–c. 458",
+    "start": 423,
+    "end": 458,
+    "location": "Cyrrhus / Nabi Huri",
+    "lat": 36.74,
+    "lng": 36.95,
+    "region": "Syria",
+    "tradition": "Greek",
+    "tags": [
+      "Three Chapters",
+      "Church history",
+      "Christology"
+    ],
+    "summary": "Bishop, biblical commentator and historian restored to his see at Chalcedon.",
+    "keyFacts": [
+      "Some of his writings against Cyril were condemned at Constantinople II, rather than Theodoret's entire corpus",
+      "His Ecclesiastical History is a major historical source."
+    ],
+    "sourceIds": [
+      "c5",
+      "price5",
+      "meyendorff"
+    ],
+    "imageQuery": "Theodoret of Cyrrhus",
+    "provenance": "expanded"
+  },
+  {
+    "id": "ibas-edessa",
+    "type": "father",
+    "name": "Ibas of Edessa",
+    "dates": "d. 457",
+    "start": 435,
+    "end": 457,
+    "location": "Edessa / Şanlıurfa",
+    "lat": 37.16,
+    "lng": 38.79,
+    "region": "Upper Mesopotamia",
+    "tradition": "Syriac / Antiochene",
+    "tags": [
+      "Three Chapters",
+      "Christology",
+      "Syriac"
+    ],
+    "summary": "Bishop of Edessa whose case was reconsidered at Chalcedon.",
+    "keyFacts": [
+      "The letter attributed to Ibas and addressed to Maris became one of the Three Chapters",
+      "The letter was condemned in 553."
+    ],
+    "sourceIds": [
+      "c5",
+      "price5"
+    ],
+    "imageQuery": "Ibas of Edessa",
+    "provenance": "expanded"
+  },
+  {
+    "id": "pulcheria",
+    "type": "emperor",
+    "name": "Pulcheria",
+    "dates": "augusta 414–453",
+    "start": 414,
+    "end": 453,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Eastern Roman empress",
+    "tags": [
+      "Chalcedon",
+      "Mariology",
+      "Roman Empire"
+    ],
+    "summary": "Sister of Theodosius II and wife of Marcian, associated with the imperial sponsorship of Chalcedon.",
+    "keyFacts": [
+      "Her political and religious patronage helped shape the fifth-century court",
+      "Died in 453."
+    ],
+    "sourceIds": [
+      "councils",
+      "meyendorff"
+    ],
+    "imageQuery": "Pulcheria",
+    "provenance": "expanded"
+  },
+  {
+    "id": "radegund",
+    "type": "father",
+    "name": "Radegund of Poitiers",
+    "dates": "c. 520–587",
+    "start": 550,
+    "end": 587,
+    "location": "Poitiers",
+    "lat": 46.58,
+    "lng": 0.34,
+    "region": "Gaul",
+    "tradition": "Frankish / Latin",
+    "tags": [
+      "Women",
+      "Monasticism",
+      "Relics"
+    ],
+    "summary": "Former queen and founder of the monastery of the Holy Cross at Poitiers.",
+    "keyFacts": [
+      "The monastery obtained a relic of the True Cross",
+      "Her life is recorded by Venantius Fortunatus and Baudonivia."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Radegund of Poitiers",
+    "provenance": "expanded"
+  },
+  {
+    "id": "brigid-kildare",
+    "type": "father",
+    "name": "Brigid of Kildare",
+    "dates": "traditional dates c. 451–525",
+    "start": 480,
+    "end": 525,
+    "location": "Kildare",
+    "lat": 53.156,
+    "lng": -6.908,
+    "region": "Ireland",
+    "tradition": "Irish / Latin",
+    "tags": [
+      "Women",
+      "Monasticism",
+      "Ireland"
+    ],
+    "summary": "Irish saint associated with the ecclesiastical community at Kildare.",
+    "keyFacts": [
+      "Her early biography is hagiographical and dates uncertain",
+      "The cult became important in Irish Christianity."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Brigid of Kildare",
+    "provenance": "expanded"
+  },
+  {
+    "id": "theodelinda",
+    "type": "emperor",
+    "name": "Theodelinda",
+    "dates": "queen c. 589–628",
+    "start": 589,
+    "end": 628,
+    "location": "Monza",
+    "lat": 45.584,
+    "lng": 9.274,
+    "region": "Italy",
+    "tradition": "Lombard queen",
+    "tags": [
+      "Women",
+      "Italy",
+      "Nicene Christianity"
+    ],
+    "summary": "Lombard queen known for her connections with Gregory the Great and patronage of churches.",
+    "keyFacts": [
+      "Associated with the basilica at Monza",
+      "Her court illustrates conversions and religious change in Lombard Italy."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Theodelinda",
+    "provenance": "expanded"
+  },
+  {
+    "id": "ishoyahb-iii",
+    "type": "father",
+    "name": "Ishoʿyahb III",
+    "dates": "d. 659",
+    "start": 649,
+    "end": 659,
+    "location": "Seleucia-Ctesiphon (near modern al-Mada'in)",
+    "lat": 33.09,
+    "lng": 44.58,
+    "region": "Mesopotamia",
+    "tradition": "Church of the East / Syriac",
+    "tags": [
+      "Syriac",
+      "Ecclesiology",
+      "Mission"
+    ],
+    "summary": "Catholicos of the Church of the East whose letters illuminate ecclesiastical organization in the early Islamic period.",
+    "keyFacts": [
+      "His letters are major sources for the Church of the East",
+      "His career spans the end of Sasanian power and early Islamic rule."
+    ],
+    "sourceIds": [
+      "brock",
+      "syriac"
+    ],
+    "imageQuery": "Ishoʿyahb III",
+    "provenance": "expanded"
+  },
+  {
+    "id": "martyr-boniface-754",
+    "type": "martyr",
+    "name": "Martyrdom of Boniface at Dokkum",
+    "dates": "754",
+    "start": 754,
+    "end": 754,
+    "location": "Dokkum",
+    "lat": 53.325,
+    "lng": 5.999,
+    "region": "Frisia",
+    "tradition": "Latin",
+    "tags": [
+      "Martyrdom",
+      "Mission",
+      "Germania"
+    ],
+    "summary": "Boniface and companions died during a mission in Frisia.",
+    "keyFacts": [
+      "The separate Boniface profile locates his ecclesiastical activity at Fulda",
+      "Dokkum is the traditional locality of the martyrdom."
+    ],
+    "sourceIds": [
+      "boniface",
+      "brown"
+    ],
+    "imageQuery": "Martyrdom of Boniface at Dokkum",
+    "provenance": "expanded"
+  }
+]

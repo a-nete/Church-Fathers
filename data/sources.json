@@ -1,0 +1,134 @@
+{
+  "councils": {
+    "title": "Henry R. Percival (ed.), The Seven Ecumenical Councils, NPNF 2.14 (1900), Fordham Internet Medieval Sourcebook.",
+    "url": "https://sourcebooks.fordham.edu/sbook2.asp",
+    "kind": "primary/source collection"
+  },
+  "c5": {
+    "title": "Constantinople II (553): acts and anathemas, NPNF 2.14.",
+    "url": "https://sourcebooks.fordham.edu/basis/const2.asp",
+    "kind": "primary"
+  },
+  "c6": {
+    "title": "Constantinople III (680–681): acts and definition, NPNF 2.14.",
+    "url": "https://sourcebooks.fordham.edu/basis/const3.asp",
+    "kind": "primary"
+  },
+  "c7": {
+    "title": "Nicaea II (787): acts and canons, NPNF 2.14.",
+    "url": "https://sourcebooks.web.fordham.edu/basis/nicea2.asp",
+    "kind": "primary"
+  },
+  "def7": {
+    "title": "Nicaea II: definition on sacred images (English translation).",
+    "url": "https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp",
+    "kind": "primary"
+  },
+  "rulers": {
+    "title": "Fordham Internet History Sourcebooks, Byzantine Emperors: Dates.",
+    "url": "https://sourcebooks.fordham.edu/byzantium/texts/byzemps.asp",
+    "kind": "reference"
+  },
+  "met": {
+    "title": "Metropolitan Museum of Art, Heilbrunn Timeline: List of Rulers of Byzantium.",
+    "url": "https://www.metmuseum.org/pt/toah/hd/byru/hd_byru.htm",
+    "kind": "reference"
+  },
+  "syriac": {
+    "title": "Syri.ac, A Brief Guide to Syriac Homilies (authors and editions).",
+    "url": "https://syri.ac/sites/default/files/A_Brief_Guide_to_Syriac_Homilies_-_Versi.pdf",
+    "kind": "bibliography"
+  },
+  "narsai": {
+    "title": "Syri.ac: Narsai, editions and translations.",
+    "url": "https://syri.ac/authors/narsai",
+    "kind": "bibliography"
+  },
+  "jacob": {
+    "title": "Syri.ac: Jacob of Sarug, editions and translations.",
+    "url": "https://syri.ac/authors-jacob-sarug/jacob-sarug?page=19",
+    "kind": "bibliography"
+  },
+  "severus": {
+    "title": "Syri.ac: Severus of Antioch, editions and translations.",
+    "url": "https://www.syri.ac/authorsa-ja/severus-antioch?page=5",
+    "kind": "bibliography"
+  },
+  "cp": {
+    "title": "Fordham Internet History Sourcebooks: Patriarchs of Constantinople.",
+    "url": "https://sourcebooks.web.fordham.edu/byzantium/texts/byzpatcp.asp",
+    "kind": "reference"
+  },
+  "alex": {
+    "title": "Fordham Internet History Sourcebooks: Patriarchs of Alexandria.",
+    "url": "https://sourcebooks.fordham.edu/byzantium/texts/byzpatalex.asp",
+    "kind": "reference"
+  },
+  "ant": {
+    "title": "Fordham Internet History Sourcebooks: Patriarchs of Antioch.",
+    "url": "https://sourcebooks.web.fordham.edu/byzantium/texts/byzpatant.asp",
+    "kind": "reference"
+  },
+  "jlem": {
+    "title": "Fordham Internet History Sourcebooks: Patriarchs of Jerusalem.",
+    "url": "https://sourcebooks.fordham.edu/byzantium/texts/byzpatjlem.asp",
+    "kind": "reference"
+  },
+  "bede": {
+    "title": "Bede, Ecclesiastical History of the English People, Book IV (Fordham).",
+    "url": "https://sourcebooks.fordham.edu/basis/bede-book4.asp",
+    "kind": "primary"
+  },
+  "boniface": {
+    "title": "Willibald, Life of Boniface (Fordham translation).",
+    "url": "https://sourcebooks.web.fordham.edu/basis/willibald-boniface.asp",
+    "kind": "primary"
+  },
+  "justinian": {
+    "title": "Metropolitan Museum of Art, The Byzantine State under Justinian I.",
+    "url": "https://www.metmuseum.org/essays/the-byzantine-state-under-justinian-i-justinian-the-great",
+    "kind": "reference"
+  },
+  "heraclius": {
+    "title": "Metropolitan Museum of Art, Heraclius.",
+    "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/characters/posts/heraclius",
+    "kind": "reference"
+  },
+  "icon": {
+    "title": "Metropolitan Museum of Art, Age of Transition: Byzantine Culture in the Islamic World (2015), discussion of Iconoclasm.",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Age_of_Transition_Byzantine_Culture_in_the_Islamic_World.pdf#page=100",
+    "kind": "reference"
+  },
+  "louth": {
+    "title": "Andrew Louth, Greek East and Latin West: The Church AD 681–1071 (St Vladimir’s Seminary Press, 2007).",
+    "kind": "further reading"
+  },
+  "meyendorff": {
+    "title": "John Meyendorff, Imperial Unity and Christian Divisions: The Church 450–680 AD (St Vladimir’s Seminary Press, 1989).",
+    "kind": "further reading"
+  },
+  "price5": {
+    "title": "Richard Price (trans.), The Acts of the Council of Constantinople of 553, 2 vols. (Liverpool University Press, 2009).",
+    "kind": "modern edition"
+  },
+  "price7": {
+    "title": "Richard Price (trans.), The Acts of the Second Council of Nicaea (787) (Liverpool University Press, 2018).",
+    "kind": "modern edition"
+  },
+  "lateran": {
+    "title": "Richard Price, Phil Booth and Catherine Cubitt (trans.), The Acts of the Lateran Synod of 649 (Liverpool University Press, 2014).",
+    "kind": "modern edition"
+  },
+  "tanner": {
+    "title": "Norman P. Tanner (ed.), Decrees of the Ecumenical Councils, vol. 1 (1990).",
+    "kind": "modern edition"
+  },
+  "brock": {
+    "title": "Sebastian P. Brock et al. (eds.), Gorgias Encyclopedic Dictionary of the Syriac Heritage (2011).",
+    "kind": "further reading"
+  },
+  "brown": {
+    "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+    "kind": "further reading"
+  }
+}

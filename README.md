@@ -1,3 +1,36 @@
-# Early Church Map
+# Early Church Map · AD 100–787
 
-A historical map and catalogue of the early Church, AD 100–787. Project migration in progress; the existing live site is unchanged.
+The existing React/Leaflet map has been extended to the Second Council of Nicaea (787). It includes the seven ecumenical councils recognized in the Eastern Orthodox and Roman Catholic traditions, selected non-ecumenical and contested councils, Christian writers across different communions, martyrs, and rulers. The dataset is selective, not a complete prosopography.
+
+## Historical data
+
+- The original 177 profiles and active ranges are preserved as migration inputs in `data/legacy/`. Only the four older ecumenical councils have newly attached source references; other legacy entries are labelled as pending source review.
+- `data/expansion.json` contains new profiles with references and representative locations. Dates of activity and geographic coordinates are often approximate. The map uses modern base-map tiles, not historical political boundaries.
+- `data/schema.sql` defines the normalized catalogue: records, places, multiple active periods, facts, tags, sources, and image credits. The database is `data/early-church.sqlite`, generated deterministically from the seed records.
+- `src/data/catalogue.json` is a generated browser snapshot of the SQL catalogue; no runtime database server is required. The DB itself is also downloadable on the site. Do not hand-edit either generated file.
+- References include primary sources, modern editions, and bibliographical starting points. The original prose is newly written; no protected source text has been bulk-ingested.
+- Later dates are retained where a subject lived beyond 787, but the slider stops in 787. Contested/non-Chalcedonian traditions are identified without treating all Christians outside the Chalcedonian communion as Eutychian.
+- Legacy illustrations with existing local files and credit metadata are preserved. New images are drawn from Wikimedia Commons via explicit file titles or exact English-Wikipedia/Wikidata entity links. License, attribution, source URL, and caption are stored with the image; uncertain matches are left blank or marked pending individual review, not represented as authenticated likenesses. No generated portraits.
+
+## Cloud build
+
+GitHub Actions installs dependencies, fetches suitable licensed visual assets, generates the SQLite catalogue, builds the site, validates the data and publishes a build artifact. Generated files are committed back to the repository. The live Cloudflare site is not changed by this workflow.
+
+Run with Node 24:
+
+```sh
+npm ci
+npm run images:fetch
+npm run build
+npm test
+```
+
+Example SQLite queries:
+
+```sql
+SELECT name, first_year, last_year FROM catalogue
+WHERE council_number IS NOT NULL ORDER BY council_number;
+SELECT c.name, c.tradition, c.location
+FROM catalogue c JOIN active_periods p ON p.record_id=c.id
+WHERE 680 BETWEEN p.start_year AND p.end_year;
+```
