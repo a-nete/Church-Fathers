@@ -11,6 +11,15 @@ const byId=new Map(records.map(r=>[r.id,r]));
 const images=new Map(records.filter(r=>r.image).map(r=>[r.id,r.image]));
 for(const [id,im] of Object.entries(current)) images.set(id,im);
 const missing=records.filter(r=>!images.has(r.id));
+const originals=await read("data/image-originals.json");
+async function quality(localPath){
+ try{const m=await sharp(path.join("public",localPath)).metadata();return {width:m.width,height:m.height};}catch{return null;}
+}
+const qualityTargets=[];
+for(const r of records){const im=images.get(r.id);if(im&&!good(await quality(im.localPath)))qualityTargets.push(r);}
+const targets=[...missing,...qualityTargets];
+const qualityIds=new Set(qualityTargets.map(r=>r.id));
+const previousReport=await read("data/image-coverage-report.json");
 const agent="EarlyChurchMap/3.0 (https://github.com/a-nete/Church-Fathers; contact via repository)";
 const wiki="https://en.wikipedia.org/w/api.php", commons="https://commons.wikimedia.org/w/api.php";
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -40,7 +49,9 @@ function add(id, file, caption, status, priority) {
  candidates.set(id,arr);
 }
 const lookups=[];
-for(const r of missing){
+for(const r of targets){
+ const old=images.get(r.id);
+ if(old?.commonsFile&&qualityIds.has(r.id))add(r.id,old.commonsFile,old.caption||"Historical illustration associated with "+r.name+".",old.imageStatus||"legacy",0);
  const e=options.explicit[r.id];
  if(e)add(r.id,e[0],e[1],"curated-file",0);
  if(r.type!=="council"){
@@ -103,9 +114,7 @@ async function gather(files){
 }
 await gather([...candidates.values()].flat().map(x=>x.file));
 await fs.mkdir("public/images/people",{recursive:true});
-const quality=async localPath=>{
- try{const m=await sharp(path.join("public",localPath)).metadata();return {width:m.width,height:m.height};}catch{return null;}
-};
+
 function good(m){return m&&Math.max(m.width,m.height)>=640&&Math.min(m.width,m.height)>=320;}
 const downloaded=new Map();
 async function acquire(id,c){
@@ -119,41 +128,36 @@ async function acquire(id,c){
    bytes=image.data;downloaded.set(source.title,bytes);
    await sleep(400);
   }
-  const localPath="/images/people/"+id+".webp";
+  const localPath="/images/people/"+id+(qualityIds.has(id)?"-highres":"")+".webp";
   await fs.writeFile(path.join("public",localPath),bytes);
   return {localPath,sourceUrl:source.info.descriptionurl,commonsFile:source.title,...source.credit,caption:c.caption,alt:byId.get(id).name+" — "+c.caption,imageStatus:c.status};
  }catch(e){report.errors.push({id,file:c.file,error:String(e)});return null;}
 }
-for(const r of missing){
+for(const r of targets){
  const arr=(candidates.get(r.id)||[]).sort((a,b)=>a.priority-b.priority);
  for(const c of arr){
   const im=await acquire(r.id,c);
   if(!im)continue;
+  if(qualityIds.has(r.id)&&!originals[r.id])originals[r.id]=images.get(r.id);
   current[r.id]=im;images.set(r.id,im);
   (im.imageStatus==="contextual"?report.context:report.direct).push(r.id);
   console.log("Image:",r.id,c.file,im.imageStatus);
   break;
  }
 }
-const low=[];
-for(const [id,im] of images){if(!good(await quality(im.localPath))&&im.commonsFile)low.push([id,im]);}
-await gather(low.map(([id,im])=>im.commonsFile));
-for(const [id,im] of low){
- const c={file:im.commonsFile,caption:im.caption||"Historical illustration associated with "+byId.get(id).name+".",status:im.imageStatus||"legacy"};
- const upgrade=await acquire(id,c);
- if(upgrade){current[id]=upgrade;images.set(id,upgrade);report.upgraded.push(id);}
-}
-for(const r of missing.filter(r=>!images.has(r.id))){
+for(const r of targets){
+ if(images.has(r.id)&&good(await quality(images.get(r.id).localPath)))continue;
  const context=options.contexts[r.id];
  // A named related image is preferable to a fabricated portrait. Reuse the
  // licensed asset with an unambiguous contextual caption and original credit.
  let related;
  for(const id of context.related){if(images.has(id)&&good(await quality(images.get(id).localPath))){related=id;break;}}
- if(!related)related=context.related.find(id=>images.has(id));
+
  if(!related)throw Error("No licensed related illustration for "+r.id);
  const im=images.get(related);
  const caption="Related historical context: "+byId.get(related).name+". "+(im.caption||"")+" This image does not depict "+r.name+".";
  const entry={...im,caption,alt:caption,imageStatus:"contextual-related"};
+ if(qualityIds.has(r.id)&&!originals[r.id])originals[r.id]=images.get(r.id);
  images.set(r.id,entry);current[r.id]=entry;report.reused.push({id:r.id,related});
  console.log("Related image:",r.id,related);
 }
@@ -162,8 +166,12 @@ for(const r of records){
  if(!im||!(await quality(im.localPath)))throw Error("Missing image: "+r.id);
  if(!good(await quality(im.localPath)))report.small.push({id:r.id,...await quality(im.localPath)});
 }
+if(report.small.length)throw Error("Records below required resolution: "+report.small.map(r=>r.id).join(", "));
+report.previousPass={total:previousReport.total,illustrated:previousReport.illustrated,direct:previousReport.direct?.length,context:previousReport.context?.length,reused:previousReport.reused?.length,upgraded:previousReport.upgraded?.length};
+report.qualityReplacements=qualityTargets.length;
 report.total=records.length;
 report.illustrated=images.size;
+await fs.writeFile("data/image-originals.json",JSON.stringify(originals,null,2)+"\n");
 await fs.writeFile("data/commons-images.json",JSON.stringify(current,null,2)+"\n");
 await fs.writeFile("data/image-coverage-report.json",JSON.stringify(report,null,2)+"\n");
 console.log("Coverage:",report.illustrated,"/",report.total,"; subject or curated:",report.direct.length,"; contextual sources:",report.context.length,"; related images:",report.reused.length,"; upgraded:",report.upgraded.length,"; small historical originals:",report.small.length);

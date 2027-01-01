@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/early-church.sqlite data/commons-images.json data/image-fetch-report.json data/image-coverage-report.json src/data/catalogue.json public/images/people/
+          git add data/early-church.sqlite data/commons-images.json data/image-fetch-report.json data/image-coverage-report.json data/image-originals.json src/data/catalogue.json public/images/people/
           if ! git diff --cached --quiet; then
             git commit -m 'Generate historical catalogue and licensed image assets [skip ci]'
             git push origin HEAD:main

@@ -9,6 +9,7 @@ const expansion = read("data/expansion.json");
 const sources = read("data/sources.json");
 const legacyImages = read("data/legacy/images.json");
 const commonsImages = read("data/commons-images.json");
+const originalImages = read("data/image-originals.json");
 const numbers = {"nicaea":1,"constantinople-381":2,"ephesus-431":3,"chalcedon-451":4};
 const activeRangesMissing = originalRecords.filter(r => !activeRanges[r.id]);
 if (activeRangesMissing.length) throw Error("Missing historical ranges: "+activeRangesMissing.map(r=>r.id));
@@ -52,6 +53,10 @@ for(const r of all) {
  const im = commonsImages[r.id] || legacyById[r.id];
  if(im && im.localPath && fs.existsSync(path.join("public",im.localPath)) && im.sourceUrl && im.license){
   run("INSERT INTO images VALUES (?,?,?,?,?,?,?,?,?,?)",r.id,im.localPath,im.sourceUrl,im.commonsFile,im.author||"Unspecified",im.license,im.licenseUrl??null,im.alt||r.name,im.caption??null,im.imageStatus||"legacy");
+ }
+ const original = originalImages[r.id];
+ if(original && original.localPath && fs.existsSync(path.join("public",original.localPath)) && original.sourceUrl && original.license && original.localPath!==im?.localPath){
+  run("INSERT INTO alternate_images VALUES (?,?,?,?,?,?,?,?,?,?)",r.id,original.localPath,original.sourceUrl,original.commonsFile,original.author||"Unspecified",original.license,original.licenseUrl??null,original.alt||r.name,original.caption??null,original.imageStatus||"legacy");
  }
 }
 db.exec("COMMIT");

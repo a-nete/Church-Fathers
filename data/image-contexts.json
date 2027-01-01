@@ -75,7 +75,7 @@
     "noetus-smyrna": {
       "title": "Agora of Smyrna",
       "related": [
-        "hippolytus-rome"
+        "polycarp-smyrna"
       ]
     },
     "theodotus-byzantium": {
@@ -99,7 +99,7 @@
     "julius-africanus": {
       "title": "Emmaus Nicopolis",
       "related": [
-        "eusebius-caesarea"
+        "emperor-constantine"
       ]
     },
     "council-iconium-235": {
@@ -154,7 +154,7 @@
     "arnobius-sicca": {
       "title": "El Kef",
       "related": [
-        "lactantius"
+        "tertullian"
       ]
     },
     "council-elvira-306": {
@@ -364,7 +364,7 @@
     "council-laodicea-363-381": {
       "title": "Laodicea on the Lycus",
       "related": [
-        "basil"
+        "emperor-julian"
       ]
     },
     "council-lampsacus-364": {
@@ -376,7 +376,8 @@
     "priscillian-avila": {
       "title": "Porta Nigra",
       "related": [
-        "ambrose"
+        "emperor-theodosius-i",
+        "augustine"
       ]
     },
     "sabas-goth": {
@@ -388,8 +389,7 @@
     "council-saragossa-380": {
       "title": "Roman theatre of Zaragoza",
       "related": [
-        "priscillian-avila",
-        "ambrose"
+        "vincent-saragossa"
       ]
     },
     "sarah-desert": {
@@ -419,7 +419,8 @@
     "council-bordeaux-384": {
       "title": "Palais Gallien",
       "related": [
-        "ambrose"
+        "emperor-theodosius-i",
+        "augustine"
       ]
     },
     "theodore-mopsuestia": {
@@ -569,7 +570,8 @@
     "council-dvin-506": {
       "title": "Dvin (ancient city)",
       "related": [
-        "emperor-anastasius-i"
+        "emperor-anastasius-i",
+        "emperor-justinian-i"
       ]
     },
     "council-orleans-511": {
@@ -726,13 +728,472 @@
     "council-hieria-754": {
       "title": "Byzantine Iconoclasm",
       "related": [
-        "emperor-constantine-v"
+        "stephen-younger"
       ]
     },
     "timothy-i": {
       "title": "Baghdad",
       "related": [
         "isaac-nineveh"
+      ]
+    },
+    "clement-rome": {
+      "title": "Catacomb of Priscilla",
+      "related": [
+        "ignatius-antioch"
+      ]
+    },
+    "papias-hierapolis": {
+      "title": "Hierapolis",
+      "related": [
+        "polycarp-smyrna"
+      ]
+    },
+    "aristides-athens": {
+      "title": "Acropolis of Athens",
+      "related": [
+        "athenagoras-athens"
+      ]
+    },
+    "justin-martyr": {
+      "title": "Roman Forum",
+      "related": [
+        "emperor-hadrian"
+      ]
+    },
+    "emperor-marcus-aurelius": {
+      "title": "Column of Marcus Aurelius",
+      "related": [
+        "emperor-hadrian"
+      ]
+    },
+    "theophilus-antioch": {
+      "title": "Church of Saint Peter",
+      "related": [
+        "ignatius-antioch"
+      ]
+    },
+    "irenaeus-lyons": {
+      "title": "Amphitheatre of the Three Gauls",
+      "related": [
+        "polycarp-smyrna"
+      ]
+    },
+    "artemon": {
+      "title": "Catacombs of Rome",
+      "related": [
+        "paul-samosata"
+      ]
+    },
+    "hippolytus-rome": {
+      "title": "Statue of Hippolytus",
+      "related": [
+        "lawrence-rome"
+      ]
+    },
+    "origen": {
+      "title": "Caesarea Maritima",
+      "related": [
+        "clement-alexandria"
+      ]
+    },
+    "gregory-thaumaturgus": {
+      "title": "Niksar",
+      "related": [
+        "origen",
+        "cyprian"
+      ]
+    },
+    "dionysius-alexandria": {
+      "title": "Alexandria",
+      "related": [
+        "clement-alexandria"
+      ]
+    },
+    "emperor-decius": {
+      "title": "Roman imperial coinage",
+      "related": [
+        "cyprian"
+      ]
+    },
+    "emperor-valerian": {
+      "title": "Naqsh-e Rostam",
+      "related": [
+        "cyprian"
+      ]
+    },
+    "fructuosus-tarragona": {
+      "title": "Tarragona Amphitheatre",
+      "related": [
+        "vincent-saragossa"
+      ]
+    },
+    "emperor-diocletian": {
+      "title": "Diocletian's Palace",
+      "related": [
+        "emperor-galerius"
+      ]
+    },
+    "methodius-olympus": {
+      "title": "Olympos (Lycia)",
+      "related": [
+        "emperor-galerius"
+      ]
+    },
+    "peter-alexandria": {
+      "title": "Alexandria",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "lactantius": {
+      "title": "Arch of Constantine",
+      "related": [
+        "emperor-constantine"
+      ]
+    },
+    "agape-chionia-irene": {
+      "title": "Rotunda of Galerius",
+      "related": [
+        "emperor-galerius"
+      ]
+    },
+    "agnes-rome": {
+      "title": "Sant'Agnese fuori le mura",
+      "related": [
+        "lawrence-rome"
+      ]
+    },
+    "eusebius-caesarea": {
+      "title": "Caesarea Maritima",
+      "related": [
+        "emperor-constantine"
+      ]
+    },
+    "alexander-alexandria": {
+      "title": "Alexandria",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "donatus-magnus": {
+      "title": "Carthage",
+      "related": [
+        "augustine"
+      ]
+    },
+    "pachomius": {
+      "title": "White Monastery",
+      "related": [
+        "antony-great"
+      ]
+    },
+    "syncletica-alexandria": {
+      "title": "Wadi El Natrun",
+      "related": [
+        "macarius-alexandria"
+      ]
+    },
+    "eustathius-antioch": {
+      "title": "Church of Saint Peter",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "macarius-egyptian": {
+      "title": "Monastery of Saint Macarius the Great",
+      "related": [
+        "antony-great"
+      ]
+    },
+    "aphrahat": {
+      "title": "Taq Kasra",
+      "related": [
+        "ephrem"
+      ]
+    },
+    "cyril-jerusalem": {
+      "title": "Church of the Holy Sepulchre",
+      "related": [
+        "emperor-constantine"
+      ]
+    },
+    "hilary-poitiers": {
+      "title": "Church of Saint-Hilaire-le-Grand",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "basil": {
+      "title": "Kayseri",
+      "related": [
+        "macrina-younger"
+      ]
+    },
+    "eunomius-cyzicus": {
+      "title": "Cyzicus",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "epiphanius-salamis": {
+      "title": "Salamis, Cyprus",
+      "related": [
+        "jerome"
+      ]
+    },
+    "gregory-nazianzus": {
+      "title": "Göreme",
+      "related": [
+        "macrina-younger"
+      ]
+    },
+    "gregory-nyssa": {
+      "title": "Cappadocia",
+      "related": [
+        "macrina-younger"
+      ]
+    },
+    "ambrose": {
+      "title": "Basilica of Sant'Ambrogio",
+      "related": [
+        "augustine"
+      ]
+    },
+    "emperor-theodosius-i": {
+      "title": "Obelisk of Theodosius",
+      "related": [
+        "emperor-constantine"
+      ]
+    },
+    "evagrius-ponticus": {
+      "title": "Wadi El Natrun",
+      "related": [
+        "john-cassian"
+      ]
+    },
+    "jovinian": {
+      "title": "Roman Forum",
+      "related": [
+        "jerome"
+      ]
+    },
+    "poemen-great": {
+      "title": "Wadi El Natrun",
+      "related": [
+        "john-cassian"
+      ]
+    },
+    "pelagius": {
+      "title": "Hippo Regius",
+      "related": [
+        "augustine"
+      ]
+    },
+    "pulcheria": {
+      "title": "Hagia Irene",
+      "related": [
+        "ephesus-431",
+        "chalcedon-451"
+      ]
+    },
+    "theodoret-cyrrhus": {
+      "title": "Cyrrhus",
+      "related": [
+        "nestorius"
+      ]
+    },
+    "vincent-lerins": {
+      "title": "Lérins Abbey",
+      "related": [
+        "john-cassian"
+      ]
+    },
+    "proterius-alexandria": {
+      "title": "Alexandria",
+      "related": [
+        "dioscorus-alexandria"
+      ]
+    },
+    "emperor-leo-ii": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-zeno"
+      ]
+    },
+    "brigid-kildare": {
+      "title": "St Brigid's Cathedral, Kildare",
+      "related": [
+        "columbanus"
+      ]
+    },
+    "emperor-anastasius-i": {
+      "title": "Anastasian Wall",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "gelasius-i": {
+      "title": "Old St. Peter's Basilica",
+      "related": [
+        "leo-great"
+      ]
+    },
+    "severus-antioch": {
+      "title": "Church of Saint Peter",
+      "related": [
+        "philoxenus-mabbug"
+      ]
+    },
+    "hormisdas": {
+      "title": "Archbasilica of Saint John Lateran",
+      "related": [
+        "leo-great"
+      ]
+    },
+    "kaleb-aksum": {
+      "title": "Obelisk of Axum",
+      "related": [
+        "martyrs-najran"
+      ]
+    },
+    "vigilius": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "eutychius-constantinople": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "columba-iona": {
+      "title": "Iona Abbey",
+      "related": [
+        "adomnan"
+      ]
+    },
+    "emperor-tiberius-ii": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-justin-ii"
+      ]
+    },
+    "john-climacus": {
+      "title": "Saint Catherine's Monastery",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "emperor-heraclius": {
+      "title": "Heraclius and his son Constantine III",
+      "related": [
+        "maximus-confessor"
+      ]
+    },
+    "anastasius-persian": {
+      "title": "Taq Kasra",
+      "related": [
+        "emperor-heraclius",
+        "maximus-confessor"
+      ]
+    },
+    "sophronius-jerusalem": {
+      "title": "Church of the Holy Sepulchre",
+      "related": [
+        "maximus-confessor"
+      ]
+    },
+    "emperor-constans-ii": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "maximus-confessor"
+      ]
+    },
+    "hilda-whitby": {
+      "title": "Whitby Abbey",
+      "related": [
+        "bede"
+      ]
+    },
+    "isaac-nineveh": {
+      "title": "Taq Kasra",
+      "related": [
+        "jacob-serugh"
+      ]
+    },
+    "agatho": {
+      "title": "Old St. Peter's Basilica",
+      "related": [
+        "constantinople-680"
+      ]
+    },
+    "andrew-crete": {
+      "title": "Gortyn",
+      "related": [
+        "emperor-justinian-ii"
+      ]
+    },
+    "john-damascus": {
+      "title": "Mar Saba",
+      "related": [
+        "stephen-younger"
+      ]
+    },
+    "emperor-anastasios-ii": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-theodosios-iii"
+      ]
+    },
+    "germanus-constantinople": {
+      "title": "Hagia Irene",
+      "related": [
+        "stephen-younger"
+      ]
+    },
+    "emperor-leo-iii": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "stephen-younger"
+      ]
+    },
+    "cosmas-maiuma": {
+      "title": "Mar Saba",
+      "related": [
+        "stephen-younger"
+      ]
+    },
+    "emperor-constantine-v": {
+      "title": "Hagia Irene",
+      "related": [
+        "stephen-younger"
+      ]
+    },
+    "emperor-artabasdos": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-theodosios-iii"
+      ]
+    },
+    "emperor-leo-iv": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-irene"
+      ]
+    },
+    "emperor-constantine-vi": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-irene"
+      ]
+    },
+    "tarasius-constantinople": {
+      "title": "Hagia Sophia",
+      "related": [
+        "nicaea-787"
       ]
     }
   },
@@ -806,6 +1267,29 @@
     "narsai": "Narsai",
     "barsanuphius-gaza": "Barsanuphius",
     "babai-great": "Babai the Great",
-    "jacob-edessa": "Jacob of Edessa"
+    "jacob-edessa": "Jacob of Edessa",
+    "clement-rome": "Pope Clement I",
+    "papias-hierapolis": "Papias of Hierapolis",
+    "aristides-athens": "Aristides of Athens",
+    "emperor-marcus-aurelius": "Marcus Aurelius",
+    "emperor-decius": "Decius",
+    "emperor-valerian": "Valerian (emperor)",
+    "emperor-diocletian": "Diocletian",
+    "eusebius-caesarea": "Eusebius",
+    "basil": "Basil of Caesarea",
+    "ambrose": "Ambrose",
+    "emperor-theodosius-i": "Theodosius I",
+    "brigid-kildare": "Brigid of Kildare",
+    "gelasius-i": "Pope Gelasius I",
+    "hormisdas": "Pope Hormisdas",
+    "vigilius": "Pope Vigilius",
+    "agatho": "Pope Agatho",
+    "emperor-heraclius": "Heraclius",
+    "emperor-constans-ii": "Constans II",
+    "emperor-leo-iii": "Leo III the Isaurian",
+    "emperor-leo-iv": "Leo IV the Khazar",
+    "emperor-constantine-v": "Constantine V",
+    "emperor-constantine-vi": "Constantine VI",
+    "emperor-artabasdos": "Artabasdos"
   }
 }

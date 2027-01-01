@@ -36,6 +36,11 @@ CREATE TABLE images (
   commons_file TEXT NOT NULL, author TEXT NOT NULL, license TEXT NOT NULL, license_url TEXT,
   alt TEXT NOT NULL, caption TEXT, status TEXT NOT NULL
 );
+CREATE TABLE alternate_images (
+  record_id TEXT NOT NULL REFERENCES records(id), local_path TEXT NOT NULL, source_url TEXT NOT NULL,
+  commons_file TEXT NOT NULL, author TEXT NOT NULL, license TEXT NOT NULL, license_url TEXT,
+  alt TEXT NOT NULL, caption TEXT, status TEXT NOT NULL, PRIMARY KEY(record_id,local_path)
+);
 CREATE VIEW catalogue AS SELECT r.*, p.name as location, p.latitude, p.longitude, p.region,
   (SELECT min(start_year) FROM active_periods a WHERE a.record_id=r.id) as first_year,
   (SELECT max(end_year) FROM active_periods a WHERE a.record_id=r.id) as last_year

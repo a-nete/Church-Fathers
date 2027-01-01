@@ -1,6 +1,7 @@
 
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import sharp from "sharp";
 import {DatabaseSync} from "node:sqlite";
 import {records as legacy} from "../data/legacy/churchFathers.js";
 const records=JSON.parse(fs.readFileSync("src/data/catalogue.json","utf8"));
@@ -15,6 +16,8 @@ for(const r of records.filter(r=>r.provenance==="expanded")) assert.ok(r.sources
 for(const r of records){
  assert.ok(r.image&&r.image.license&&r.image.sourceUrl,"Missing licensed image for "+r.id);
  assert.ok(fs.existsSync("public"+r.image.localPath),"Missing image: "+r.id);
+ const m=await sharp("public"+r.image.localPath).metadata();
+ assert.ok(Math.max(m.width,m.height)>=640&&Math.min(m.width,m.height)>=320,"Image below resolution threshold: "+r.id);
 }
 assert.equal(db.prepare("SELECT count(*) n FROM images").get().n,records.length);
 assert.equal(db.prepare("SELECT count(*) n FROM records").get().n,records.length);
