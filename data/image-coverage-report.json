@@ -1,645 +1,140 @@
 {
   "direct": [
-    "cerdo",
-    "hegesippus",
-    "tatian",
-    "apollonius-rome",
-    "mani",
-    "phileas-thmuis",
-    "pamphilus-caesarea",
-    "amoun-nitria",
-    "nicaea",
-    "macedonius-constantinople",
-    "diodore-tarsus",
-    "optatus-milevis",
-    "sabas-goth",
-    "constantinople-381",
-    "ephesus-431",
-    "chalcedon-451",
-    "timothy-aelurus",
-    "emperor-justin-i",
-    "emperor-heraklonas",
-    "emperor-tiberius-iii"
+    "emperor-marcus-aurelius",
+    "theophilus-antioch",
+    "irenaeus-lyons",
+    "hippolytus-rome",
+    "emperor-decius",
+    "emperor-valerian",
+    "emperor-diocletian",
+    "peter-alexandria",
+    "agnes-rome",
+    "syncletica-alexandria",
+    "eustathius-antioch",
+    "emperor-theodosius-i",
+    "poemen-great",
+    "pelagius",
+    "vincent-lerins",
+    "emperor-leo-ii",
+    "brigid-kildare",
+    "emperor-anastasius-i",
+    "gelasius-i",
+    "emperor-tiberius-ii",
+    "emperor-heraclius",
+    "anastasius-persian",
+    "isaac-nineveh",
+    "agatho",
+    "andrew-crete",
+    "germanus-constantinople",
+    "emperor-leo-iii",
+    "emperor-constantine-v",
+    "emperor-leo-iv",
+    "tarasius-constantinople"
   ],
   "context": [
-    "cerinthus",
-    "hermas-rome",
-    "basilides",
-    "carpocrates",
-    "valentinus",
-    "montanus",
-    "martyrs-lyon-177",
-    "bardaisan-edessa",
-    "theodotus-byzantium",
-    "minucius-felix",
-    "praxeas",
-    "council-iconium-235",
-    "firmilian-caesarea",
-    "novatian",
-    "council-carthage-251",
-    "council-carthage-256",
-    "council-antioch-268",
-    "council-elvira-306",
-    "crispina-thagora",
-    "abitinian-martyrs",
-    "council-rome-313",
-    "council-ancyra-314",
-    "council-arles-314",
-    "council-neocaesarea-315",
-    "asterius-sophist",
-    "marcellus-ancyra",
-    "council-tyre-335",
-    "council-gangra-340",
-    "council-rome-341",
-    "photinus-sirmium",
-    "council-antioch-341",
-    "council-serdica-343",
-    "marius-victorinus",
-    "council-sirmium-351",
-    "council-sirmium-357",
-    "eudoxius-antioch",
-    "council-ancyra-358",
-    "council-ariminum-359",
-    "council-seleucia-359",
-    "council-constantinople-360",
-    "council-alexandria-362",
-    "council-lampsacus-364",
-    "sarah-desert",
-    "council-aquileia-381",
-    "council-side-383-390",
-    "theodore-mopsuestia",
-    "council-hippo-393",
-    "council-toledo-400",
-    "emperor-theodosius-ii",
-    "synod-oak-403",
-    "council-diospolis-415",
-    "council-milevis-416",
-    "julian-eclanum",
-    "council-carthage-418",
-    "council-carthage-419",
-    "council-rome-430",
-    "ibas-edessa",
-    "council-constantinople-448",
-    "council-ephesus-449",
-    "emperor-marcian",
-    "narsai",
-    "emperor-leo-i",
-    "emperor-zeno",
-    "emperor-basiliscus",
-    "council-rome-484",
-    "council-orleans-511",
-    "council-orange-529",
-    "leontius-byzantium",
-    "council-constantinople-536",
-    "john-ephesus",
-    "jacob-baradaeus",
-    "emperor-maurice",
-    "babai-great",
-    "sergius-constantinople",
-    "cyrus-alexandria",
-    "emperor-constantine-iii",
-    "ishoyahb-iii",
-    "lateran-649",
-    "balthild",
-    "council-hatfield-680",
-    "jacob-edessa",
-    "council-trullo-692",
-    "emperor-leontios",
-    "emperor-philippikos",
-    "council-rome-731",
-    "timothy-i"
+    "clement-rome",
+    "papias-hierapolis",
+    "aristides-athens",
+    "justin-martyr",
+    "artemon",
+    "origen",
+    "gregory-thaumaturgus",
+    "dionysius-alexandria",
+    "fructuosus-tarragona",
+    "methodius-olympus",
+    "lactantius",
+    "eusebius-caesarea",
+    "alexander-alexandria",
+    "donatus-magnus",
+    "pachomius",
+    "macarius-egyptian",
+    "aphrahat",
+    "cyril-jerusalem",
+    "basil",
+    "eunomius-cyzicus",
+    "epiphanius-salamis",
+    "gregory-nazianzus",
+    "gregory-nyssa",
+    "ambrose",
+    "evagrius-ponticus",
+    "jovinian",
+    "pulcheria",
+    "theodoret-cyrrhus",
+    "proterius-alexandria",
+    "severus-antioch",
+    "hormisdas",
+    "kaleb-aksum",
+    "vigilius",
+    "eutychius-constantinople",
+    "columba-iona",
+    "john-climacus",
+    "sophronius-jerusalem",
+    "emperor-constans-ii",
+    "hilda-whitby",
+    "john-damascus",
+    "emperor-anastasios-ii",
+    "cosmas-maiuma",
+    "emperor-artabasdos",
+    "emperor-constantine-vi"
   ],
   "reused": [
     {
       "id": "noetus-smyrna",
-      "related": "hippolytus-rome"
+      "related": "polycarp-smyrna"
     },
     {
       "id": "julius-africanus",
-      "related": "eusebius-caesarea"
-    },
-    {
-      "id": "maximilian-tebessa",
-      "related": "scillitan-martyrs"
+      "related": "emperor-constantine"
     },
     {
       "id": "arnobius-sicca",
-      "related": "lactantius"
+      "related": "tertullian"
     },
     {
-      "id": "council-philippopolis-343",
-      "related": "emperor-constantius-ii"
+      "id": "agape-chionia-irene",
+      "related": "emperor-galerius"
     },
     {
-      "id": "council-milan-355",
-      "related": "emperor-constantius-ii"
-    },
-    {
-      "id": "apollinaris-laodicea",
-      "related": "cyril-alexandria"
+      "id": "hilary-poitiers",
+      "related": "athanasius"
     },
     {
       "id": "council-laodicea-363-381",
-      "related": "basil"
+      "related": "emperor-julian"
     },
     {
       "id": "priscillian-avila",
-      "related": "ambrose"
+      "related": "emperor-theodosius-i"
     },
     {
       "id": "council-saragossa-380",
-      "related": "priscillian-avila"
+      "related": "vincent-saragossa"
     },
     {
       "id": "council-bordeaux-384",
-      "related": "ambrose"
-    },
-    {
-      "id": "council-carthage-397",
-      "related": "augustine"
+      "related": "emperor-theodosius-i"
     },
     {
       "id": "council-dvin-506",
       "related": "emperor-anastasius-i"
     },
     {
-      "id": "barsanuphius-gaza",
-      "related": "dorotheus-gaza"
-    },
-    {
-      "id": "council-toledo-633",
-      "related": "isidore-seville"
-    },
-    {
       "id": "council-hieria-754",
-      "related": "emperor-constantine-v"
+      "related": "stephen-younger"
     }
   ],
-  "upgraded": [
-    "emperor-trajan",
-    "ignatius-antioch",
-    "polycarp-smyrna",
-    "emperor-hadrian",
-    "melito-sardis",
-    "athenagoras-athens",
-    "clement-alexandria",
-    "emperor-septimius-severus",
-    "tertullian",
-    "perpetua-felicity",
-    "cyprian",
-    "antony-great",
-    "irenaeus-sirmium",
-    "emperor-galerius",
-    "emperor-constantine",
-    "emperor-licinius",
-    "arius",
-    "athanasius",
-    "ephrem",
-    "emperor-constantius-ii",
-    "macrina-younger",
-    "emperor-julian",
-    "moses-black",
-    "jerome",
-    "john-chrysostom",
-    "paulinus-nola",
-    "augustine",
-    "john-cassian",
-    "cyril-alexandria",
-    "nestorius",
-    "leo-great",
-    "dorotheus-gaza",
-    "emperor-phocas",
-    "theodore-canterbury",
-    "adomnan"
-  ],
-  "small": [
-    {
-      "id": "clement-rome",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "papias-hierapolis",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "aristides-athens",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "justin-martyr",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "emperor-marcus-aurelius",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "theophilus-antioch",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "irenaeus-lyons",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "noetus-smyrna",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "artemon",
-      "width": 201,
-      "height": 318
-    },
-    {
-      "id": "hippolytus-rome",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "origen",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "julius-africanus",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "gregory-thaumaturgus",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "dionysius-alexandria",
-      "width": 351,
-      "height": 452
-    },
-    {
-      "id": "emperor-decius",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "emperor-valerian",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "fructuosus-tarragona",
-      "width": 247,
-      "height": 373
-    },
-    {
-      "id": "emperor-diocletian",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "methodius-olympus",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "arnobius-sicca",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "peter-alexandria",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "lactantius",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "agape-chionia-irene",
-      "width": 334,
-      "height": 600
-    },
-    {
-      "id": "agnes-rome",
-      "width": 365,
-      "height": 600
-    },
-    {
-      "id": "eusebius-caesarea",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "alexander-alexandria",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "donatus-magnus",
-      "width": 257,
-      "height": 252
-    },
-    {
-      "id": "pachomius",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "syncletica-alexandria",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "eustathius-antioch",
-      "width": 400,
-      "height": 200
-    },
-    {
-      "id": "macarius-egyptian",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "aphrahat",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "cyril-jerusalem",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "hilary-poitiers",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "basil",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "eunomius-cyzicus",
-      "width": 253,
-      "height": 255
-    },
-    {
-      "id": "council-laodicea-363-381",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "epiphanius-salamis",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "gregory-nazianzus",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "priscillian-avila",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "gregory-nyssa",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "ambrose",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "emperor-theodosius-i",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "council-saragossa-380",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "evagrius-ponticus",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "council-bordeaux-384",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "jovinian",
-      "width": 292,
-      "height": 346
-    },
-    {
-      "id": "poemen-great",
-      "width": 336,
-      "height": 450
-    },
-    {
-      "id": "pelagius",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "pulcheria",
-      "width": 179,
-      "height": 558
-    },
-    {
-      "id": "theodoret-cyrrhus",
-      "width": 371,
-      "height": 459
-    },
-    {
-      "id": "vincent-lerins",
-      "width": 400,
-      "height": 400
-    },
-    {
-      "id": "proterius-alexandria",
-      "width": 358,
-      "height": 523
-    },
-    {
-      "id": "emperor-leo-ii",
-      "width": 196,
-      "height": 195
-    },
-    {
-      "id": "brigid-kildare",
-      "width": 214,
-      "height": 300
-    },
-    {
-      "id": "emperor-anastasius-i",
-      "width": 500,
-      "height": 257
-    },
-    {
-      "id": "gelasius-i",
-      "width": 432,
-      "height": 597
-    },
-    {
-      "id": "severus-antioch",
-      "width": 284,
-      "height": 577
-    },
-    {
-      "id": "council-dvin-506",
-      "width": 500,
-      "height": 257
-    },
-    {
-      "id": "hormisdas",
-      "width": 222,
-      "height": 222
-    },
-    {
-      "id": "kaleb-aksum",
-      "width": 500,
-      "height": 247
-    },
-    {
-      "id": "vigilius",
-      "width": 186,
-      "height": 139
-    },
-    {
-      "id": "eutychius-constantinople",
-      "width": 395,
-      "height": 600
-    },
-    {
-      "id": "columba-iona",
-      "width": 337,
-      "height": 577
-    },
-    {
-      "id": "emperor-tiberius-ii",
-      "width": 500,
-      "height": 237
-    },
-    {
-      "id": "john-climacus",
-      "width": 385,
-      "height": 546
-    },
-    {
-      "id": "emperor-heraclius",
-      "width": 300,
-      "height": 300
-    },
-    {
-      "id": "anastasius-persian",
-      "width": 300,
-      "height": 400
-    },
-    {
-      "id": "sophronius-jerusalem",
-      "width": 249,
-      "height": 450
-    },
-    {
-      "id": "emperor-constans-ii",
-      "width": 325,
-      "height": 159
-    },
-    {
-      "id": "hilda-whitby",
-      "width": 298,
-      "height": 401
-    },
-    {
-      "id": "isaac-nineveh",
-      "width": 250,
-      "height": 378
-    },
-    {
-      "id": "agatho",
-      "width": 150,
-      "height": 147
-    },
-    {
-      "id": "andrew-crete",
-      "width": 351,
-      "height": 450
-    },
-    {
-      "id": "john-damascus",
-      "width": 364,
-      "height": 574
-    },
-    {
-      "id": "emperor-anastasios-ii",
-      "width": 500,
-      "height": 234
-    },
-    {
-      "id": "germanus-constantinople",
-      "width": 400,
-      "height": 381
-    },
-    {
-      "id": "emperor-leo-iii",
-      "width": 600,
-      "height": 300
-    },
-    {
-      "id": "cosmas-maiuma",
-      "width": 151,
-      "height": 380
-    },
-    {
-      "id": "emperor-constantine-v",
-      "width": 600,
-      "height": 300
-    },
-    {
-      "id": "emperor-artabasdos",
-      "width": 399,
-      "height": 193
-    },
-    {
-      "id": "council-hieria-754",
-      "width": 600,
-      "height": 300
-    },
-    {
-      "id": "emperor-leo-iv",
-      "width": 500,
-      "height": 231
-    },
-    {
-      "id": "emperor-constantine-vi",
-      "width": 397,
-      "height": 392
-    },
-    {
-      "id": "tarasius-constantinople",
-      "width": 455,
-      "height": 361
-    }
-  ],
+  "upgraded": [],
+  "small": [],
   "errors": [],
+  "previousPass": {
+    "total": 294,
+    "illustrated": 294,
+    "direct": 20,
+    "context": 86,
+    "reused": 16,
+    "upgraded": 35
+  },
+  "qualityReplacements": 85,
   "total": 294,
   "illustrated": 294
 }
