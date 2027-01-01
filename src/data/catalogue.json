@@ -35,7 +35,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/cerinthus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+      "commonsFile": "File:Ephesus Celsus Library Façade.jpg",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Cerinthus — Contextual illustration from the article on Ephesus; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Ephesus; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "clement-rome",
@@ -124,13 +134,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-trajan.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATraianus%20Glyptothek%20Munich%20336.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traianus_Glyptothek_Munich_336.jpg",
       "commonsFile": "File:Traianus Glyptothek Munich 336.jpg",
       "author": "Unknown artistUnknown artist",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ATraianus%20Glyptothek%20Munich%20336.jpg",
-      "alt": "Trajan (Roman Emperor)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Traianus_Glyptothek_Munich_336.jpg",
+      "alt": "Trajan — Historical illustration associated with Trajan.",
+      "caption": "Historical illustration associated with Trajan.",
       "imageStatus": "strong"
     }
   },
@@ -170,7 +180,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/hermas-rome.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_catacomb.jpg",
+      "commonsFile": "File:Madonna catacomb.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Madonna_catacomb.jpg",
+      "alt": "Hermas — Contextual illustration from the article on Catacomb of Priscilla; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Catacomb of Priscilla; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "ignatius-antioch",
@@ -211,13 +231,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/ignatius-antioch.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIgnatius%20of%20Antioch.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ignatius_of_Antioch.jpg",
       "commonsFile": "File:Ignatius of Antioch.jpg",
       "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AIgnatius%20of%20Antioch.jpg",
-      "alt": "Ignatius of Antioch (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ignatius_of_Antioch.jpg",
+      "alt": "Ignatius of Antioch — Historical illustration associated with Ignatius of Antioch.",
+      "caption": "Historical illustration associated with Ignatius of Antioch.",
       "imageStatus": "acceptable"
     }
   },
@@ -307,13 +327,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/polycarp-smyrna.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APolycarp.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polycarp.jpg",
       "commonsFile": "File:Polycarp.jpg",
-      "author": "Unknown",
+      "author": "Unspecified",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3APolycarp.jpg",
-      "alt": "Polycarp (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Polycarp.jpg",
+      "alt": "Polycarp of Smyrna — Historical illustration associated with Polycarp of Smyrna.",
+      "caption": "Historical illustration associated with Polycarp of Smyrna.",
       "imageStatus": "acceptable"
     }
   },
@@ -355,13 +375,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-hadrian.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABust%20Hadrian%20Musei%20Capitolini%20MC817.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg",
       "commonsFile": "File:Bust Hadrian Musei Capitolini MC817.jpg",
       "author": "Marie-Lan Nguyen",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ABust%20Hadrian%20Musei%20Capitolini%20MC817.jpg",
-      "alt": "Hadrian (Roman Emperor)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bust_Hadrian_Musei_Capitolini_MC817.jpg",
+      "alt": "Hadrian — Historical illustration associated with Hadrian.",
+      "caption": "Historical illustration associated with Hadrian.",
       "imageStatus": "strong"
     }
   },
@@ -401,7 +421,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/basilides.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG",
+      "commonsFile": "File:San Stefano Grand Plaza.JPG",
+      "author": "TheEgyptian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Basilides — Contextual illustration from the article on Alexandria; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Alexandria; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "aristides-athens",
@@ -487,7 +517,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/carpocrates.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:...Catacombsa.jpg",
+      "commonsFile": "File:...Catacombsa.jpg",
+      "author": "Bilal Detailz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Carpocrates — Contextual illustration from the article on Catacombs of Kom El Shoqafa; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Catacombs of Kom El Shoqafa; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "cerdo",
@@ -525,7 +565,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/cerdo.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerdo_Cerdo_hereticus_(titel_op_object)_Liber_Chronicarum_(serietitel),_RP-P-2016-49-78-5_(cropped).jpg",
+      "commonsFile": "File:Cerdo Cerdo hereticus (titel op object) Liber Chronicarum (serietitel), RP-P-2016-49-78-5 (cropped).jpg",
+      "author": "Rijksmuseum",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Cerdo — Illustration associated with the article on Cerdo (Gnostic); not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Cerdo (Gnostic); not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "valentinus",
@@ -563,7 +613,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/valentinus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Evangelio_de_Tom%C3%A1s-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png",
+      "commonsFile": "File:El Evangelio de Tomás-Gospel of Thomas- Codex II Manuscritos de Nag Hammadi-The Nag Hammadi manuscripts.png",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:El_Evangelio_de_Tom%C3%A1s-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png",
+      "alt": "Valentinus — Contextual illustration from the article on Nag Hammadi library; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Nag Hammadi library; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "marcion-sinope",
@@ -649,7 +709,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/hegesippus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hegesippus_Egesippus_Nuremberg_Chronicle_cropped.png",
+      "commonsFile": "File:Hegesippus Egesippus Nuremberg Chronicle cropped.png",
+      "author": "Michel Wolgemut (atelier van)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hegesippus_Egesippus_Nuremberg_Chronicle_cropped.png",
+      "alt": "Hegesippus — Illustration associated with the article on Hegesippus (chronicler); not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Hegesippus (chronicler); not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "justin-martyr",
@@ -736,7 +806,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/tatian.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephrem%27s_Commentary_on_the_Diatessaron.jpg",
+      "commonsFile": "File:Ephrem's Commentary on the Diatessaron.jpg",
+      "author": "Ephrem the Syrian",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ephrem%27s_Commentary_on_the_Diatessaron.jpg",
+      "alt": "Tatian — Manuscript of Ephrem's commentary on Tatian's Diatessaron; textual context, not a likeness.",
+      "caption": "Manuscript of Ephrem's commentary on Tatian's Diatessaron; textual context, not a likeness.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "melito-sardis",
@@ -776,13 +856,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/melito-sardis.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AH.%20Melito%20van%20Sardes%2C%20kerkvader%20Melito%20Bisschop%20van%20Sardis.%20Onderwysende%20inde%20Cristelyke%20Godsdienst%20(titel%20op%20object)%2C%20RP-P-1896-A-19368-1267.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H._Melito_van_Sardes,_kerkvader_Melito_Bisschop_van_Sardis._Onderwysende_inde_Cristelyke_Godsdienst_(titel_op_object),_RP-P-1896-A-19368-1267.jpg",
       "commonsFile": "File:H. Melito van Sardes, kerkvader Melito Bisschop van Sardis. Onderwysende inde Cristelyke Godsdienst (titel op object), RP-P-1896-A-19368-1267.jpg",
       "author": "Rijksmuseum",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "alt": "Melito of Sardis (Church Father)",
-      "caption": null,
+      "alt": "Melito of Sardis — Historical illustration associated with Melito of Sardis.",
+      "caption": "Historical illustration associated with Melito of Sardis.",
       "imageStatus": "acceptable"
     }
   },
@@ -822,7 +902,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/montanus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey_ancient_region_map_phrygia.gif",
+      "commonsFile": "File:Turkey ancient region map phrygia.gif",
+      "author": "No machine-readable author provided. Amizzoni~commonswiki assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Montanus — Contextual illustration from the article on Phrygia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Phrygia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-marcus-aurelius",
@@ -959,13 +1049,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/athenagoras-athens.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGreek%20Icon%20of%20Saint%20Athenagoras%20of%20Athens.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greek_Icon_of_Saint_Athenagoras_of_Athens.jpg",
       "commonsFile": "File:Greek Icon of Saint Athenagoras of Athens.jpg",
       "author": "Unknown authorUnknown author",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AGreek%20Icon%20of%20Saint%20Athenagoras%20of%20Athens.jpg",
-      "alt": "Athenagoras of Athens (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Greek_Icon_of_Saint_Athenagoras_of_Athens.jpg",
+      "alt": "Athenagoras of Athens — Historical illustration associated with Athenagoras of Athens.",
+      "caption": "Historical illustration associated with Athenagoras of Athens.",
       "imageStatus": "acceptable"
     }
   },
@@ -1055,7 +1145,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/martyrs-lyon-177.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amphith%C3%A9%C3%A2tre_des_Trois_Gaules_Lyon.jpg",
+      "commonsFile": "File:Amphithéâtre des Trois Gaules Lyon.jpg",
+      "author": "Cqui",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Martyrs of Lyon and Vienne — Contextual illustration from the article on Amphitheatre of the Three Gauls; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Amphitheatre of the Three Gauls; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "bardaisan-edessa",
@@ -1093,7 +1193,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/bardaisan-edessa.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l_park_9401.jpg",
+      "commonsFile": "File:Balıklıgöl park 9401.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Bardaisan of Edessa — Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "scillitan-martyrs",
@@ -1181,7 +1291,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/apollonius-rome.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philemon_and_Apollonius_of_Antinoe_(Menologion_of_Basil_II).jpg",
+      "commonsFile": "File:Philemon and Apollonius of Antinoe (Menologion of Basil II).jpg",
+      "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Philemon_and_Apollonius_of_Antinoe_(Menologion_of_Basil_II).jpg",
+      "alt": "Apollonius of Rome — Illustration associated with the article on Apollonius the Apologist; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Apollonius the Apologist; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "clement-alexandria",
@@ -1222,13 +1342,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/clement-alexandria.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AClement%20alexandrin.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clement_alexandrin.jpg",
       "commonsFile": "File:Clement alexandrin.jpg",
       "author": "André Thévet",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AClement%20alexandrin.jpg",
-      "alt": "Clement of Alexandria (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Clement_alexandrin.jpg",
+      "alt": "Clement of Alexandria — Historical illustration associated with Clement of Alexandria.",
+      "caption": "Historical illustration associated with Clement of Alexandria.",
       "imageStatus": "acceptable"
     }
   },
@@ -1268,7 +1388,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/hippolytus-rome.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHippolytus%20martyrdom.jpg",
+      "commonsFile": "File:Hippolytus martyrdom.jpg",
+      "author": "Richard de Montbaston et collaborateurs",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AHippolytus%20martyrdom.jpg",
+      "alt": "Related historical context: Hippolytus of Rome.  This image does not depict Noetus of Smyrna.",
+      "caption": "Related historical context: Hippolytus of Rome.  This image does not depict Noetus of Smyrna.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "serapion-antioch",
@@ -1354,7 +1484,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/theodotus-byzantium.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_catacomb.jpg",
+      "commonsFile": "File:Madonna catacomb.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Madonna_catacomb.jpg",
+      "alt": "Theodotus of Byzantium — Contextual illustration from the article on Catacomb of Priscilla; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Catacomb of Priscilla; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-septimius-severus",
@@ -1395,13 +1535,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-septimius-severus.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASeptimius%20Severus%20Glyptothek%20Munich%20357%20cropped.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Septimius_Severus_Glyptothek_Munich_357_cropped.jpg",
       "commonsFile": "File:Septimius Severus Glyptothek Munich 357 cropped.jpg",
-      "author": "Unknown",
+      "author": "Unspecified",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ASeptimius%20Severus%20Glyptothek%20Munich%20357%20cropped.jpg",
-      "alt": "Septimius Severus (Roman Emperor)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Septimius_Severus_Glyptothek_Munich_357_cropped.jpg",
+      "alt": "Septimius Severus — Historical illustration associated with Septimius Severus.",
+      "caption": "Historical illustration associated with Septimius Severus.",
       "imageStatus": "strong"
     }
   },
@@ -1443,13 +1583,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/tertullian.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATertullian2.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tertullian2.png",
       "commonsFile": "File:Tertullian2.png",
       "author": "André Thevet",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ATertullian2.png",
-      "alt": "Tertullian (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tertullian2.png",
+      "alt": "Tertullian — Historical illustration associated with Tertullian.",
+      "caption": "Historical illustration associated with Tertullian.",
       "imageStatus": "acceptable"
     }
   },
@@ -1585,7 +1725,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/minucius-felix.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_place_des_corporations_(Ostia_Antica)_(5900530118).jpg",
+      "commonsFile": "File:La place des corporations (Ostia Antica) (5900530118).jpg",
+      "author": "Jean-Pierre Dalbéra from Paris, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Minucius Felix — Contextual illustration from the article on Ostia Antica; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Ostia Antica; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "praxeas",
@@ -1623,7 +1773,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/praxeas.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montage_ville_de_Carthage.png",
+      "commonsFile": "File:Montage ville de Carthage.png",
+      "author": "ELEL09, montage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Praxeas — Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "origen",
@@ -1713,13 +1873,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/perpetua-felicity.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APerpetua%2C%20Felicitas%2C%20Revocatus%2C%20Saturninus%20and%20Secundulus%20(Menologion%20of%20Basil%20II).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perpetua,_Felicitas,_Revocatus,_Saturninus_and_Secundulus_(Menologion_of_Basil_II).jpg",
       "commonsFile": "File:Perpetua, Felicitas, Revocatus, Saturninus and Secundulus (Menologion of Basil II).jpg",
       "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3APerpetua%2C%20Felicitas%2C%20Revocatus%2C%20Saturninus%20and%20Secundulus%20(Menologion%20of%20Basil%20II).jpg",
-      "alt": "Perpetua and Felicity (Martyr)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Perpetua,_Felicitas,_Revocatus,_Saturninus_and_Secundulus_(Menologion_of_Basil_II).jpg",
+      "alt": "Perpetua and Felicity — Historical illustration associated with Perpetua and Felicity.",
+      "caption": "Historical illustration associated with Perpetua and Felicity.",
       "imageStatus": "acceptable"
     }
   },
@@ -1807,7 +1967,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/eusebius-caesarea.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEusebius.jpg",
+      "commonsFile": "File:Eusebius.jpg",
+      "author": "Artaud de Montor, Alexis François",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AEusebius.jpg",
+      "alt": "Related historical context: Eusebius of Caesarea.  This image does not depict Julius Africanus.",
+      "caption": "Related historical context: Eusebius of Caesarea.  This image does not depict Julius Africanus.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "council-iconium-235",
@@ -1846,7 +2016,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-iconium-235.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konyaaltincarsi.jpg",
+      "commonsFile": "File:Konyaaltincarsi.jpg",
+      "author": "Konya Karatay Belediyesi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Council of Iconium — Contextual illustration from the article on Konya; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Konya; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "firmilian-caesarea",
@@ -1884,7 +2064,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/firmilian-caesarea.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Erciyes_(Argaeus),_Turkey_(31870998063).jpg",
+      "commonsFile": "File:Mount Erciyes (Argaeus), Turkey (31870998063).jpg",
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Firmilian of Caesarea — Contextual illustration from the article on Kayseri; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Kayseri; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "novatian",
@@ -1922,7 +2112,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/novatian.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rom,_Calixtus-Katakombe,_Eingangstor_zum_Park_der_Katakombe.jpg",
+      "commonsFile": "File:Rom, Calixtus-Katakombe, Eingangstor zum Park der Katakombe.jpg",
+      "author": "Dnalor 01",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Novatian — Contextual illustration from the article on Catacomb of Callixtus; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Catacomb of Callixtus; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "gregory-thaumaturgus",
@@ -2008,7 +2208,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/mani.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mani,_the_prophet.jpg",
+      "commonsFile": "File:Mani, the prophet.jpg",
+      "author": "Mladifilozof",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mani,_the_prophet.jpg",
+      "alt": "Mani — Traditional depiction of Mani, not a contemporary likeness.",
+      "caption": "Traditional depiction of Mani, not a contemporary likeness.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "dionysius-alexandria",
@@ -2096,13 +2306,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/cyprian.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHeiliger%20Cyprianus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heiliger_Cyprianus.jpg",
       "commonsFile": "File:Heiliger Cyprianus.jpg",
       "author": "Master of Messkirch",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AHeiliger%20Cyprianus.jpg",
-      "alt": "Cyprian (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Heiliger_Cyprianus.jpg",
+      "alt": "Cyprian of Carthage — Historical illustration associated with Cyprian of Carthage.",
+      "caption": "Historical illustration associated with Cyprian of Carthage.",
       "imageStatus": "acceptable"
     }
   },
@@ -2192,7 +2402,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-carthage-251.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montage_ville_de_Carthage.png",
+      "commonsFile": "File:Montage ville de Carthage.png",
+      "author": "ELEL09, montage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Carthage — Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-valerian",
@@ -2280,7 +2500,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-carthage-256.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonine_Baths_at_Carthage.jpg",
+      "commonsFile": "File:Antonine Baths at Carthage.jpg",
+      "author": "Institute for the Study of the Ancient World",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Council of Carthage — Contextual illustration from the article on Baths of Antoninus; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Baths of Antoninus; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "lawrence-rome",
@@ -2465,7 +2695,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-antioch-268.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChurchSaintPeterAntakya.jpg",
+      "commonsFile": "File:ChurchSaintPeterAntakya.jpg",
+      "author": "Carole Raddato",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Council of Antioch — Contextual illustration from the article on Church of Saint Peter; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Church of Saint Peter; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-diocletian",
@@ -2554,13 +2794,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/antony-great.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASaint%20Anthony%20(Damaskinos).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Anthony_(Damaskinos).png",
       "commonsFile": "File:Saint Anthony (Damaskinos).png",
       "author": "Michael Damaskinos",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ASaint%20Anthony%20(Damaskinos).png",
-      "alt": "Anthony the Great (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Saint_Anthony_(Damaskinos).png",
+      "alt": "Antony the Great — Historical illustration associated with Antony the Great.",
+      "caption": "Historical illustration associated with Antony the Great.",
       "imageStatus": "acceptable"
     }
   },
@@ -2649,7 +2889,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/scillitan-martyrs.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roma-sangiovanniepaolo01.jpg",
+      "commonsFile": "File:Roma-sangiovanniepaolo01.jpg",
+      "author": "Patrick Denker",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Related historical context: Scillitan Martyrs. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict Maximilian of Tebessa.",
+      "caption": "Related historical context: Scillitan Martyrs. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict Maximilian of Tebessa.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "arnobius-sicca",
@@ -2687,7 +2937,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/lactantius.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALactantius.jpg",
+      "commonsFile": "File:Lactantius.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ALactantius.jpg",
+      "alt": "Related historical context: Lactantius.  This image does not depict Arnobius of Sicca.",
+      "caption": "Related historical context: Lactantius.  This image does not depict Arnobius of Sicca.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "council-elvira-306",
@@ -2726,7 +2986,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-elvira-306.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granada_(25987961022).jpg",
+      "commonsFile": "File:Granada (25987961022).jpg",
+      "author": "Brett Hodnett",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Council of Elvira — Contextual illustration from the article on Granada; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Granada; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "peter-alexandria",
@@ -3008,7 +3278,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/crispina-thagora.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%A9bessa_Province.jpg",
+      "commonsFile": "File:Tébessa Province.jpg",
+      "author": "Takiva",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Crispina of Thagora — Contextual illustration from the article on Tébessa; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Tébessa; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "eulalia-merida",
@@ -3102,7 +3382,7 @@
       "commonsFile": "File:Жития Святых (1903-1911) - икона 07262 Ириней.png",
       "author": "Unknown authorUnknown author",
       "license": "Public domain",
-      "licenseUrl": "",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D1%82%D0%B8%D1%8F_%D0%A1%D0%B2%D1%8F%D1%82%D1%8B%D1%85_(1903-1911)_-_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_07262_%D0%98%D1%80%D0%B8%D0%BD%D0%B5%D0%B9.png",
       "alt": "Irenaeus of Sirmium — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "imageStatus": "entity-linked"
@@ -3145,7 +3425,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/abitinian-martyrs.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montage_ville_de_Carthage.png",
+      "commonsFile": "File:Montage ville de Carthage.png",
+      "author": "ELEL09, montage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Martyrs of Abitinae — Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "vincent-saragossa",
@@ -3235,13 +3525,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-galerius.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARomuliana%20Galerius%20head.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romuliana_Galerius_head.jpg",
       "commonsFile": "File:Romuliana Galerius head.jpg",
       "author": "Shinjirod",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "alt": "Galerius (Roman Emperor)",
-      "caption": null,
+      "alt": "Galerius — Historical illustration associated with Galerius.",
+      "caption": "Historical illustration associated with Galerius.",
       "imageStatus": "strong"
     }
   },
@@ -3282,7 +3572,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/phileas-thmuis.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acts_of_Phileas_and_a_Greek_Psalter_(CBL_BP_XV._f.4r).jpg",
+      "commonsFile": "File:Acts of Phileas and a Greek Psalter (CBL BP XV. f.4r).jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Acts_of_Phileas_and_a_Greek_Psalter_(CBL_BP_XV._f.4r).jpg",
+      "alt": "Phileas of Thmuis — Illustration associated with the article on Phileas and Philoromus; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Phileas and Philoromus; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "emperor-constantine",
@@ -3323,13 +3623,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-constantine.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARome-Capitole-StatueConstantin.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rome-Capitole-StatueConstantin.jpg",
       "commonsFile": "File:Rome-Capitole-StatueConstantin.jpg",
       "author": "Jean-Christophe BENOIST",
       "license": "CC BY 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-      "alt": "Constantine the Great (Roman Emperor)",
-      "caption": null,
+      "alt": "Constantine the Great — Historical illustration associated with Constantine the Great.",
+      "caption": "Historical illustration associated with Constantine the Great.",
       "imageStatus": "strong"
     }
   },
@@ -3372,13 +3672,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-licinius.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABronze%20bust%20of%20Licinius.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_bust_of_Licinius.jpg",
       "commonsFile": "File:Bronze bust of Licinius.jpg",
       "author": "https://www.flickr.com/photos/annedavid2012/",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ABronze%20bust%20of%20Licinius.jpg",
-      "alt": "Licinius (Roman Emperor)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bronze_bust_of_Licinius.jpg",
+      "alt": "Licinius — Historical illustration associated with Licinius.",
+      "caption": "Historical illustration associated with Licinius.",
       "imageStatus": "strong"
     }
   },
@@ -3419,7 +3719,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/pamphilus-caesarea.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porphyrius,_Julian,_Theodulus_at_Caesaria_(Menologion_of_Basil_II).jpeg",
+      "commonsFile": "File:Porphyrius, Julian, Theodulus at Caesaria (Menologion of Basil II).jpeg",
+      "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Porphyrius,_Julian,_Theodulus_at_Caesaria_(Menologion_of_Basil_II).jpeg",
+      "alt": "Pamphilus of Caesarea and Companions — Byzantine manuscript illumination of Pamphilus's fellow martyrs at Caesarea.",
+      "caption": "Byzantine manuscript illumination of Pamphilus's fellow martyrs at Caesarea.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "eusebius-caesarea",
@@ -3603,7 +3913,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-rome-313.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg",
+      "commonsFile": "File:Arch of Constantine (Rome) - South side, from Via triumphalis.jpg",
+      "author": "NikonZ7II",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Rome — Contextual illustration from the article on Arch of Constantine; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Arch of Constantine; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "donatus-magnus",
@@ -3690,7 +4010,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-ancyra-314.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AugustusAnkara2.jpg",
+      "commonsFile": "File:AugustusAnkara2.jpg",
+      "author": "Klaus-Peter Simon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Ancyra — Contextual illustration from the article on Temple of Augustus and Rome; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Temple of Augustus and Rome; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-arles-314",
@@ -3729,7 +4059,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-arles-314.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FranceArlesArenes_07-2010.jpg",
+      "commonsFile": "File:FranceArlesArenes 07-2010.jpg",
+      "author": "Rolf Süssbrich",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Arles — Contextual illustration from the article on Arles Amphitheatre; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Arles Amphitheatre; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-neocaesarea-315",
@@ -3768,7 +4108,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-neocaesarea-315.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niksar,KaleSW.jpg",
+      "commonsFile": "File:Niksar,KaleSW.jpg",
+      "author": "Bertramz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Neocaesarea — Contextual illustration from the article on Niksar; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Niksar; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "arius",
@@ -3808,13 +4158,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/arius.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AArius%20p%C3%BCsp%C3%B6k.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arius_p%C3%BCsp%C3%B6k.jpg",
       "commonsFile": "File:Arius püspök.jpg",
       "author": "Unknown authorUnknown author",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AArius%20p%C3%BCsp%C3%B6k.jpg",
-      "alt": "Arius (Contested Teacher)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Arius_p%C3%BCsp%C3%B6k.jpg",
+      "alt": "Arius — Historical illustration associated with Arius.",
+      "caption": "Historical illustration associated with Arius.",
       "imageStatus": "acceptable"
     }
   },
@@ -3854,7 +4204,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/amoun-nitria.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sant_Amon_CauFerrat_Escriptori_mallorca_sXVII(1)_3876_-_Copy.jpg",
+      "commonsFile": "File:Sant Amon CauFerrat Escriptori mallorca sXVII(1) 3876 - Copy.jpg",
+      "author": "Amadalvarez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Amoun of Nitria — Illustration associated with the article on Saint Amun; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Saint Amun; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "asterius-sophist",
@@ -3892,7 +4252,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/asterius-sophist.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg",
+      "commonsFile": "File:Cappadocia balloon trip, Ortahisar Castle (11893715185).jpg",
+      "author": "Arian Zwegers from Brussels, Belgium",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Asterius the Sophist — Contextual illustration from the article on Cappadocia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Cappadocia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "forty-martyrs-sebaste",
@@ -4077,13 +4447,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/athanasius.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIkone%20Athanasius%20von%20Alexandria.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ikone_Athanasius_von_Alexandria.jpg",
       "commonsFile": "File:Ikone Athanasius von Alexandria.jpg",
-      "author": "Unknown",
+      "author": "Unspecified",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AIkone%20Athanasius%20von%20Alexandria.jpg",
-      "alt": "Athanasius of Alexandria (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ikone_Athanasius_von_Alexandria.jpg",
+      "alt": "Athanasius of Alexandria — Historical illustration associated with Athanasius of Alexandria.",
+      "caption": "Historical illustration associated with Athanasius of Alexandria.",
       "imageStatus": "acceptable"
     }
   },
@@ -4184,7 +4554,17 @@
       }
     ],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/nicaea.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicaea_icon.jpg",
+      "commonsFile": "File:Nicaea icon.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nicaea_icon.jpg",
+      "alt": "First Council of Nicaea — Later icon traditionally depicting the First Council of Nicaea; the creed held in the icon reflects later reception.",
+      "caption": "Later icon traditionally depicting the First Council of Nicaea; the creed held in the icon reflects later reception.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "marcellus-ancyra",
@@ -4222,7 +4602,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/marcellus-ancyra.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AugustusAnkara2.jpg",
+      "commonsFile": "File:AugustusAnkara2.jpg",
+      "author": "Klaus-Peter Simon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Marcellus of Ancyra — Contextual illustration from the article on Temple of Augustus and Rome; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Temple of Augustus and Rome; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "ephrem",
@@ -4262,13 +4652,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/ephrem.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEphrem%20the%20Syrian%20(mosaic%20in%20Nea%20Moni).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephrem_the_Syrian_(mosaic_in_Nea_Moni).jpg",
       "commonsFile": "File:Ephrem the Syrian (mosaic in Nea Moni).jpg",
       "author": "AnonymousUnknown author",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AEphrem%20the%20Syrian%20(mosaic%20in%20Nea%20Moni).jpg",
-      "alt": "Ephrem the Syrian (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ephrem_the_Syrian_(mosaic_in_Nea_Moni).jpg",
+      "alt": "Ephrem the Syrian — Historical illustration associated with Ephrem the Syrian.",
+      "caption": "Historical illustration associated with Ephrem the Syrian.",
       "imageStatus": "acceptable"
     }
   },
@@ -4404,7 +4794,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-tyre-335.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SubmergedEgyptianHarbour_TyreSour_Lebanon_RomanDeckert04112019.jpg",
+      "commonsFile": "File:SubmergedEgyptianHarbour TyreSour Lebanon RomanDeckert04112019.jpg",
+      "author": "RomanDeckert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Tyre — Contextual illustration from the article on Tyre, Lebanon; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Tyre, Lebanon; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "macarius-alexandria",
@@ -4541,13 +4941,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-constantius-ii.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABust%20of%20Constantius%20II%20(Mary%20Harrsch).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Constantius_II_(Mary_Harrsch).jpg",
       "commonsFile": "File:Bust of Constantius II (Mary Harrsch).jpg",
       "author": "Mary Harrsch",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "alt": "Constantius II (Roman Emperor)",
-      "caption": null,
+      "alt": "Constantius II — Historical illustration associated with Constantius II.",
+      "caption": "Historical illustration associated with Constantius II.",
       "imageStatus": "strong"
     }
   },
@@ -4588,7 +4988,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-gangra-340.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_view_of_%C3%87ank%C4%B1r%C4%B1.jpeg",
+      "commonsFile": "File:General view of Çankırı.jpeg",
+      "author": "XperfectTR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:General_view_of_%C3%87ank%C4%B1r%C4%B1.jpeg",
+      "alt": "Council of Gangra — Contextual illustration from the article on Çankırı; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Çankırı; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-rome-341",
@@ -4627,7 +5037,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-rome-341.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_St_Peter%27s_Basilica,_Rome,_about_the_year_1450_restored_from_ancient_authorities.jpg",
+      "commonsFile": "File:Old St Peter's Basilica, Rome, about the year 1450 restored from ancient authorities.jpg",
+      "author": "Henry William Brewer (1836-1903)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Old_St_Peter%27s_Basilica,_Rome,_about_the_year_1450_restored_from_ancient_authorities.jpg",
+      "alt": "Council of Rome — Contextual illustration from the article on Old St. Peter's Basilica; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Old St. Peter's Basilica; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "photinus-sirmium",
@@ -4665,7 +5085,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/photinus-sirmium.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carska_palata_Sirmijum1.JPG",
+      "commonsFile": "File:Carska palata Sirmijum1.JPG",
+      "author": "mediaportal.vojvodina.gov.rs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Photinus of Sirmium — Contextual illustration from the article on Sirmium; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Sirmium; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-antioch-341",
@@ -4704,7 +5134,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-antioch-341.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antioch_on_the_Orontes_en.svg",
+      "commonsFile": "File:Antioch on the Orontes en.svg",
+      "author": "UndercoverClassicist",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Antioch — Contextual illustration from the article on Antioch; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Antioch; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "macedonius-constantinople",
@@ -4742,7 +5182,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/macedonius-constantinople.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portret_van_Macedonius_Macedonius_(titel_op_object)_Historie_der_Kerken_en_ketteren_(..)_tot_aan_het_jaar_onses_Heeren_1688_(serietitel),_RP-P-1908-4478.jpg",
+      "commonsFile": "File:Portret van Macedonius Macedonius (titel op object) Historie der Kerken en ketteren (..) tot aan het jaar onses Heeren 1688 (serietitel), RP-P-1908-4478.jpg",
+      "author": "Rijksmuseum",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": "Macedonius of Constantinople — Illustration associated with the article on Macedonius I of Constantinople; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Macedonius I of Constantinople; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "council-philippopolis-343",
@@ -4781,7 +5231,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-constantius-ii.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Constantius_II_(Mary_Harrsch).jpg",
+      "commonsFile": "File:Bust of Constantius II (Mary Harrsch).jpg",
+      "author": "Mary Harrsch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Related historical context: Constantius II. Historical illustration associated with Constantius II. This image does not depict Council of Philippopolis.",
+      "caption": "Related historical context: Constantius II. Historical illustration associated with Constantius II. This image does not depict Council of Philippopolis.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "council-serdica-343",
@@ -4820,7 +5280,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-serdica-343.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:StGeorgeRotundaSofia.JPG",
+      "commonsFile": "File:StGeorgeRotundaSofia.JPG",
+      "author": "No machine-readable author provided. Preslav~commonswiki assumed (based on copyright claims).",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:StGeorgeRotundaSofia.JPG",
+      "alt": "Council of Serdica — Contextual illustration from the article on Church of Saint George, Sofia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Church of Saint George, Sofia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "cyril-jerusalem",
@@ -5004,13 +5474,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/macrina-younger.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMacrina%20the%20Younger.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macrina_the_Younger.jpg",
       "commonsFile": "File:Macrina the Younger.jpg",
       "author": "AnonymousUnknown author",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AMacrina%20the%20Younger.jpg",
-      "alt": "Macrina the Younger (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Macrina_the_Younger.jpg",
+      "alt": "Macrina the Younger — Historical illustration associated with Macrina the Younger.",
+      "caption": "Historical illustration associated with Macrina the Younger.",
       "imageStatus": "acceptable"
     }
   },
@@ -5050,7 +5520,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/marius-victorinus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+      "commonsFile": "File:Foro Romano Musei Capitolini Roma.jpg",
+      "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Marius Victorinus — Contextual illustration from the article on Roman Forum; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Roman Forum; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-sirmium-351",
@@ -5089,7 +5569,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-sirmium-351.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carska_palata_Sirmijum1.JPG",
+      "commonsFile": "File:Carska palata Sirmijum1.JPG",
+      "author": "mediaportal.vojvodina.gov.rs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Sirmium — Contextual illustration from the article on Sirmium; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Sirmium; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-milan-355",
@@ -5128,7 +5618,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-constantius-ii.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Constantius_II_(Mary_Harrsch).jpg",
+      "commonsFile": "File:Bust of Constantius II (Mary Harrsch).jpg",
+      "author": "Mary Harrsch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Related historical context: Constantius II. Historical illustration associated with Constantius II. This image does not depict Council of Milan.",
+      "caption": "Related historical context: Constantius II. Historical illustration associated with Constantius II. This image does not depict Council of Milan.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "council-sirmium-357",
@@ -5167,7 +5667,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-sirmium-357.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carska_palata_Sirmijum1.JPG",
+      "commonsFile": "File:Carska palata Sirmijum1.JPG",
+      "author": "mediaportal.vojvodina.gov.rs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Sirmium — Contextual illustration from the article on Sirmium; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Sirmium; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "eudoxius-antioch",
@@ -5205,7 +5715,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/eudoxius-antioch.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antioch_on_the_Orontes_en.svg",
+      "commonsFile": "File:Antioch on the Orontes en.svg",
+      "author": "UndercoverClassicist",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Eudoxius of Antioch — Contextual illustration from the article on Antioch; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Antioch; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-ancyra-358",
@@ -5244,7 +5764,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-ancyra-358.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AugustusAnkara2.jpg",
+      "commonsFile": "File:AugustusAnkara2.jpg",
+      "author": "Klaus-Peter Simon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Ancyra — Contextual illustration from the article on Temple of Augustus and Rome; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Temple of Augustus and Rome; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-ariminum-359",
@@ -5283,7 +5813,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-ariminum-359.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arco_d%27Augusto,_Rimini_Italy.jpg",
+      "commonsFile": "File:Arco d'Augusto, Rimini Italy.jpg",
+      "author": "Il Malatestiano",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Ariminum — Contextual illustration from the article on Arch of Augustus (Rimini); not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Arch of Augustus (Rimini); not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-seleucia-359",
@@ -5322,7 +5862,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-seleucia-359.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6ksu_in_Silifke.jpg",
+      "commonsFile": "File:Göksu in Silifke.jpg",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Seleucia — Contextual illustration from the article on Silifke; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Silifke; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "apollinaris-laodicea",
@@ -5360,7 +5910,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/cyril-alexandria.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyril_of_Alexandria_at_Catedral_Ortodoxa_San_Jorge.jpg",
+      "commonsFile": "File:Cyril of Alexandria at Catedral Ortodoxa San Jorge.jpg",
+      "author": "Catedrales e Iglesias/Cathedrals and Churches from Puebla de los Ángeles, Mexico",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Related historical context: Cyril of Alexandria. Historical illustration associated with Cyril of Alexandria. This image does not depict Apollinaris of Laodicea.",
+      "caption": "Related historical context: Cyril of Alexandria. Historical illustration associated with Cyril of Alexandria. This image does not depict Apollinaris of Laodicea.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "basil",
@@ -5447,7 +6007,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-constantinople-360.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople.jpg",
+      "commonsFile": "File:Theodosian Walls of Constantinople.jpg",
+      "author": "Apaleutos25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Constantinople — Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "diodore-tarsus",
@@ -5485,7 +6055,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/diodore-tarsus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerusalem_Holy-Sepulchre_Jesus-Detail-01.png",
+      "commonsFile": "File:Jerusalem Holy-Sepulchre Jesus-Detail-01.png",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Diodore of Tarsus — Illustration associated with the article on Diodorus of Tarsus; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Diodorus of Tarsus; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "eunomius-cyzicus",
@@ -5571,7 +6151,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/optatus-milevis.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OPTAT_de_Schismate_DSC06220.jpg",
+      "commonsFile": "File:OPTAT de Schismate DSC06220.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:OPTAT_de_Schismate_DSC06220.jpg",
+      "alt": "Optatus of Milevis — Edition of Optatus's work on the Donatist schism; textual context.",
+      "caption": "Edition of Optatus's work on the Donatist schism; textual context.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-julian",
@@ -5612,13 +6202,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/emperor-julian.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGold%20Solidus%20of%20Julian%20the%20Apostate%2C%20Sirmium.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Julian_the_Apostate,_Sirmium.jpg",
       "commonsFile": "File:Gold Solidus of Julian the Apostate, Sirmium.jpg",
       "author": "ANS",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "alt": "Julian (Roman Emperor)",
-      "caption": null,
+      "alt": "Julian — Historical illustration associated with Julian.",
+      "caption": "Historical illustration associated with Julian.",
       "imageStatus": "strong"
     }
   },
@@ -5660,7 +6250,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-alexandria-362.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG",
+      "commonsFile": "File:San Stefano Grand Plaza.JPG",
+      "author": "TheEgyptian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Alexandria — Contextual illustration from the article on Alexandria; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Alexandria; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-laodicea-363-381",
@@ -5699,7 +6299,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/basil.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABasil%20of%20Caesarea.jpg",
+      "commonsFile": "File:Basil of Caesarea.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ABasil%20of%20Caesarea.jpg",
+      "alt": "Related historical context: Basil of Caesarea.  This image does not depict Council of Laodicea.",
+      "caption": "Related historical context: Basil of Caesarea.  This image does not depict Council of Laodicea.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "council-lampsacus-364",
@@ -5738,7 +6348,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-lampsacus-364.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lapseki_havadan.jpg",
+      "commonsFile": "File:Lapseki havadan.jpg",
+      "author": "ibrahim Kıroğlu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Lampsacus — Contextual illustration from the article on Lapseki; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Lapseki; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "epiphanius-salamis",
@@ -5923,13 +6543,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/moses-black.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%9C%D0%BE%D0%B8%D1%81%D0%B5%D0%B9%20%D0%9C%D1%83%D1%80%D0%B8%D0%BD.%20%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%20%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B0%20XV%20%D0%B2%D0%B5%D0%BA%D0%B0.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%9C%D0%BE%D0%B8%D1%81%D0%B5%D0%B9_%D0%9C%D1%83%D1%80%D0%B8%D0%BD._%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82_%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B_%D0%BA%D0%BE%D0%BD%D1%86%D0%B0_XV_%D0%B2%D0%B5%D0%BA%D0%B0.jpg",
       "commonsFile": "File:Преподобный Моисей Мурин. Фрагмент новгородской иконы конца XV века.jpg",
       "author": "Unknown authorUnknown author",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3A%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%9C%D0%BE%D0%B8%D1%81%D0%B5%D0%B9%20%D0%9C%D1%83%D1%80%D0%B8%D0%BD.%20%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%20%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B0%20XV%20%D0%B2%D0%B5%D0%BA%D0%B0.jpg",
-      "alt": "Moses the Black (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%9C%D0%BE%D0%B8%D1%81%D0%B5%D0%B9_%D0%9C%D1%83%D1%80%D0%B8%D0%BD._%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82_%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B_%D0%BA%D0%BE%D0%BD%D1%86%D0%B0_XV_%D0%B2%D0%B5%D0%BA%D0%B0.jpg",
+      "alt": "Moses the Black — Historical illustration associated with Moses the Black.",
+      "caption": "Historical illustration associated with Moses the Black.",
       "imageStatus": "acceptable"
     }
   },
@@ -5969,7 +6589,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/ambrose.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmbroseOfMilan.jpg",
+      "commonsFile": "File:AmbroseOfMilan.jpg",
+      "author": "Unknown",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AAmbroseOfMilan.jpg",
+      "alt": "Related historical context: Ambrose of Milan.  This image does not depict Priscillian of Avila.",
+      "caption": "Related historical context: Ambrose of Milan.  This image does not depict Priscillian of Avila.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "gregory-nyssa",
@@ -6057,7 +6687,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/sabas-goth.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saba_KB.jpg",
+      "commonsFile": "File:Saba KB.jpg",
+      "author": "Piotr Skarga",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Sabas the Goth — Illustration associated with the article on Sabbas the Goth; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Sabbas the Goth; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "ambrose",
@@ -6194,7 +6834,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/ambrose.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmbroseOfMilan.jpg",
+      "commonsFile": "File:AmbroseOfMilan.jpg",
+      "author": "Unknown",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AAmbroseOfMilan.jpg",
+      "alt": "Related historical context: Priscillian of Avila. Related historical context: Ambrose of Milan.  This image does not depict Priscillian of Avila. This image does not depict Council of Saragossa.",
+      "caption": "Related historical context: Priscillian of Avila. Related historical context: Ambrose of Milan.  This image does not depict Priscillian of Avila. This image does not depict Council of Saragossa.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "sarah-desert",
@@ -6232,7 +6882,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/sarah-desert.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deir_as_Suriani.jpg",
+      "commonsFile": "File:Deir as Suriani.jpg",
+      "author": "Lumen roma",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Sarah of the Desert — Contextual illustration from the article on Wadi El Natrun; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Wadi El Natrun; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-aquileia-381",
@@ -6271,7 +6931,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-aquileia-381.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Basilica_di_Santa_Maria_Assunta,_Aquileia_(view_from_the_west).jpg",
+      "commonsFile": "File:Aerial image of Basilica di Santa Maria Assunta, Aquileia (view from the west).jpg",
+      "author": "Carsten Steger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Aquileia — Contextual illustration from the article on Basilica di Santa Maria Assunta, Aquileia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Basilica di Santa Maria Assunta, Aquileia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "constantinople-381",
@@ -6322,7 +6992,17 @@
       }
     ],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/constantinople-381.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costantinopoli_381.jpg",
+      "commonsFile": "File:Costantinopoli 381.jpg",
+      "author": "AnonymousUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Costantinopoli_381.jpg",
+      "alt": "First Council of Constantinople — Later depiction of the First Council of Constantinople.",
+      "caption": "Later depiction of the First Council of Constantinople.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "evagrius-ponticus",
@@ -6411,13 +7091,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/jerome.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFrancisco%20de%20Zurbar%C3%A1n%20041.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_041.jpg",
       "commonsFile": "File:Francisco de Zurbarán 041.jpg",
       "author": "Francisco de Zurbarán",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "alt": "Jerome (Church Father)",
-      "caption": null,
+      "alt": "Jerome — Historical illustration associated with Jerome.",
+      "caption": "Historical illustration associated with Jerome.",
       "imageStatus": "acceptable"
     }
   },
@@ -6458,7 +7138,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-side-383-390.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_apollo_side.jpg",
+      "commonsFile": "File:Sunrise apollo side.jpg",
+      "author": "Saffron Blaze",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Side — Contextual illustration from the article on Side, Turkey; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Side, Turkey; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-bordeaux-384",
@@ -6497,7 +7187,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/ambrose.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAmbroseOfMilan.jpg",
+      "commonsFile": "File:AmbroseOfMilan.jpg",
+      "author": "Unknown",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AAmbroseOfMilan.jpg",
+      "alt": "Related historical context: Ambrose of Milan.  This image does not depict Council of Bordeaux.",
+      "caption": "Related historical context: Ambrose of Milan.  This image does not depict Council of Bordeaux.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "john-chrysostom",
@@ -6538,13 +7238,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/john-chrysostom.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJohnchrysostom.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnchrysostom.jpg",
       "commonsFile": "File:Johnchrysostom.jpg",
-      "author": "Unknown",
+      "author": "Unspecified",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AJohnchrysostom.jpg",
-      "alt": "John Chrysostom (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Johnchrysostom.jpg",
+      "alt": "John Chrysostom — Historical illustration associated with John Chrysostom.",
+      "caption": "Historical illustration associated with John Chrysostom.",
       "imageStatus": "acceptable"
     }
   },
@@ -6634,13 +7334,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/paulinus-nola.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALinz%20Dom%20Fenster%2009%20img03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linz_Dom_Fenster_09_img03.jpg",
       "commonsFile": "File:Linz Dom Fenster 09 img03.jpg",
       "author": "Tiroler Glasmalerei",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ALinz%20Dom%20Fenster%2009%20img03.jpg",
-      "alt": "Paulinus of Nola (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Linz_Dom_Fenster_09_img03.jpg",
+      "alt": "Paulinus of Nola — Historical illustration associated with Paulinus of Nola.",
+      "caption": "Historical illustration associated with Paulinus of Nola.",
       "imageStatus": "acceptable"
     }
   },
@@ -6730,13 +7430,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/augustine.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASaint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
       "commonsFile": "File:Saint Augustine by Philippe de Champaigne.jpg",
       "author": "Philippe de Champaigne",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ASaint%20Augustine%20by%20Philippe%20de%20Champaigne.jpg",
-      "alt": "Augustine of Hippo (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+      "alt": "Augustine of Hippo — Historical illustration associated with Augustine of Hippo.",
+      "caption": "Historical illustration associated with Augustine of Hippo.",
       "imageStatus": "acceptable"
     }
   },
@@ -6793,7 +7493,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/theodore-mopsuestia.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MisisBr%C3%BCcke.jpg",
+      "commonsFile": "File:MisisBrücke.jpg",
+      "author": "Klaus-Peter Simon",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "alt": "Theodore of Mopsuestia — Contextual illustration from the article on Mopsuestia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Mopsuestia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-hippo-393",
@@ -6832,7 +7542,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-hippo-393.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hippo_Regius,_Africa_Proconsularis,_Algeria_-_52575435338.jpg",
+      "commonsFile": "File:Hippo Regius, Africa Proconsularis, Algeria - 52575435338.jpg",
+      "author": "Carole Raddato",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Council of Hippo — Contextual illustration from the article on Hippo Regius; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hippo Regius; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "arsenius-great",
@@ -6919,7 +7639,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/augustine.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+      "commonsFile": "File:Saint Augustine by Philippe de Champaigne.jpg",
+      "author": "Philippe de Champaigne",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+      "alt": "Related historical context: Augustine of Hippo. Historical illustration associated with Augustine of Hippo. This image does not depict Council of Carthage.",
+      "caption": "Related historical context: Augustine of Hippo. Historical illustration associated with Augustine of Hippo. This image does not depict Council of Carthage.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "council-toledo-400",
@@ -6958,7 +7688,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-toledo-400.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toledo_(37737041515).jpg",
+      "commonsFile": "File:Toledo (37737041515).jpg",
+      "author": "Dmitry Dzhus from London",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "First Council of Toledo — Contextual illustration from the article on Toledo, Spain; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Toledo, Spain; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "john-cassian",
@@ -6998,13 +7738,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/john-cassian.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJohn%20Cassian.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Cassian.jpeg",
       "commonsFile": "File:John Cassian.jpeg",
       "author": "Unknown authorUnknown author",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AJohn%20Cassian.jpeg",
-      "alt": "John Cassian (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:John_Cassian.jpeg",
+      "alt": "John Cassian — Historical illustration associated with John Cassian.",
+      "caption": "Historical illustration associated with John Cassian.",
       "imageStatus": "acceptable"
     }
   },
@@ -7093,7 +7833,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-theodosius-ii.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople.jpg",
+      "commonsFile": "File:Theodosian Walls of Constantinople.jpg",
+      "author": "Apaleutos25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Theodosius II — Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "synod-oak-403",
@@ -7132,7 +7882,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/synod-oak-403.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haydarpasa_train_station_(cropped).jpg",
+      "commonsFile": "File:Haydarpasa train station (cropped).jpg",
+      "author": "Starliner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Synod of the Oak — Contextual illustration from the article on Kadıköy; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Kadıköy; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "cyril-alexandria",
@@ -7173,13 +7933,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/cyril-alexandria.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACyril%20of%20Alexandria%20at%20Catedral%20Ortodoxa%20San%20Jorge.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyril_of_Alexandria_at_Catedral_Ortodoxa_San_Jorge.jpg",
       "commonsFile": "File:Cyril of Alexandria at Catedral Ortodoxa San Jorge.jpg",
       "author": "Catedrales e Iglesias/Cathedrals and Churches from Puebla de los Ángeles, Mexico",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "alt": "Cyril of Alexandria (Church Father)",
-      "caption": null,
+      "alt": "Cyril of Alexandria — Historical illustration associated with Cyril of Alexandria.",
+      "caption": "Historical illustration associated with Cyril of Alexandria.",
       "imageStatus": "acceptable"
     }
   },
@@ -7279,7 +8039,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-diospolis-415.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LodJune132022_01.jpg",
+      "commonsFile": "File:LodJune132022 01.jpg",
+      "author": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Diospolis — Contextual illustration from the article on Lod; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Lod; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-milevis-416",
@@ -7318,7 +8088,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-milevis-416.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mila_ville.jpg",
+      "commonsFile": "File:Mila ville.jpg",
+      "author": "Marcelzam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Council of Milevis — Contextual illustration from the article on Mila (city); not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Mila (city); not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "julian-eclanum",
@@ -7356,7 +8136,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/julian-eclanum.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeclanum_(Thermae-01).jpg",
+      "commonsFile": "File:Aeclanum (Thermae-01).jpg",
+      "author": "Dэя-Бøяg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Julian of Eclanum — Contextual illustration from the article on Aeclanum; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Aeclanum; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-carthage-418",
@@ -7395,7 +8185,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-carthage-418.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facade_Musee_Carthage.jpg",
+      "commonsFile": "File:Facade Musee Carthage.jpg",
+      "author": "nonanet",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": "Council of Carthage — Contextual illustration from the article on Carthage National Museum; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Carthage National Museum; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-carthage-419",
@@ -7434,7 +8234,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-carthage-419.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montage_ville_de_Carthage.png",
+      "commonsFile": "File:Montage ville de Carthage.png",
+      "author": "ELEL09, montage",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Carthage — Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Carthage; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "theodoret-cyrrhus",
@@ -7539,13 +8349,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/nestorius.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEcumenicalCouncil%203rd%2009-07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EcumenicalCouncil_3rd_09-07.jpg",
       "commonsFile": "File:EcumenicalCouncil 3rd 09-07.jpg",
       "author": "Dionisius",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AEcumenicalCouncil%203rd%2009-07.jpg",
-      "alt": "Nestorius (Contested Teacher)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:EcumenicalCouncil_3rd_09-07.jpg",
+      "alt": "Nestorius — Historical illustration associated with Nestorius.",
+      "caption": "Historical illustration associated with Nestorius.",
       "imageStatus": "fallback"
     }
   },
@@ -7586,7 +8396,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-rome-430.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:StPaul.jpg",
+      "commonsFile": "File:StPaul.jpg",
+      "author": "StPaul.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Council of Rome — Contextual illustration from the article on Basilica of Saint Paul Outside the Walls; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Basilica of Saint Paul Outside the Walls; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "vincent-lerins",
@@ -7685,7 +8505,17 @@
       }
     ],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/ephesus-431.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christian_council_of_Eph%C3%A8sus_in_431.jpg",
+      "commonsFile": "File:Christian council of Ephèsus in 431.jpg",
+      "author": "Philippe Alès",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Council of Ephesus — Later artwork commemorating the Council of Ephesus.",
+      "caption": "Later artwork commemorating the Council of Ephesus.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "ibas-edessa",
@@ -7734,7 +8564,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/ibas-edessa.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l_park_9401.jpg",
+      "commonsFile": "File:Balıklıgöl park 9401.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Ibas of Edessa — Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "leo-great",
@@ -7775,13 +8615,13 @@
     "provenance": "legacy",
     "image": {
       "localPath": "/images/people/leo-great.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHerrera%20mozo%20San%20Le%C3%B3n%20magno%20Lienzo.%20%C3%93valo.%20164%20x%20105%20cm.%20Museo%20del%20Prado.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herrera_mozo_San_Le%C3%B3n_magno_Lienzo._%C3%93valo._164_x_105_cm._Museo_del_Prado.png",
       "commonsFile": "File:Herrera mozo San León magno Lienzo. Óvalo. 164 x 105 cm. Museo del Prado.png",
       "author": "Francisco Herrera the Younger",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AHerrera%20mozo%20San%20Le%C3%B3n%20magno%20Lienzo.%20%C3%93valo.%20164%20x%20105%20cm.%20Museo%20del%20Prado.png",
-      "alt": "Pope Leo I (Church Father)",
-      "caption": null,
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Herrera_mozo_San_Le%C3%B3n_magno_Lienzo._%C3%93valo._164_x_105_cm._Museo_del_Prado.png",
+      "alt": "Leo the Great — Historical illustration associated with Leo the Great.",
+      "caption": "Historical illustration associated with Leo the Great.",
       "imageStatus": "acceptable"
     }
   },
@@ -7880,7 +8720,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-constantinople-448.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Irene,_Istanbul_(52112279404)_(cropped).jpg",
+      "commonsFile": "File:Hagia Irene, Istanbul (52112279404) (cropped).jpg",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Council of Constantinople — Contextual illustration from the article on Hagia Irene; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hagia Irene; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "eutyches",
@@ -7968,7 +8818,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-ephesus-449.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marienkirche_Ephesos_2.jpg",
+      "commonsFile": "File:Marienkirche Ephesos 2.jpg",
+      "author": "Matthias Holländer",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Marienkirche_Ephesos_2.jpg",
+      "alt": "Second Council of Ephesus — Contextual illustration from the article on Church of Mary; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Church of Mary; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-marcian",
@@ -8007,7 +8867,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-marcian.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ColumnOfMarcianInIstanbulApril2007.jpg",
+      "commonsFile": "File:ColumnOfMarcianInIstanbulApril2007.jpg",
+      "author": "Alessandro57",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "alt": "Marcian — Contextual illustration from the article on Column of Marcian; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Column of Marcian; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "narsai",
@@ -8062,7 +8932,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/narsai.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_view_over_the_Church_of_Saint_Jacob_of_Nisibis_archeological_site.jpg",
+      "commonsFile": "File:Outside view over the Church of Saint Jacob of Nisibis archeological site.jpg",
+      "author": "Oystercard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Narsai — Contextual illustration from the article on Church of Saint Jacob of Nisibis; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Church of Saint Jacob of Nisibis; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "chalcedon-451",
@@ -8113,7 +8993,17 @@
       }
     ],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/chalcedon-451.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fourth_ecumenical_council_of_chalcedon_-_1876.jpg",
+      "commonsFile": "File:Fourth ecumenical council of chalcedon - 1876.jpg",
+      "author": "Vasily Surikov",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Fourth_ecumenical_council_of_chalcedon_-_1876.jpg",
+      "alt": "Council of Chalcedon — Nineteenth-century artwork of the Council of Chalcedon.",
+      "caption": "Nineteenth-century artwork of the Council of Chalcedon.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-leo-i",
@@ -8160,7 +9050,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-leo-i.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Second_Court_Topkapi_2007_76.JPG",
+      "commonsFile": "File:Second Court Topkapi 2007 76.JPG",
+      "author": "Gryffindor",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Second_Court_Topkapi_2007_76.JPG",
+      "alt": "Leo I — Contextual illustration from the article on Column of Leo; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Column of Leo; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "proterius-alexandria",
@@ -8267,7 +9167,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/timothy-aelurus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timothy_Ailuros_Armenian_translation_(10th_century_manuscript).png",
+      "commonsFile": "File:Timothy Ailuros Armenian translation (10th century manuscript).png",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Timothy_Ailuros_Armenian_translation_(10th_century_manuscript).png",
+      "alt": "Timothy II Aelurus — Illustration associated with the article on Timothy II of Alexandria; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Timothy II of Alexandria; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "acacius-constantinople",
@@ -8434,7 +9344,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-zeno.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+      "commonsFile": "File:Hagia Sophia (228968325).jpeg",
+      "author": "Adli Wahid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Zeno — Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-basiliscus",
@@ -8481,7 +9401,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-basiliscus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople.jpg",
+      "commonsFile": "File:Theodosian Walls of Constantinople.jpg",
+      "author": "Apaleutos25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Basiliscus — Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "brigid-kildare",
@@ -8701,7 +9631,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-rome-484.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg",
+      "commonsFile": "File:Basilica di Santa Maria Maggiore - Roma.jpg",
+      "author": "NikonZ7II",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Synod of Rome (484) — Contextual illustration from the article on Santa Maria Maggiore; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Santa Maria Maggiore; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "philoxenus-mabbug",
@@ -9095,7 +10035,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-anastasius-i.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semissis-Anastasius_I-sb0007.jpg",
+      "commonsFile": "File:Semissis-Anastasius I-sb0007.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Related historical context: Anastasius I. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict First Council of Dvin.",
+      "caption": "Related historical context: Anastasius I. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict First Council of Dvin.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "fulgentius-ruspe",
@@ -9196,7 +10146,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-orleans-511.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans_Cathedral,_West_view_20170609_1.jpg",
+      "commonsFile": "File:Orléans Cathedral, West view 20170609 1.jpg",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "First Council of Orléans — Contextual illustration from the article on Orléans Cathedral; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Orléans Cathedral; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "hormisdas",
@@ -9349,7 +10309,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-justin-i.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solidus_of_Justin_I_(obverse).jpg",
+      "commonsFile": "File:Solidus of Justin I (obverse).jpg",
+      "author": "CNG",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Justin I — Illustration associated with the article on Justin I; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Justin I; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "barsanuphius-gaza",
@@ -9391,7 +10361,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/dorotheus-gaza.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorotheus_of_Gaza.jpg",
+      "commonsFile": "File:Dorotheus of Gaza.jpg",
+      "author": "AnonymousUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Dorotheus_of_Gaza.jpg",
+      "alt": "Related historical context: Dorotheus of Gaza. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict Barsanuphius of Gaza.",
+      "caption": "Related historical context: Dorotheus of Gaza. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict Barsanuphius of Gaza.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "benedict-nursia",
@@ -9749,7 +10729,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-orange-529.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Th%C3%A9%C3%A2tre_Antique_d%27Orange,_2007.jpg",
+      "commonsFile": "File:Le Théâtre Antique d'Orange, 2007.jpg",
+      "author": "Gromelle Grand Angle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Second Council of Orange — Contextual illustration from the article on Roman Theatre of Orange; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Roman Theatre of Orange; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "leontius-byzantium",
@@ -9791,7 +10781,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/leontius-byzantium.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+      "commonsFile": "File:Hagia Sophia (228968325).jpeg",
+      "author": "Adli Wahid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Leontius of Byzantium — Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-constantinople-536",
@@ -9839,7 +10839,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-constantinople-536.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+      "commonsFile": "File:Hagia Sophia (228968325).jpeg",
+      "author": "Adli Wahid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Synod of Constantinople (536) — Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "vigilius",
@@ -10006,7 +11016,7 @@
       "commonsFile": "File:Dorotheus of Gaza.jpg",
       "author": "AnonymousUnknown author",
       "license": "Public domain",
-      "licenseUrl": "",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Dorotheus_of_Gaza.jpg",
       "alt": "Dorotheus of Gaza — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "imageStatus": "entity-linked"
@@ -10059,7 +11069,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/john-ephesus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+      "commonsFile": "File:Ephesus Celsus Library Façade.jpg",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "John of Ephesus — Contextual illustration from the article on Ephesus; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Ephesus; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "jacob-baradaeus",
@@ -10108,7 +11128,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/jacob-baradaeus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l_park_9401.jpg",
+      "commonsFile": "File:Balıklıgöl park 9401.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Jacob Baradaeus — Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "radegund",
@@ -10562,7 +11592,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-maurice.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople.jpg",
+      "commonsFile": "File:Theodosian Walls of Constantinople.jpg",
+      "author": "Apaleutos25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Maurice — Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "theodelinda",
@@ -10717,7 +11757,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/babai-great.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_view_over_the_Church_of_Saint_Jacob_of_Nisibis_archeological_site.jpg",
+      "commonsFile": "File:Outside view over the Church of Saint Jacob of Nisibis archeological site.jpg",
+      "author": "Oystercard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Babai the Great — Contextual illustration from the article on Church of Saint Jacob of Nisibis; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Church of Saint Jacob of Nisibis; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "columbanus",
@@ -11171,7 +12221,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/sergius-constantinople.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+      "commonsFile": "File:Hagia Sophia (228968325).jpeg",
+      "author": "Adli Wahid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Sergius I of Constantinople — Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "honorius-i",
@@ -11405,7 +12465,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/cyrus-alexandria.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG",
+      "commonsFile": "File:San Stefano Grand Plaza.JPG",
+      "author": "TheEgyptian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Cyrus of Alexandria — Contextual illustration from the article on Alexandria; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Alexandria; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "council-toledo-633",
@@ -11447,7 +12517,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/isidore-seville.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isidore_de_S%C3%A9ville.jpg",
+      "commonsFile": "File:Isidore de Séville.jpg",
+      "author": "Meister des Codex 167",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Related historical context: Isidore of Seville. Manuscript depiction of Isidore. This image does not depict Fourth Council of Toledo.",
+      "caption": "Related historical context: Isidore of Seville. Manuscript depiction of Isidore. This image does not depict Fourth Council of Toledo.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "sophronius-jerusalem",
@@ -11740,7 +12820,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-constantine-iii.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople.jpg",
+      "commonsFile": "File:Theodosian Walls of Constantinople.jpg",
+      "author": "Apaleutos25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Constantine III — Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Walls of Constantinople; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "eligius-noyon",
@@ -11846,7 +12936,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-heraklonas.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solidus_Heraclius_sb_767_(obverse).png",
+      "commonsFile": "File:Solidus Heraclius sb 767 (obverse).png",
+      "author": "CNG",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Heraklonas — Illustration associated with the article on Heraclonas; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Heraclonas; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "ishoyahb-iii",
@@ -11895,7 +12995,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/ishoyahb-iii.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:001125-TaqKasra-Iraq-IMG_7914-2.jpg",
+      "commonsFile": "File:001125-TaqKasra-Iraq-IMG 7914-2.jpg",
+      "author": "Safa.daneshvar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Ishoʿyahb III — Contextual illustration from the article on Taq Kasra; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Taq Kasra; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "lateran-649",
@@ -11945,7 +13055,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/lateran-649.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Giovanni_in_Laterano_2021.jpg",
+      "commonsFile": "File:San Giovanni in Laterano 2021.jpg",
+      "author": "NikonZ7II",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Lateran Synod (649) — Contextual illustration from the article on Archbasilica of Saint John Lateran; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Archbasilica of Saint John Lateran; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "martin-i",
@@ -12048,7 +13168,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/balthild.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelles_chalice.JPG",
+      "commonsFile": "File:Chelles chalice.JPG",
+      "author": "André du Saussay",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Chelles_chalice.JPG",
+      "alt": "Balthild — Contextual illustration from the article on Chelles Abbey; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Chelles Abbey; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "hilda-whitby",
@@ -12502,7 +13632,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-hatfield-680.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E-codices_bke-0047_001v_medium_(cropped).jpg",
+      "commonsFile": "File:E-codices bke-0047 001v medium (cropped).jpg",
+      "author": "http://www.e-codices.unifr.ch/de/bke/0047/1v",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:E-codices_bke-0047_001v_medium_(cropped).jpg",
+      "alt": "Synod of Hatfield — Contextual illustration from the article on Bede; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Bede; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "constantinople-680",
@@ -12617,7 +13757,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/jacob-edessa.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l_park_9401.jpg",
+      "commonsFile": "File:Balıklıgöl park 9401.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Jacob of Edessa — Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Şanlıurfa Castle; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-justinian-ii",
@@ -12840,7 +13990,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-trullo-692.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_from_The_Sphendone_of_the_Hippodrome.jpg",
+      "commonsFile": "File:A view from The Sphendone of the Hippodrome.jpg",
+      "author": "Hbomber",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Quinisext Council (in Trullo) — Contextual illustration from the article on Great Palace of Constantinople; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Great Palace of Constantinople; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-leontios",
@@ -12887,7 +14047,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-leontios.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+      "commonsFile": "File:Hagia Sophia (228968325).jpeg",
+      "author": "Adli Wahid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Leontios — Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hagia Sophia; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-tiberius-iii",
@@ -12934,7 +14104,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-tiberius-iii.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiberius_III_solidus-2_(cropped).png",
+      "commonsFile": "File:Tiberius III solidus-2 (cropped).png",
+      "author": "CNG",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Tiberius III — Illustration associated with the article on Tiberius III; not necessarily contemporary with the subject.",
+      "caption": "Illustration associated with the article on Tiberius III; not necessarily contemporary with the subject.",
+      "imageStatus": "subject-article"
+    }
   },
   {
     "id": "bede",
@@ -13113,7 +14293,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-philippikos.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Irene,_Istanbul_(52112279404)_(cropped).jpg",
+      "commonsFile": "File:Hagia Irene, Istanbul (52112279404) (cropped).jpg",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Philippikos Bardanes — Contextual illustration from the article on Hagia Irene; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Hagia Irene; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-anastasios-ii",
@@ -13523,7 +14713,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-rome-731.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_St_Peter%27s_Basilica,_Rome,_about_the_year_1450_restored_from_ancient_authorities.jpg",
+      "commonsFile": "File:Old St Peter's Basilica, Rome, about the year 1450 restored from ancient authorities.jpg",
+      "author": "Henry William Brewer (1836-1903)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Old_St_Peter%27s_Basilica,_Rome,_about_the_year_1450_restored_from_ancient_authorities.jpg",
+      "alt": "Roman Synod (731) — Contextual illustration from the article on Old St. Peter's Basilica; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Old St. Peter's Basilica; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "emperor-constantine-v",
@@ -13719,7 +14919,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-constantine-v.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solidus-Leo_III_and_Constantine_V-sb1504.jpg",
+      "commonsFile": "File:Solidus-Leo III and Constantine V-sb1504.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Related historical context: Constantine V. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict Council of Hieria.",
+      "caption": "Related historical context: Constantine V. Image linked to the corresponding Wikimedia entity; identity not individually reviewed. This image does not depict Council of Hieria.",
+      "imageStatus": "contextual-related"
+    }
   },
   {
     "id": "martyr-boniface-754",
@@ -14221,7 +15431,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/timothy-i.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
+      "commonsFile": "File:5628442718 b10fc2c47f o.jpg",
+      "author": "USACE HQ , JIM GORDAN, CIV, USACE",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
+      "alt": "Timothy I of Seleucia-Ctesiphon — Contextual illustration from the article on Baghdad; not a depiction of this individual or council.",
+      "caption": "Contextual illustration from the article on Baghdad; not a depiction of this individual or council.",
+      "imageStatus": "contextual"
+    }
   },
   {
     "id": "tarasius-constantinople",
