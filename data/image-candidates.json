@@ -2,15 +2,15 @@
   "explicit": {
     "constantinople-553": [
       "EcumenicalCouncil 5th 11-22.jpg",
-      "Later depiction of the fifth ecumenical council."
+      "Fresco by Dionisius, dated 1502, Ferapontov Monastery, depicting the fifth ecumenical council."
     ],
     "constantinople-680": [
       "45-manasses-chronicle.jpg",
       "Fourteenth-century Manasses Chronicle miniature of the sixth ecumenical council."
     ],
     "nicaea-787": [
-      "Constantine VIcouncil.png",
-      "Menologion of Basil II, fol. 108, later miniature of the seventh ecumenical council."
+      "Seventh ecumenical council (Icon) big.JPG",
+      "Later icon of the Seventh Ecumenical Council, associated with the Novodevichy Convent; photographed in a museum."
     ],
     "maximus-confessor": [
       "Maksim ispovednik.jpg",
@@ -51,6 +51,62 @@
     "emperor-irene": [
       "Gold solidus of Irene, 792-797.png",
       "Coin of Irene during her later co-rule, dated 792–797 (after the map cutoff)."
+    ],
+    "council-toledo-589": [
+      "III Concilio de Toledo (José Martí y Monsó).jpg",
+      "Nineteenth-century historical painting of the Third Council of Toledo by José Martí y Monsó."
+    ],
+    "council-whitby-664": [
+      "The Council of Whitby - William Henry Margetson.jpg",
+      "Later historical illustration of the Synod of Whitby by William Henry Margetson."
+    ],
+    "columba-iona": [
+      "Коламба Айонский (икона).jpg",
+      "Later icon of Columba of Iona."
+    ],
+    "isaac-nineveh": [
+      "Isaac of Nineveh.jpg",
+      "Later religious depiction of Isaac of Nineveh."
+    ],
+    "boniface": [
+      "St Boniface - Baptising-Martyrdom - Sacramentary of Fulda - 11Century.jpg",
+      "Eleventh-century Fulda sacramentary miniature, depicting Boniface baptizing and his martyrdom."
+    ],
+    "martyr-boniface-754": [
+      "St Boniface - Baptising-Martyrdom - Sacramentary of Fulda - 11Century.jpg",
+      "Eleventh-century Fulda sacramentary miniature of Boniface's mission and martyrdom."
+    ],
+    "martyrs-najran": [
+      "Arethas (al-Haarith) and over 4,000 with him (Menologion of Basil II).jpg",
+      "Later manuscript depiction of Arethas and the martyrs of Najran; the artist's traditional numbering is not a verified historical count."
+    ],
+    "radegund": [
+      "Bayeux Notre-Dame 20111209 Radegund.jpg",
+      "Nineteenth-century stained glass illustrating the life of Radegund, at Bayeux Cathedral."
+    ],
+    "emperor-constantine-iv": [
+      "The concession of privileges mosaic.jpg",
+      "Seventh-century mosaic of imperial privileges at Sant’Apollinare in Classe, Ravenna, identified with Constantine IV and his court."
+    ],
+    "emperor-constans-ii": [
+      "Constans II tremissis 81089.jpg",
+      "Coin issued under Constans II."
+    ],
+    "emperor-constantine-vi": [
+      "Solidus of Constantine VI.png",
+      "Gold coin of Constantine VI."
+    ],
+    "roman-melodist": [
+      "Romanos the Melodist (Menologion of Basil II).jpg",
+      "Later miniature of Romanos the Melodist in the Menologion of Basil II."
+    ],
+    "sophronius-jerusalem": [
+      "Russian Icon of Saint Sophronios of Jerusalem.jpg",
+      "Later Russian icon of Sophronius."
+    ],
+    "severus-antioch": [
+      "Severus of Antioch (Coptic icon).jpg",
+      "Coptic depiction of Severus of Antioch."
     ]
   },
   "articles": {
@@ -86,13 +142,13 @@
     "emperor-tiberius-ii": "Tiberius II Constantine",
     "emperor-maurice": "Maurice (emperor)",
     "emperor-constantine-iii": "Constantine III (Byzantine emperor)",
-    "emperor-heraklonas": "Heraklonas",
+    "emperor-heraklonas": "Heraclonas",
     "emperor-constans-ii": "Constans II",
     "emperor-constantine-iv": "Constantine IV",
     "emperor-justinian-ii": "Justinian II",
-    "emperor-leontios": "Leontios",
+    "emperor-leontios": "Leontius (emperor)",
     "emperor-tiberius-iii": "Tiberius III",
-    "emperor-philippikos": "Philippikos Bardanes",
+    "emperor-philippikos": "Philippicus",
     "emperor-anastasios-ii": "Anastasius II (emperor)",
     "emperor-theodosios-iii": "Theodosius III",
     "emperor-leo-iii": "Leo III the Isaurian",
@@ -110,6 +166,29 @@
     "council-toledo-633": "Fourth Council of Toledo",
     "council-whitby-664": "Synod of Whitby",
     "council-orleans-511": "First Council of Orléans",
-    "council-dvin-506": "First Council of Dvin"
+    "council-dvin-506": "First Council of Dvin",
+    "gelasius-i": "Pope Gelasius I",
+    "acacius-constantinople": "Acacius of Constantinople",
+    "hormisdas": "Pope Hormisdas",
+    "fulgentius-ruspe": "Fulgentius of Ruspe",
+    "boethius": "Boethius",
+    "eligius-noyon": "Saint Eligius",
+    "audoin-rouen": "Audoin (bishop)",
+    "balthild": "Balthild",
+    "aidan-lindisfarne": "Aidan of Lindisfarne",
+    "adomnan": "Adomnán",
+    "alcuin-york": "Alcuin",
+    "stephen-younger": "Stephen the Younger",
+    "timothy-i": "Timothy I (patriarch of the Church of the East)",
+    "kaleb-aksum": "Kaleb of Axum",
+    "cyrus-alexandria": "Cyrus of Alexandria",
+    "sergius-constantinople": "Sergius I of Constantinople",
+    "theodoret-cyrrhus": "Theodoret",
+    "poemen-great": "Poemen",
+    "poemen": "Poemen",
+    "fructuosus-tarragona": "Fructuosus",
+    "alban-verulamium": "Saint Alban",
+    "lawrence-rome": "Saint Lawrence",
+    "peter-alexandria": "Pope Peter I of Alexandria"
   }
 }

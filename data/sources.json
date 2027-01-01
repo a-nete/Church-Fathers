@@ -130,5 +130,30 @@
   "brown": {
     "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
     "kind": "further reading"
+  },
+  "gelasius": {
+    "title": "Gelasius I, Letter to Emperor Anastasius (494), Fordham Internet Medieval Sourcebook.",
+    "url": "https://sourcebooks.web.fordham.edu/source/gelasius1.asp",
+    "kind": "primary"
+  },
+  "boethius": {
+    "title": "Stanford Encyclopedia of Philosophy, Anicius Manlius Severinus Boethius.",
+    "url": "https://plato.stanford.edu/entries/boethius/",
+    "kind": "reference"
+  },
+  "eligius": {
+    "title": "Vita S. Eligii, attributed to Dado of Rouen, translated by Jo Ann McNamara (Fordham).",
+    "url": "https://sourcebooks.web.fordham.edu/basis/eligius.asp",
+    "kind": "primary"
+  },
+  "adamnan": {
+    "title": "Adomnán of Iona, Life of Columba, CELT edition.",
+    "url": "https://celt.ucc.ie/published/L201040.html",
+    "kind": "primary"
+  },
+  "willibrord": {
+    "title": "Alcuin, Life of Willibrord, English translation (Fordham).",
+    "url": "https://sourcebooks.web.fordham.edu/basis/Alcuin-willbrord.asp",
+    "kind": "primary"
   }
 }

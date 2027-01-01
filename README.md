@@ -5,7 +5,7 @@ The existing React/Leaflet map has been extended to the Second Council of Nicaea
 ## Historical data
 
 - The original 177 profiles and active ranges are preserved as migration inputs in `data/legacy/`. Only the four older ecumenical councils have newly attached source references; other legacy entries are labelled as pending source review.
-- `data/expansion.json` contains new profiles with references and representative locations. Dates of activity and geographic coordinates are often approximate. The map uses modern base-map tiles, not historical political boundaries.
+- `data/expansion.json` contains 117 new profiles with references and representative locations. Dates of activity and geographic coordinates are often approximate. The map uses modern base-map tiles, not historical political boundaries.
 - `data/schema.sql` defines the normalized catalogue: records, places, multiple active periods, facts, tags, sources, and image credits. The database is `data/early-church.sqlite`, generated deterministically from the seed records.
 - `src/data/catalogue.json` is a generated browser snapshot of the SQL catalogue; no runtime database server is required. The DB itself is also downloadable on the site. Do not hand-edit either generated file.
 - References include primary sources, modern editions, and bibliographical starting points. The original prose is newly written; no protected source text has been bulk-ingested.
@@ -14,7 +14,7 @@ The existing React/Leaflet map has been extended to the Second Council of Nicaea
 
 ## Cloud build
 
-GitHub Actions installs dependencies, fetches suitable licensed visual assets, generates the SQLite catalogue, builds the site, validates the data and publishes a build artifact. Generated files are committed back to the repository. The live Cloudflare site is not changed by this workflow.
+GitHub Actions installs dependencies, fetches suitable licensed visual assets, generates the SQLite catalogue, builds the site, validates the data and key browser interactions and publishes a build artifact. Generated files are committed back to the repository. The live Cloudflare site is not changed by this workflow.
 
 Run with Node 24:
 

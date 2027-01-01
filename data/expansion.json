@@ -2984,5 +2984,435 @@
     ],
     "imageQuery": "Martyrdom of Boniface at Dokkum",
     "provenance": "expanded"
+  },
+  {
+    "id": "gelasius-i",
+    "type": "father",
+    "name": "Pope Gelasius I",
+    "dates": "492–496 (pontificate)",
+    "start": 492,
+    "end": 496,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Papacy",
+      "Acacian schism"
+    ],
+    "summary": "Pope who articulated a distinction between priestly authority and royal power in his letter to Anastasius.",
+    "keyFacts": [
+      "Opposed the Henotikon settlement during the Acacian schism",
+      "His letter of 494 became an influential text in Western ecclesiology."
+    ],
+    "sourceIds": [
+      "gelasius",
+      "meyendorff"
+    ],
+    "imageQuery": "Pope Gelasius I",
+    "provenance": "expanded"
+  },
+  {
+    "id": "acacius-constantinople",
+    "type": "father",
+    "name": "Acacius of Constantinople",
+    "dates": "471–489 (patriarchate)",
+    "start": 471,
+    "end": 489,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "tags": [
+      "Acacian schism",
+      "Henotikon",
+      "Chalcedon"
+    ],
+    "summary": "Patriarch associated with Zeno's attempt to reconcile Alexandrian and Constantinopolitan Christians.",
+    "keyFacts": [
+      "His communion with Peter Mongus led to condemnation at Rome",
+      "The schism continued until 519."
+    ],
+    "sourceIds": [
+      "cp",
+      "meyendorff"
+    ],
+    "imageQuery": "Acacius of Constantinople",
+    "provenance": "expanded"
+  },
+  {
+    "id": "hormisdas",
+    "type": "father",
+    "name": "Pope Hormisdas",
+    "dates": "514–523 (pontificate)",
+    "start": 514,
+    "end": 523,
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Papacy",
+      "Acacian schism",
+      "Chalcedon"
+    ],
+    "summary": "Pope during the reconciliation of Rome and Constantinople following Justin I's accession.",
+    "keyFacts": [
+      "The Formula of Hormisdas became central to the reunion in 519",
+      "Its reception illustrates the relationship of doctrine and communion."
+    ],
+    "sourceIds": [
+      "meyendorff"
+    ],
+    "imageQuery": "Pope Hormisdas",
+    "provenance": "expanded"
+  },
+  {
+    "id": "fulgentius-ruspe",
+    "type": "father",
+    "name": "Fulgentius of Ruspe",
+    "dates": "c. 467–532",
+    "start": 508,
+    "end": 532,
+    "location": "Ruspe (near modern Chebba, approximate)",
+    "lat": 35.24,
+    "lng": 11.12,
+    "region": "North Africa",
+    "tradition": "Latin",
+    "tags": [
+      "Grace",
+      "Trinity",
+      "North Africa"
+    ],
+    "summary": "North African bishop and theologian who defended Nicene doctrine under Vandal rule.",
+    "keyFacts": [
+      "His writings developed Augustinian theology of grace and predestination",
+      "His episcopate was interrupted by exile."
+    ],
+    "sourceIds": [
+      "brown",
+      "meyendorff"
+    ],
+    "imageQuery": "Fulgentius of Ruspe",
+    "provenance": "expanded"
+  },
+  {
+    "id": "boethius",
+    "type": "father",
+    "name": "Boethius",
+    "dates": "c. 475–c. 526",
+    "start": 500,
+    "end": 526,
+    "location": "Pavia",
+    "lat": 45.19,
+    "lng": 9.16,
+    "region": "Italy",
+    "tradition": "Latin",
+    "tags": [
+      "Trinity",
+      "Christology",
+      "Philosophy"
+    ],
+    "summary": "Roman philosopher and statesman whose theological treatises use logical analysis to address Trinitarian and Christological questions.",
+    "keyFacts": [
+      "Wrote theological tractates, including Against Eutyches and Nestorius",
+      "His Consolation of Philosophy was composed during imprisonment."
+    ],
+    "sourceIds": [
+      "boethius"
+    ],
+    "imageQuery": "Boethius",
+    "provenance": "expanded"
+  },
+  {
+    "id": "eligius-noyon",
+    "type": "father",
+    "name": "Eligius of Noyon",
+    "dates": "c. 588–660",
+    "start": 641,
+    "end": 660,
+    "location": "Noyon",
+    "lat": 49.58,
+    "lng": 3,
+    "region": "Gaul",
+    "tradition": "Latin / Frankish",
+    "tags": [
+      "Gaul",
+      "Hagiography",
+      "Mission"
+    ],
+    "summary": "Goldsmith, royal official and bishop of Noyon and Tournai during the Merovingian period.",
+    "keyFacts": [
+      "His Life is attributed to Dado (Audoin) of Rouen",
+      "Its accounts of pastoral practice, religious foundations and craftsmanship are valuable for Merovingian Christianity."
+    ],
+    "sourceIds": [
+      "eligius",
+      "brown"
+    ],
+    "imageQuery": "Eligius of Noyon",
+    "provenance": "expanded"
+  },
+  {
+    "id": "audoin-rouen",
+    "type": "father",
+    "name": "Audoin (Dado) of Rouen",
+    "dates": "c. 609–684",
+    "start": 641,
+    "end": 684,
+    "location": "Rouen",
+    "lat": 49.44,
+    "lng": 1.1,
+    "region": "Gaul",
+    "tradition": "Latin / Frankish",
+    "tags": [
+      "Gaul",
+      "Bishops",
+      "Hagiography"
+    ],
+    "summary": "Merovingian bishop and associate of Eligius whose name is transmitted as author of the Life of Eligius.",
+    "keyFacts": [
+      "Held the see of Rouen",
+      "The Vita presents Eligius as a model of pastoral holiness and ascetic charity."
+    ],
+    "sourceIds": [
+      "eligius",
+      "brown"
+    ],
+    "imageQuery": "Audoin (Dado) of Rouen",
+    "provenance": "expanded"
+  },
+  {
+    "id": "balthild",
+    "type": "father",
+    "name": "Balthild",
+    "dates": "c. 626–680",
+    "start": 650,
+    "end": 680,
+    "location": "Chelles",
+    "lat": 48.88,
+    "lng": 2.59,
+    "region": "Gaul",
+    "tradition": "Frankish / Latin",
+    "tags": [
+      "Women",
+      "Monasticism",
+      "Gaul"
+    ],
+    "summary": "Frankish queen and regent, remembered for religious patronage and later monastic life at Chelles.",
+    "keyFacts": [
+      "Associated with support for religious houses",
+      "Her hagiography is a source for the role of queens and women in the Merovingian Church."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Balthild",
+    "provenance": "expanded"
+  },
+  {
+    "id": "aidan-lindisfarne",
+    "type": "father",
+    "name": "Aidan of Lindisfarne",
+    "dates": "d. 651",
+    "start": 635,
+    "end": 651,
+    "location": "Lindisfarne",
+    "lat": 55.68,
+    "lng": -1.8,
+    "region": "Northumbria",
+    "tradition": "Irish / Latin",
+    "tags": [
+      "Mission",
+      "Monasticism",
+      "Britain"
+    ],
+    "summary": "Irish monk sent from Iona to Northumbria and founder of the episcopal-monastic centre at Lindisfarne.",
+    "keyFacts": [
+      "Worked under King Oswald",
+      "Bede describes his pastoral charity and missionary work."
+    ],
+    "sourceIds": [
+      "brown"
+    ],
+    "imageQuery": "Aidan of Lindisfarne",
+    "provenance": "expanded"
+  },
+  {
+    "id": "adomnan",
+    "type": "father",
+    "name": "Adomnán of Iona",
+    "dates": "c. 624–704",
+    "start": 679,
+    "end": 704,
+    "location": "Iona",
+    "lat": 56.334,
+    "lng": -6.393,
+    "region": "Britain",
+    "tradition": "Irish / Latin",
+    "tags": [
+      "Hagiography",
+      "Monasticism",
+      "Law"
+    ],
+    "summary": "Abbot of Iona and author of the Life of Columba.",
+    "keyFacts": [
+      "His hagiography preserves traditions concerning the founder of Iona",
+      "Associated with Cáin Adomnáin, the Law of the Innocents (697)."
+    ],
+    "sourceIds": [
+      "adamnan",
+      "brown"
+    ],
+    "imageQuery": "Adomnán of Iona",
+    "provenance": "expanded"
+  },
+  {
+    "id": "willibrord",
+    "type": "father",
+    "name": "Willibrord",
+    "dates": "c. 658–739",
+    "start": 690,
+    "end": 739,
+    "location": "Echternach",
+    "lat": 49.812,
+    "lng": 6.42,
+    "region": "Francia",
+    "tradition": "Latin",
+    "tags": [
+      "Mission",
+      "Frisia",
+      "Monasticism"
+    ],
+    "summary": "Anglo-Saxon missionary bishop active in Frisia and founder of the monastery at Echternach.",
+    "keyFacts": [
+      "Received episcopal consecration from Sergius I",
+      "His later Life was written by Alcuin."
+    ],
+    "sourceIds": [
+      "willibrord",
+      "brown"
+    ],
+    "imageQuery": "Willibrord",
+    "provenance": "expanded"
+  },
+  {
+    "id": "alcuin-york",
+    "type": "father",
+    "name": "Alcuin of York",
+    "dates": "c. 735–804",
+    "start": 766,
+    "end": 804,
+    "location": "York",
+    "lat": 53.96,
+    "lng": -1.08,
+    "region": "Northumbria",
+    "tradition": "Latin",
+    "tags": [
+      "Education",
+      "Exegesis",
+      "Frankish Church"
+    ],
+    "summary": "Scholar of York who later became a leading educational figure at Charlemagne's court.",
+    "keyFacts": [
+      "Taught at York before 787",
+      "His later theological and literary career is beyond the map cutoff."
+    ],
+    "sourceIds": [
+      "willibrord",
+      "brown"
+    ],
+    "imageQuery": "Alcuin of York",
+    "provenance": "expanded"
+  },
+  {
+    "id": "stephen-younger",
+    "type": "martyr",
+    "name": "Stephen the Younger",
+    "dates": "715–765 (traditional dates)",
+    "start": 765,
+    "end": 765,
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "tags": [
+      "Icons",
+      "Iconoclasm",
+      "Martyrdom"
+    ],
+    "summary": "Iconophile monk whose death under Constantine V became a central theme of Byzantine iconophile memory.",
+    "keyFacts": [
+      "His later Life is a major, partisan source for the first period of iconoclasm",
+      "Exact dating and details require care."
+    ],
+    "sourceIds": [
+      "icon",
+      "louth"
+    ],
+    "imageQuery": "Stephen the Younger",
+    "provenance": "expanded"
+  },
+  {
+    "id": "timothy-i",
+    "type": "father",
+    "name": "Timothy I of Seleucia-Ctesiphon",
+    "dates": "c. 727–823",
+    "start": 780,
+    "end": 823,
+    "location": "Baghdad",
+    "lat": 33.315,
+    "lng": 44.366,
+    "region": "Mesopotamia",
+    "tradition": "Church of the East / Syriac",
+    "tags": [
+      "Syriac",
+      "Islamic rule",
+      "Ecclesiology"
+    ],
+    "summary": "Catholicos of the Church of the East from 780, associated with the Abbasid capital at Baghdad.",
+    "keyFacts": [
+      "His correspondence illuminates the Church of the East's extensive networks",
+      "His long patriarchate continued well after 787."
+    ],
+    "sourceIds": [
+      "brock",
+      "louth"
+    ],
+    "imageQuery": "Timothy I of Seleucia-Ctesiphon",
+    "provenance": "expanded"
+  },
+  {
+    "id": "kaleb-aksum",
+    "type": "emperor",
+    "name": "Kaleb of Aksum",
+    "dates": "fl. early sixth century",
+    "start": 520,
+    "end": 540,
+    "location": "Aksum",
+    "lat": 14.12,
+    "lng": 38.72,
+    "region": "Ethiopia",
+    "tradition": "Aksumite king",
+    "tags": [
+      "Ethiopia",
+      "Arabia",
+      "Christian kingdoms"
+    ],
+    "summary": "Christian ruler of Aksum whose intervention in Himyar followed persecution of Christians in Najran.",
+    "keyFacts": [
+      "Tradition associates him with the campaign against Yusuf",
+      "Illustrates relations between Christianity in Arabia and northeast Africa."
+    ],
+    "sourceIds": [
+      "brock",
+      "meyendorff"
+    ],
+    "imageQuery": "Kaleb of Aksum",
+    "provenance": "expanded"
   }
 ]

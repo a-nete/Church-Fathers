@@ -842,3 +842,5 @@ body {
 .data-footer{display:flex;justify-content:space-between;align-items:center;padding:12px 28px;gap:10px;background:#221b14;color:#f8f1e5;font-size:.8rem}
 .data-footer a{color:#f8f1e5}
 @media(max-width:720px){.council-nav{padding:8px 12px}.data-footer{padding:12px;flex-wrap:wrap}}
+
+@media(min-width:901px){.map-card .map,.info-panel{height:calc(100vh - 240px);min-height:440px}.info-panel{max-height:calc(100vh - 240px)}}

@@ -23,6 +23,13 @@ jobs:
         run: npm run images:fetch
       - run: npm run build
       - run: npm test
+      - name: Test map interactions in Chromium
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install chromium --with-deps
+          npm run preview -- --host 127.0.0.1 > /tmp/map-preview.log 2>&1 &
+          npx --yes wait-on http://127.0.0.1:4173
+          node scripts/smokeMap.mjs
       - name: Persist generated SQLite, catalogue, and new licensed assets
         run: |
           git config user.name 'github-actions[bot]'
@@ -39,3 +46,5 @@ jobs:
             dist/
             data/early-church.sqlite
             data/image-fetch-report.json
+            map-desktop.png
+            map-mobile.png

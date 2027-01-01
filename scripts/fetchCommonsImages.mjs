@@ -9,9 +9,11 @@ const oldImages=await read("data/legacy/images.json");
 const options=await read("data/image-candidates.json");
 const result=await read("data/commons-images.json");
 const existing=new Set(oldImages.filter(x=>x.localPath).map(x=>x.slug));
-const records=[...expanded,...legacy].filter(r=>!existing.has(r.id)&&!result[r.id]);
+const records=[...expanded,...legacy].filter(r=>!existing.has(r.id)&&(!result[r.id]||(options.explicit[r.id] && result[r.id].commonsFile !== "File:"+options.explicit[r.id][0])));
 const candidates=new Map(Object.entries(options.explicit));
 const failures=[];
+for (const [id,[file,caption]] of Object.entries(options.explicit)) if(result[id]?.commonsFile==="File:"+file){result[id].caption=caption;result[id].imageStatus="curated-file";}
+
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 const agent="EarlyChurchMap/2.0 (https://github.com/a-nete/Church-Fathers; contact via repository)";
 function url(api,params){return api+"?"+new URLSearchParams({format:"json",formatversion:"2",...params});}
@@ -60,7 +62,7 @@ for(const group of groups(target,15)){
   const p=pages.find(x=>normalize(x.title)===normalize("File:"+file));const info=p?.imageinfo?.[0], m=info?.extmetadata||{};
   if(!info){failures.push({id:r.id,file,error:"No exact Commons file"});continue;}
   const license=strip(m.LicenseShortName?.value),licenseUrl=strip(m.LicenseUrl?.value),author=strip(m.Artist?.value)||"Unspecified";
-  if(!/^(Public domain|CC0|CC BY(-SA)? [1-4]\.0)$/i.test(license)||m.Restrictions?.value||(!licenseUrl&&/^CC BY/i.test(license))){failures.push({id:r.id,file,error:"License requires review: "+license});continue;}
+  if(!/^(Public domain|CC0|CC BY(-SA)? (?:[1-4]\.0|2\.5))$/i.test(license)||m.Restrictions?.value||(!licenseUrl&&/^CC BY/i.test(license))){failures.push({id:r.id,file,error:"License requires review: "+license});continue;}
   if(/^CC BY/i.test(license)&&author==="Unspecified"){failures.push({id:r.id,file,error:"Attribution author unavailable"});continue;}
   try{
    const bytes=await req(info.thumburl||info.url,true);
