@@ -2319,7 +2319,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/lawrence-rome.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_on_column_san_lorenzo.jpg",
+      "commonsFile": "File:Statue on column san lorenzo.jpg",
+      "author": "Livioandronico2013",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Lawrence of Rome — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "fructuosus-tarragona",
@@ -2358,7 +2368,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/fructuosus-tarragona.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fructuosus.JPG",
+      "commonsFile": "File:Fructuosus.JPG",
+      "author": "Unspecified",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Fructuosus of Tarragona and Companions — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "paul-samosata",
@@ -2939,7 +2959,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/alban-verulamium.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evesham_All_Saints%27_church,_window_detail_(24562029498).jpg",
+      "commonsFile": "File:Evesham All Saints' church, window detail (24562029498).jpg",
+      "author": "Jules & Jenny from Lincoln, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Alban of Verulamium — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "crispina-thagora",
@@ -6650,7 +6680,17 @@
     ],
     "sources": [],
     "provenance": "legacy",
-    "image": null
+    "image": {
+      "localPath": "/images/people/poemen-great.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pimen.jpg",
+      "commonsFile": "File:Pimen.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Poemen the Great — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "augustine",
@@ -7449,7 +7489,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/theodoret-cyrrhus.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theodoret_of_Cyr_(in_A._Thevet1584).png",
+      "commonsFile": "File:Theodoret of Cyr (in A. Thevet1584).png",
+      "author": "Jutory",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Theodoret of Cyrrhus — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "nestorius",
@@ -8220,6 +8270,65 @@
     "image": null
   },
   {
+    "id": "acacius-constantinople",
+    "type": "father",
+    "name": "Acacius of Constantinople",
+    "dates": "471–489 (patriarchate)",
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "summary": "Patriarch associated with Zeno's attempt to reconcile Alexandrian and Constantinopolitan Christians.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 471,
+    "end": 489,
+    "periods": [
+      [
+        471,
+        489
+      ]
+    ],
+    "keyFacts": [
+      "His communion with Peter Mongus led to condemnation at Rome",
+      "The schism continued until 519."
+    ],
+    "tags": [
+      "Acacian schism",
+      "Chalcedon",
+      "Henotikon"
+    ],
+    "sources": [
+      {
+        "id": "meyendorff",
+        "title": "John Meyendorff, Imperial Unity and Christian Divisions: The Church 450–680 AD (St Vladimir’s Seminary Press, 1989).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "cp",
+        "title": "Fordham Internet History Sourcebooks: Patriarchs of Constantinople.",
+        "url": "https://sourcebooks.web.fordham.edu/byzantium/texts/byzpatcp.asp",
+        "kind": "reference"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/acacius-constantinople.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emil_Jakob_Schindler_-_Monks_putting_the_bill_on_the_coat_of_Acacius.jpg",
+      "commonsFile": "File:Emil Jakob Schindler - Monks putting the bill on the coat of Acacius.jpg",
+      "author": "Emil Jakob Schindler",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Acacius of Constantinople — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
     "id": "emperor-leo-ii",
     "type": "emperor",
     "name": "Leo II",
@@ -8717,6 +8826,117 @@
     }
   },
   {
+    "id": "gelasius-i",
+    "type": "father",
+    "name": "Pope Gelasius I",
+    "dates": "492–496 (pontificate)",
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "summary": "Pope who articulated a distinction between priestly authority and royal power in his letter to Anastasius.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 492,
+    "end": 496,
+    "periods": [
+      [
+        492,
+        496
+      ]
+    ],
+    "keyFacts": [
+      "Opposed the Henotikon settlement during the Acacian schism",
+      "His letter of 494 became an influential text in Western ecclesiology."
+    ],
+    "tags": [
+      "Acacian schism",
+      "Papacy"
+    ],
+    "sources": [
+      {
+        "id": "meyendorff",
+        "title": "John Meyendorff, Imperial Unity and Christian Divisions: The Church 450–680 AD (St Vladimir’s Seminary Press, 1989).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "gelasius",
+        "title": "Gelasius I, Letter to Emperor Anastasius (494), Fordham Internet Medieval Sourcebook.",
+        "url": "https://sourcebooks.web.fordham.edu/source/gelasius1.asp",
+        "kind": "primary"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/gelasius-i.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope_Gelasius_I.jpg",
+      "commonsFile": "File:Pope Gelasius I.jpg",
+      "author": "Artaud de Montor (1772–1849)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Pope Gelasius I — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
+    "id": "boethius",
+    "type": "father",
+    "name": "Boethius",
+    "dates": "c. 475–c. 526",
+    "location": "Pavia",
+    "lat": 45.19,
+    "lng": 9.16,
+    "region": "Italy",
+    "tradition": "Latin",
+    "summary": "Roman philosopher and statesman whose theological treatises use logical analysis to address Trinitarian and Christological questions.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 500,
+    "end": 526,
+    "periods": [
+      [
+        500,
+        526
+      ]
+    ],
+    "keyFacts": [
+      "Wrote theological tractates, including Against Eutyches and Nestorius",
+      "His Consolation of Philosophy was composed during imprisonment."
+    ],
+    "tags": [
+      "Christology",
+      "Philosophy",
+      "Trinity"
+    ],
+    "sources": [
+      {
+        "id": "boethius",
+        "title": "Stanford Encyclopedia of Philosophy, Anicius Manlius Severinus Boethius.",
+        "url": "https://plato.stanford.edu/entries/boethius/",
+        "kind": "reference"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/boethius.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boethius_initial_consolation_philosophy.jpg",
+      "commonsFile": "File:Boethius initial consolation philosophy.jpg",
+      "author": "Unspecified",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Boethius — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
     "id": "severus-antioch",
     "type": "father",
     "name": "Severus of Antioch",
@@ -8778,8 +8998,8 @@
       "license": "Public domain",
       "licenseUrl": "",
       "alt": "Severus of Antioch — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
-      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
-      "imageStatus": "entity-linked"
+      "caption": "Coptic depiction of Severus of Antioch.",
+      "imageStatus": "curated-file"
     }
   },
   {
@@ -8878,6 +9098,65 @@
     "image": null
   },
   {
+    "id": "fulgentius-ruspe",
+    "type": "father",
+    "name": "Fulgentius of Ruspe",
+    "dates": "c. 467–532",
+    "location": "Ruspe (near modern Chebba, approximate)",
+    "lat": 35.24,
+    "lng": 11.12,
+    "region": "North Africa",
+    "tradition": "Latin",
+    "summary": "North African bishop and theologian who defended Nicene doctrine under Vandal rule.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 508,
+    "end": 532,
+    "periods": [
+      [
+        508,
+        532
+      ]
+    ],
+    "keyFacts": [
+      "His writings developed Augustinian theology of grace and predestination",
+      "His episcopate was interrupted by exile."
+    ],
+    "tags": [
+      "Grace",
+      "North Africa",
+      "Trinity"
+    ],
+    "sources": [
+      {
+        "id": "meyendorff",
+        "title": "John Meyendorff, Imperial Unity and Christian Divisions: The Church 450–680 AD (St Vladimir’s Seminary Press, 1989).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/fulgentius-ruspe.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulgentius_von_Ruspe_17Jh.jpg",
+      "commonsFile": "File:Fulgentius von Ruspe 17Jh.jpg",
+      "author": "AnonymousUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Fulgentius of Ruspe — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
     "id": "council-orleans-511",
     "type": "council",
     "name": "First Council of Orléans",
@@ -8918,6 +9197,59 @@
     ],
     "provenance": "expanded",
     "image": null
+  },
+  {
+    "id": "hormisdas",
+    "type": "father",
+    "name": "Pope Hormisdas",
+    "dates": "514–523 (pontificate)",
+    "location": "Rome",
+    "lat": 41.903,
+    "lng": 12.496,
+    "region": "Italy",
+    "tradition": "Latin",
+    "summary": "Pope during the reconciliation of Rome and Constantinople following Justin I's accession.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 514,
+    "end": 523,
+    "periods": [
+      [
+        514,
+        523
+      ]
+    ],
+    "keyFacts": [
+      "The Formula of Hormisdas became central to the reunion in 519",
+      "Its reception illustrates the relationship of doctrine and communion."
+    ],
+    "tags": [
+      "Acacian schism",
+      "Chalcedon",
+      "Papacy"
+    ],
+    "sources": [
+      {
+        "id": "meyendorff",
+        "title": "John Meyendorff, Imperial Unity and Christian Divisions: The Church 450–680 AD (St Vladimir’s Seminary Press, 1989).",
+        "url": null,
+        "kind": "further reading"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/hormisdas.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope_Hormisdas.jpg",
+      "commonsFile": "File:Pope Hormisdas.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Pope Hormisdas — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "roman-melodist",
@@ -8962,14 +9294,14 @@
     "provenance": "expanded",
     "image": {
       "localPath": "/images/people/roman-melodist.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1649._%D0%9F%D0%B0%D0%BA%D1%80%D0%BE%D1%9E.jpg",
-      "commonsFile": "File:1649. Пакроў.jpg",
-      "author": "not specified",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romanos_the_Melodist_(Menologion_of_Basil_II).jpg",
+      "commonsFile": "File:Romanos the Melodist (Menologion of Basil II).jpg",
+      "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
       "license": "Public domain",
       "licenseUrl": "",
-      "alt": "Romanos the Melodist — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
-      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
-      "imageStatus": "entity-linked"
+      "alt": "Romanos the Melodist — Later miniature of Romanos the Melodist in the Menologion of Basil II.",
+      "caption": "Later miniature of Romanos the Melodist in the Menologion of Basil II.",
+      "imageStatus": "curated-file"
     }
   },
   {
@@ -9115,6 +9447,65 @@
     }
   },
   {
+    "id": "kaleb-aksum",
+    "type": "emperor",
+    "name": "Kaleb of Aksum",
+    "dates": "fl. early sixth century",
+    "location": "Aksum",
+    "lat": 14.12,
+    "lng": 38.72,
+    "region": "Ethiopia",
+    "tradition": "Aksumite king",
+    "summary": "Christian ruler of Aksum whose intervention in Himyar followed persecution of Christians in Najran.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 520,
+    "end": 540,
+    "periods": [
+      [
+        520,
+        540
+      ]
+    ],
+    "keyFacts": [
+      "Tradition associates him with the campaign against Yusuf",
+      "Illustrates relations between Christianity in Arabia and northeast Africa."
+    ],
+    "tags": [
+      "Arabia",
+      "Christian kingdoms",
+      "Ethiopia"
+    ],
+    "sources": [
+      {
+        "id": "meyendorff",
+        "title": "John Meyendorff, Imperial Unity and Christian Divisions: The Church 450–680 AD (St Vladimir’s Seminary Press, 1989).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "brock",
+        "title": "Sebastian P. Brock et al. (eds.), Gorgias Encyclopedic Dictionary of the Syriac Heritage (2011).",
+        "url": null,
+        "kind": "further reading"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/kaleb-aksum.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaleb.jpg",
+      "commonsFile": "File:Kaleb.jpg",
+      "author": "Classical Numismatic Group",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Kaleb of Aksum — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
     "id": "martyrs-najran",
     "type": "martyr",
     "name": "Martyrs of Najran",
@@ -9161,7 +9552,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/martyrs-najran.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arethas_(al-Haarith)_and_over_4,000_with_him_(Menologion_of_Basil_II).jpg",
+      "commonsFile": "File:Arethas (al-Haarith) and over 4,000 with him (Menologion of Basil II).jpg",
+      "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Martyrs of Najran — Later manuscript depiction of Arethas and the martyrs of Najran; the artist's traditional numbering is not a verified historical count.",
+      "caption": "Later manuscript depiction of Arethas and the martyrs of Najran; the artist's traditional numbering is not a verified historical count.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-justinian-i",
@@ -9750,7 +10151,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/radegund.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Notre-Dame_20111209_Radegund.jpg",
+      "commonsFile": "File:Bayeux Notre-Dame 20111209 Radegund.jpg",
+      "author": "LeCardinal",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": "Radegund of Poitiers — Nineteenth-century stained glass illustrating the life of Radegund, at Bayeux Cathedral.",
+      "caption": "Nineteenth-century stained glass illustrating the life of Radegund, at Bayeux Cathedral.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "eutychius-constantinople",
@@ -9882,7 +10293,7 @@
       "license": "Public domain",
       "licenseUrl": "",
       "alt": "Second Council of Constantinople — Later depiction of the fifth ecumenical council.",
-      "caption": "Later depiction of the fifth ecumenical council.",
+      "caption": "Fresco by Dionisius, dated 1502, Ferapontov Monastery, depicting the fifth ecumenical council.",
       "imageStatus": "curated-file"
     }
   },
@@ -9927,7 +10338,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/columba-iona.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%B0%D0%BC%D0%B1%D0%B0_%D0%90%D0%B9%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_(%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0).jpg",
+      "commonsFile": "File:Коламба Айонский (икона).jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Columba of Iona — Later icon of Columba of Iona.",
+      "caption": "Later icon of Columba of Iona.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-justin-ii",
@@ -10237,7 +10658,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-toledo-589.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:III_Concilio_de_Toledo_(Jos%C3%A9_Mart%C3%AD_y_Mons%C3%B3).jpg",
+      "commonsFile": "File:III Concilio de Toledo (José Martí y Monsó).jpg",
+      "author": "José Martí y Monsó",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Third Council of Toledo — Nineteenth-century historical painting of the Third Council of Toledo by José Martí y Monsó.",
+      "caption": "Nineteenth-century historical painting of the Third Council of Toledo by José Martí y Monsó.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "babai-great",
@@ -11073,12 +11504,124 @@
     "provenance": "expanded",
     "image": {
       "localPath": "/images/people/sophronius-jerusalem.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sophronius_of_Jerusalem,_Menologion_of_Basil_II.png",
-      "commonsFile": "File:Sophronius of Jerusalem, Menologion of Basil II.png",
-      "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[2]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian_Icon_of_Saint_Sophronios_of_Jerusalem.jpg",
+      "commonsFile": "File:Russian Icon of Saint Sophronios of Jerusalem.jpg",
+      "author": "Unknown authorUnknown author",
       "license": "Public domain",
       "licenseUrl": "",
-      "alt": "Sophronius of Jerusalem — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "alt": "Sophronius of Jerusalem — Later Russian icon of Sophronius.",
+      "caption": "Later Russian icon of Sophronius.",
+      "imageStatus": "curated-file"
+    }
+  },
+  {
+    "id": "aidan-lindisfarne",
+    "type": "father",
+    "name": "Aidan of Lindisfarne",
+    "dates": "d. 651",
+    "location": "Lindisfarne",
+    "lat": 55.68,
+    "lng": -1.8,
+    "region": "Northumbria",
+    "tradition": "Irish / Latin",
+    "summary": "Irish monk sent from Iona to Northumbria and founder of the episcopal-monastic centre at Lindisfarne.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 635,
+    "end": 651,
+    "periods": [
+      [
+        635,
+        651
+      ]
+    ],
+    "keyFacts": [
+      "Worked under King Oswald",
+      "Bede describes his pastoral charity and missionary work."
+    ],
+    "tags": [
+      "Britain",
+      "Mission",
+      "Monasticism"
+    ],
+    "sources": [
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/aidan-lindisfarne.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Aidan.jpg",
+      "commonsFile": "File:Saint Aidan.jpg",
+      "author": "Randy OHC",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "Aidan of Lindisfarne — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
+    "id": "audoin-rouen",
+    "type": "father",
+    "name": "Audoin (Dado) of Rouen",
+    "dates": "c. 609–684",
+    "location": "Rouen",
+    "lat": 49.44,
+    "lng": 1.1,
+    "region": "Gaul",
+    "tradition": "Latin / Frankish",
+    "summary": "Merovingian bishop and associate of Eligius whose name is transmitted as author of the Life of Eligius.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 641,
+    "end": 684,
+    "periods": [
+      [
+        641,
+        684
+      ]
+    ],
+    "keyFacts": [
+      "Held the see of Rouen",
+      "The Vita presents Eligius as a model of pastoral holiness and ascetic charity."
+    ],
+    "tags": [
+      "Bishops",
+      "Gaul",
+      "Hagiography"
+    ],
+    "sources": [
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "eligius",
+        "title": "Vita S. Eligii, attributed to Dado of Rouen, translated by Jo Ann McNamara (Fordham).",
+        "url": "https://sourcebooks.web.fordham.edu/basis/eligius.asp",
+        "kind": "primary"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/audoin-rouen.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ouen_%C3%A9v%C3%AAque_Rouen.JPG",
+      "commonsFile": "File:Ouen évêque Rouen.JPG",
+      "author": "Giogo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "Audoin (Dado) of Rouen — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "imageStatus": "entity-linked"
     }
@@ -11140,7 +11683,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-constans-ii.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constans_II_tremissis_81089.jpg",
+      "commonsFile": "File:Constans II tremissis 81089.jpg",
+      "author": "CNG",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Constans II — Coin issued under Constans II.",
+      "caption": "Coin issued under Constans II.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-constantine-iii",
@@ -11188,6 +11741,65 @@
     ],
     "provenance": "expanded",
     "image": null
+  },
+  {
+    "id": "eligius-noyon",
+    "type": "father",
+    "name": "Eligius of Noyon",
+    "dates": "c. 588–660",
+    "location": "Noyon",
+    "lat": 49.58,
+    "lng": 3,
+    "region": "Gaul",
+    "tradition": "Latin / Frankish",
+    "summary": "Goldsmith, royal official and bishop of Noyon and Tournai during the Merovingian period.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 641,
+    "end": 660,
+    "periods": [
+      [
+        641,
+        660
+      ]
+    ],
+    "keyFacts": [
+      "His Life is attributed to Dado (Audoin) of Rouen",
+      "Its accounts of pastoral practice, religious foundations and craftsmanship are valuable for Merovingian Christianity."
+    ],
+    "tags": [
+      "Gaul",
+      "Hagiography",
+      "Mission"
+    ],
+    "sources": [
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "eligius",
+        "title": "Vita S. Eligii, attributed to Dado of Rouen, translated by Jo Ann McNamara (Fordham).",
+        "url": "https://sourcebooks.web.fordham.edu/basis/eligius.asp",
+        "kind": "primary"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/eligius-noyon.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Heilige_Eligius_zwickt_dem_Teufel_in_die_Nase_(Kathedrale_von_Auxerre).jpg",
+      "commonsFile": "File:Der Heilige Eligius zwickt dem Teufel in die Nase (Kathedrale von Auxerre).jpg",
+      "author": "Rolf Kranz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Eligius of Noyon — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "emperor-heraklonas",
@@ -11396,6 +12008,49 @@
     }
   },
   {
+    "id": "balthild",
+    "type": "father",
+    "name": "Balthild",
+    "dates": "c. 626–680",
+    "location": "Chelles",
+    "lat": 48.88,
+    "lng": 2.59,
+    "region": "Gaul",
+    "tradition": "Frankish / Latin",
+    "summary": "Frankish queen and regent, remembered for religious patronage and later monastic life at Chelles.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 650,
+    "end": 680,
+    "periods": [
+      [
+        650,
+        680
+      ]
+    ],
+    "keyFacts": [
+      "Associated with support for religious houses",
+      "Her hagiography is a source for the role of queens and women in the Merovingian Church."
+    ],
+    "tags": [
+      "Gaul",
+      "Monasticism",
+      "Women"
+    ],
+    "sources": [
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      }
+    ],
+    "provenance": "expanded",
+    "image": null
+  },
+  {
     "id": "hilda-whitby",
     "type": "father",
     "name": "Hilda of Whitby",
@@ -11501,7 +12156,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/isaac-nineveh.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isaac_of_Nineveh.jpg",
+      "commonsFile": "File:Isaac of Nineveh.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Isaac of Nineveh — Later religious depiction of Isaac of Nineveh.",
+      "caption": "Later religious depiction of Isaac of Nineveh.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "council-whitby-664",
@@ -11550,7 +12215,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/council-whitby-664.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Council_of_Whitby_-_William_Henry_Margetson.jpg",
+      "commonsFile": "File:The Council of Whitby - William Henry Margetson.jpg",
+      "author": "William Henry Margetson",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Synod of Whitby — Later historical illustration of the Synod of Whitby by William Henry Margetson.",
+      "caption": "Later historical illustration of the Synod of Whitby by William Henry Margetson.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-constantine-iv",
@@ -11603,7 +12278,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-constantine-iv.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_concession_of_privileges_mosaic.jpg",
+      "commonsFile": "File:The concession of privileges mosaic.jpg",
+      "author": "Unknown Byzantine artist",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Constantine IV — Seventh-century mosaic of imperial privileges at Sant’Apollinare in Classe, Ravenna, identified with Constantine IV and his court.",
+      "caption": "Seventh-century mosaic of imperial privileges at Sant’Apollinare in Classe, Ravenna, identified with Constantine IV and his court.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "theodore-canterbury",
@@ -11713,6 +12398,65 @@
       "license": "Public domain",
       "licenseUrl": "",
       "alt": "Pope Agatho — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
+    "id": "adomnan",
+    "type": "father",
+    "name": "Adomnán of Iona",
+    "dates": "c. 624–704",
+    "location": "Iona",
+    "lat": 56.334,
+    "lng": -6.393,
+    "region": "Britain",
+    "tradition": "Irish / Latin",
+    "summary": "Abbot of Iona and author of the Life of Columba.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 679,
+    "end": 704,
+    "periods": [
+      [
+        679,
+        704
+      ]
+    ],
+    "keyFacts": [
+      "His hagiography preserves traditions concerning the founder of Iona",
+      "Associated with Cáin Adomnáin, the Law of the Innocents (697)."
+    ],
+    "tags": [
+      "Hagiography",
+      "Law",
+      "Monasticism"
+    ],
+    "sources": [
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "adamnan",
+        "title": "Adomnán of Iona, Life of Columba, CELT edition.",
+        "url": "https://celt.ucc.ie/published/L201040.html",
+        "kind": "primary"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/adomnan.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphoe_Cathedral_Church_of_St._Eunan_Choir_Window_W02_Saint_Eunan_II_2016_09_02.jpg",
+      "commonsFile": "File:Raphoe Cathedral Church of St. Eunan Choir Window W02 Saint Eunan II 2016 09 02.jpg",
+      "author": "Andreas F. Borchert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "Adomnán of Iona — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "imageStatus": "entity-linked"
     }
@@ -11985,6 +12729,65 @@
       "license": "Public domain",
       "licenseUrl": "",
       "alt": "Andrew of Crete — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
+    "id": "willibrord",
+    "type": "father",
+    "name": "Willibrord",
+    "dates": "c. 658–739",
+    "location": "Echternach",
+    "lat": 49.812,
+    "lng": 6.42,
+    "region": "Francia",
+    "tradition": "Latin",
+    "summary": "Anglo-Saxon missionary bishop active in Frisia and founder of the monastery at Echternach.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 690,
+    "end": 739,
+    "periods": [
+      [
+        690,
+        739
+      ]
+    ],
+    "keyFacts": [
+      "Received episcopal consecration from Sergius I",
+      "His later Life was written by Alcuin."
+    ],
+    "tags": [
+      "Frisia",
+      "Mission",
+      "Monasticism"
+    ],
+    "sources": [
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "willibrord",
+        "title": "Alcuin, Life of Willibrord, English translation (Fordham).",
+        "url": "https://sourcebooks.web.fordham.edu/basis/Alcuin-willbrord.asp",
+        "kind": "primary"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/willibrord.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willibrord_(Paris,_BN_Lat._10510).jpg",
+      "commonsFile": "File:Willibrord (Paris, BN Lat. 10510).jpg",
+      "author": "10. century monk",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Willibrord — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
       "imageStatus": "entity-linked"
     }
@@ -12539,7 +13342,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/boniface.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg",
+      "commonsFile": "File:St Boniface - Baptising-Martyrdom - Sacramentary of Fulda - 11Century.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Boniface — Eleventh-century Fulda sacramentary miniature, depicting Boniface baptizing and his martyrdom.",
+      "caption": "Eleventh-century Fulda sacramentary miniature, depicting Boniface baptizing and his martyrdom.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-leo-iii",
@@ -12955,7 +13768,135 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/martyr-boniface-754.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Boniface_-_Baptising-Martyrdom_-_Sacramentary_of_Fulda_-_11Century.jpg",
+      "commonsFile": "File:St Boniface - Baptising-Martyrdom - Sacramentary of Fulda - 11Century.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Martyrdom of Boniface at Dokkum — Eleventh-century Fulda sacramentary miniature of Boniface's mission and martyrdom.",
+      "caption": "Eleventh-century Fulda sacramentary miniature of Boniface's mission and martyrdom.",
+      "imageStatus": "curated-file"
+    }
+  },
+  {
+    "id": "stephen-younger",
+    "type": "martyr",
+    "name": "Stephen the Younger",
+    "dates": "715–765 (traditional dates)",
+    "location": "Constantinople / Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "region": "Thrace",
+    "tradition": "Greek",
+    "summary": "Iconophile monk whose death under Constantine V became a central theme of Byzantine iconophile memory.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": true,
+    "martyrNote": null,
+    "start": 765,
+    "end": 765,
+    "periods": [
+      [
+        765,
+        765
+      ]
+    ],
+    "keyFacts": [
+      "His later Life is a major, partisan source for the first period of iconoclasm",
+      "Exact dating and details require care."
+    ],
+    "tags": [
+      "Iconoclasm",
+      "Icons",
+      "Martyrdom"
+    ],
+    "sources": [
+      {
+        "id": "louth",
+        "title": "Andrew Louth, Greek East and Latin West: The Church AD 681–1071 (St Vladimir’s Seminary Press, 2007).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "icon",
+        "title": "Metropolitan Museum of Art, Age of Transition: Byzantine Culture in the Islamic World (2015), discussion of Iconoclasm.",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Age_of_Transition_Byzantine_Culture_in_the_Islamic_World.pdf#page=100",
+        "kind": "reference"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/stephen-younger.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(nave,_south_west_bay)_-_S.Stephen_the_Younger.jpg",
+      "commonsFile": "File:Hosios Loukas (nave, south west bay) - S.Stephen the Younger.jpg",
+      "author": "AnonymousUnknown author",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Stephen the Younger — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
+  },
+  {
+    "id": "alcuin-york",
+    "type": "father",
+    "name": "Alcuin of York",
+    "dates": "c. 735–804",
+    "location": "York",
+    "lat": 53.96,
+    "lng": -1.08,
+    "region": "Northumbria",
+    "tradition": "Latin",
+    "summary": "Scholar of York who later became a leading educational figure at Charlemagne's court.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 766,
+    "end": 804,
+    "periods": [
+      [
+        766,
+        804
+      ]
+    ],
+    "keyFacts": [
+      "Taught at York before 787",
+      "His later theological and literary career is beyond the map cutoff."
+    ],
+    "tags": [
+      "Education",
+      "Exegesis",
+      "Frankish Church"
+    ],
+    "sources": [
+      {
+        "id": "brown",
+        "title": "Peter Brown, The Rise of Western Christendom, 3rd ed. (Wiley-Blackwell, 2013).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "willibrord",
+        "title": "Alcuin, Life of Willibrord, English translation (Fordham).",
+        "url": "https://sourcebooks.web.fordham.edu/basis/Alcuin-willbrord.asp",
+        "kind": "primary"
+      }
+    ],
+    "provenance": "expanded",
+    "image": {
+      "localPath": "/images/people/alcuin-york.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raban-Maur_Alcuin_Otgar.jpg",
+      "commonsFile": "File:Raban-Maur Alcuin Otgar.jpg",
+      "author": "Fulda",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "alt": "Alcuin of York — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "hadrian-i",
@@ -13081,7 +14022,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-leo-iv.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leo_iv_constantine_vi_coin.jpg",
+      "commonsFile": "File:Leo iv constantine vi coin.jpg",
+      "author": "User:Cplakidas (uploader)",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Leo IV — Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "caption": "Image linked to the corresponding Wikimedia entity; identity not individually reviewed.",
+      "imageStatus": "entity-linked"
+    }
   },
   {
     "id": "emperor-constantine-vi",
@@ -13141,7 +14092,17 @@
       }
     ],
     "provenance": "expanded",
-    "image": null
+    "image": {
+      "localPath": "/images/people/emperor-constantine-vi.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solidus_of_Constantine_VI.png",
+      "commonsFile": "File:Solidus of Constantine VI.png",
+      "author": "CNG Coins",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt": "Constantine VI — Gold coin of Constantine VI.",
+      "caption": "Gold coin of Constantine VI.",
+      "imageStatus": "curated-file"
+    }
   },
   {
     "id": "emperor-irene",
@@ -13212,6 +14173,55 @@
       "caption": "Coin of Irene during her later co-rule, dated 792–797 (after the map cutoff).",
       "imageStatus": "curated-file"
     }
+  },
+  {
+    "id": "timothy-i",
+    "type": "father",
+    "name": "Timothy I of Seleucia-Ctesiphon",
+    "dates": "c. 727–823",
+    "location": "Baghdad",
+    "lat": 33.315,
+    "lng": 44.366,
+    "region": "Mesopotamia",
+    "tradition": "Church of the East / Syriac",
+    "summary": "Catholicos of the Church of the East from 780, associated with the Abbasid capital at Baghdad.",
+    "councilLevel": null,
+    "councilNumber": null,
+    "isMartyr": false,
+    "martyrNote": null,
+    "start": 780,
+    "end": 823,
+    "periods": [
+      [
+        780,
+        823
+      ]
+    ],
+    "keyFacts": [
+      "His correspondence illuminates the Church of the East's extensive networks",
+      "His long patriarchate continued well after 787."
+    ],
+    "tags": [
+      "Ecclesiology",
+      "Islamic rule",
+      "Syriac"
+    ],
+    "sources": [
+      {
+        "id": "louth",
+        "title": "Andrew Louth, Greek East and Latin West: The Church AD 681–1071 (St Vladimir’s Seminary Press, 2007).",
+        "url": null,
+        "kind": "further reading"
+      },
+      {
+        "id": "brock",
+        "title": "Sebastian P. Brock et al. (eds.), Gorgias Encyclopedic Dictionary of the Syriac Heritage (2011).",
+        "url": null,
+        "kind": "further reading"
+      }
+    ],
+    "provenance": "expanded",
+    "image": null
   },
   {
     "id": "tarasius-constantinople",
@@ -13349,13 +14359,13 @@
     "provenance": "expanded",
     "image": {
       "localPath": "/images/people/nicaea-787.webp",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constantine_VIcouncil.png",
-      "commonsFile": "File:Constantine VIcouncil.png",
-      "author": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with Georgios, Michael the Younger, Michael of Blachernae, Symeon, Symeon of Blachernae, Menas, and Nestor (Online on Vatican site)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seventh_ecumenical_council_(Icon)_big.JPG",
+      "commonsFile": "File:Seventh ecumenical council (Icon) big.JPG",
+      "author": "Симон Ушаков (?)",
       "license": "Public domain",
       "licenseUrl": "",
-      "alt": "Second Council of Nicaea — Menologion of Basil II, fol. 108, later miniature of the seventh ecumenical council.",
-      "caption": "Menologion of Basil II, fol. 108, later miniature of the seventh ecumenical council.",
+      "alt": "Second Council of Nicaea — Later icon of the Seventh Ecumenical Council, associated with the Novodevichy Convent; photographed in a museum.",
+      "caption": "Later icon of the Seventh Ecumenical Council, associated with the Novodevichy Convent; photographed in a museum.",
       "imageStatus": "curated-file"
     }
   }

@@ -1,11 +1,11 @@
 {
-  "candidateCount": 91,
-  "added": 79,
+  "candidateCount": 43,
+  "added": 109,
   "failures": [
     {
       "id": "emperor-leo-i",
       "file": "Leo I Louvre Ma1012 n2.jpg",
-      "error": "License requires review: CC BY 2.5"
+      "error": "Attribution author unavailable"
     },
     {
       "id": "emperor-zeno",
@@ -28,13 +28,8 @@
       "error": "Attribution author unavailable"
     },
     {
-      "id": "emperor-constans-ii",
-      "file": "Hexagram-Constans II and Constantine IV-sb0995.jpg",
-      "error": "Attribution author unavailable"
-    },
-    {
-      "id": "emperor-constantine-iv",
-      "file": "Constantine IV.jpeg",
+      "id": "emperor-heraklonas",
+      "file": "Solidus-Heraclius-sb0764.jpg",
       "error": "Attribution author unavailable"
     },
     {
@@ -43,19 +38,14 @@
       "error": "Attribution author unavailable"
     },
     {
-      "id": "emperor-leo-iv",
-      "file": "Leo iv constantine vi coin.jpg",
-      "error": "License requires review: CC BY-SA 2.5"
-    },
-    {
-      "id": "emperor-constantine-vi",
-      "file": "Leo iv constantine vi coin.jpg",
-      "error": "License requires review: CC BY-SA 2.5"
+      "id": "emperor-philippikos",
+      "file": "Solidus-Philippicus-sb1447.3.jpg",
+      "error": "Attribution author unavailable"
     },
     {
       "id": "emperor-theodosius-ii",
       "file": "Theodosius II Louvre Ma1036.jpg",
-      "error": "License requires review: CC BY 2.5"
+      "error": "Attribution author unavailable"
     },
     {
       "id": "emperor-marcian",
