@@ -34,3 +34,9 @@ SELECT c.name, c.tradition, c.location
 FROM catalogue c JOIN active_periods p ON p.record_id=c.id
 WHERE 680 BETWEEN p.start_year AND p.end_year;
 ```
+
+## Production deployment from GitHub Actions
+
+The cloud workflow sources licensed subject-specific images and explicitly labelled contextual illustrations, preserves credits, and requires an image for every catalogue record. See `data/image-coverage-report.json` for the image-quality audit.
+
+To deploy to the existing `earlychurchmap.ashbyapps.com` Cloudflare Pages project, configure repository Actions secrets `CLOUDFLARE_API_TOKEN` (account-level Cloudflare Pages Edit permission) and `CLOUDFLARE_ACCOUNT_ID`, then run **Build catalogue and map in cloud**. The deployment script matches the exact existing custom domain, uses its production branch, and checks the newly served build manifest. It refuses to create or deploy to an unrelated project. No credentials or assets need to be stored on a personal computer.

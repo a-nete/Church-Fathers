@@ -12,7 +12,11 @@ assert.deepEqual(councils.map(r=>[r.councilNumber,r.start,r.end]),[[1,325,325],[
 assert.equal(new Set(records.map(r=>r.id)).size,records.length);
 for(const r of legacy) assert.ok(records.some(x=>x.id===r.id),"Missing legacy "+r.id);
 for(const r of records.filter(r=>r.provenance==="expanded")) assert.ok(r.sources.length,"Missing sources for "+r.id);
-for(const r of records.filter(r=>r.image)) assert.ok(fs.existsSync("public"+r.image.localPath),"Missing image: "+r.id);
+for(const r of records){
+ assert.ok(r.image&&r.image.license&&r.image.sourceUrl,"Missing licensed image for "+r.id);
+ assert.ok(fs.existsSync("public"+r.image.localPath),"Missing image: "+r.id);
+}
+assert.equal(db.prepare("SELECT count(*) n FROM images").get().n,records.length);
 assert.equal(db.prepare("SELECT count(*) n FROM records").get().n,records.length);
 const zeno=records.find(r=>r.id==="emperor-zeno");
 assert.equal(zeno.periods.length,2);

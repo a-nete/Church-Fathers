@@ -20,7 +20,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Source licensed historical images
-        run: npm run images:fetch
+        run: node scripts/completeImages.mjs
       - run: npm run build
       - run: npm test
       - name: Test map interactions in Chromium
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/early-church.sqlite data/commons-images.json data/image-fetch-report.json src/data/catalogue.json public/images/people/
+          git add data/early-church.sqlite data/commons-images.json data/image-fetch-report.json data/image-coverage-report.json src/data/catalogue.json public/images/people/
           if ! git diff --cached --quiet; then
             git commit -m 'Generate historical catalogue and licensed image assets [skip ci]'
             git push origin HEAD:main
@@ -46,5 +46,16 @@ jobs:
             dist/
             data/early-church.sqlite
             data/image-fetch-report.json
+            data/image-coverage-report.json
             map-desktop.png
             map-mobile.png
+      - name: Deploy verified build to the existing Cloudflare production project
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Cloudflare credentials not configured; verified build remains in GitHub. Configure both repository Actions secrets and run this workflow again."
+          else
+            node scripts/deployCloudflare.mjs
+          fi

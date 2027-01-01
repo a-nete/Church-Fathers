@@ -1,0 +1,811 @@
+{
+  "contexts": {
+    "cerinthus": {
+      "title": "Ephesus",
+      "related": [
+        "irenaeus-lyons"
+      ]
+    },
+    "hermas-rome": {
+      "title": "Catacomb of Priscilla",
+      "related": [
+        "clement-rome"
+      ]
+    },
+    "basilides": {
+      "title": "Alexandria",
+      "related": [
+        "clement-alexandria"
+      ]
+    },
+    "carpocrates": {
+      "title": "Catacombs of Kom El Shoqafa",
+      "related": [
+        "clement-alexandria"
+      ]
+    },
+    "cerdo": {
+      "title": "Catacombs of Rome",
+      "related": [
+        "marcion-sinope"
+      ]
+    },
+    "valentinus": {
+      "title": "Nag Hammadi library",
+      "related": [
+        "clement-alexandria"
+      ]
+    },
+    "hegesippus": {
+      "title": "Jerusalem",
+      "related": [
+        "irenaeus-lyons"
+      ]
+    },
+    "tatian": {
+      "title": "Diatessaron",
+      "related": [
+        "justin-martyr"
+      ]
+    },
+    "montanus": {
+      "title": "Phrygia",
+      "related": [
+        "tertullian"
+      ]
+    },
+    "martyrs-lyon-177": {
+      "title": "Amphitheatre of the Three Gauls",
+      "related": [
+        "irenaeus-lyons"
+      ]
+    },
+    "bardaisan-edessa": {
+      "title": "Urfa Castle",
+      "related": [
+        "ephrem"
+      ]
+    },
+    "apollonius-rome": {
+      "title": "Catacombs of Rome",
+      "related": [
+        "tertullian"
+      ]
+    },
+    "noetus-smyrna": {
+      "title": "Agora of Smyrna",
+      "related": [
+        "hippolytus-rome"
+      ]
+    },
+    "theodotus-byzantium": {
+      "title": "Catacomb of Priscilla",
+      "related": [
+        "hippolytus-rome"
+      ]
+    },
+    "minucius-felix": {
+      "title": "Ostia Antica",
+      "related": [
+        "tertullian"
+      ]
+    },
+    "praxeas": {
+      "title": "Carthage",
+      "related": [
+        "tertullian"
+      ]
+    },
+    "julius-africanus": {
+      "title": "Emmaus Nicopolis",
+      "related": [
+        "eusebius-caesarea"
+      ]
+    },
+    "council-iconium-235": {
+      "title": "Konya",
+      "related": [
+        "firmilian-caesarea",
+        "cyprian"
+      ]
+    },
+    "firmilian-caesarea": {
+      "title": "Kayseri",
+      "related": [
+        "cyprian"
+      ]
+    },
+    "novatian": {
+      "title": "Catacomb of Callixtus",
+      "related": [
+        "cyprian"
+      ]
+    },
+    "mani": {
+      "title": "Manichaeism",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-carthage-251": {
+      "title": "Carthage",
+      "related": [
+        "cyprian"
+      ]
+    },
+    "council-carthage-256": {
+      "title": "Baths of Antoninus",
+      "related": [
+        "cyprian"
+      ]
+    },
+    "council-antioch-268": {
+      "title": "Church of Saint Peter",
+      "related": [
+        "paul-samosata"
+      ]
+    },
+    "maximilian-tebessa": {
+      "title": "Arch of Caracalla (Tébessa)",
+      "related": [
+        "scillitan-martyrs"
+      ]
+    },
+    "arnobius-sicca": {
+      "title": "El Kef",
+      "related": [
+        "lactantius"
+      ]
+    },
+    "council-elvira-306": {
+      "title": "Granada",
+      "related": [
+        "emperor-diocletian"
+      ]
+    },
+    "crispina-thagora": {
+      "title": "Tébessa",
+      "related": [
+        "scillitan-martyrs"
+      ]
+    },
+    "abitinian-martyrs": {
+      "title": "Carthage",
+      "related": [
+        "perpetua-felicity"
+      ]
+    },
+    "phileas-thmuis": {
+      "title": "Thmuis",
+      "related": [
+        "peter-alexandria"
+      ]
+    },
+    "pamphilus-caesarea": {
+      "title": "Caesarea Maritima",
+      "related": [
+        "eusebius-caesarea"
+      ]
+    },
+    "council-rome-313": {
+      "title": "Arch of Constantine",
+      "related": [
+        "emperor-constantine"
+      ]
+    },
+    "council-ancyra-314": {
+      "title": "Temple of Augustus and Rome",
+      "related": [
+        "emperor-licinius"
+      ]
+    },
+    "council-arles-314": {
+      "title": "Arles Amphitheatre",
+      "related": [
+        "emperor-constantine"
+      ]
+    },
+    "council-neocaesarea-315": {
+      "title": "Niksar",
+      "related": [
+        "gregory-thaumaturgus"
+      ]
+    },
+    "amoun-nitria": {
+      "title": "Nitria (monastic site)",
+      "related": [
+        "antony-great"
+      ]
+    },
+    "asterius-sophist": {
+      "title": "Cappadocia",
+      "related": [
+        "arius"
+      ]
+    },
+    "nicaea": {
+      "title": "İznik",
+      "related": [
+        "emperor-constantine"
+      ]
+    },
+    "marcellus-ancyra": {
+      "title": "Temple of Augustus and Rome",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "council-tyre-335": {
+      "title": "Tyre, Lebanon",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "council-gangra-340": {
+      "title": "Çankırı",
+      "related": [
+        "basil"
+      ]
+    },
+    "council-rome-341": {
+      "title": "Old St. Peter's Basilica",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "photinus-sirmium": {
+      "title": "Sirmium",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "council-antioch-341": {
+      "title": "Antioch",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "macedonius-constantinople": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "council-philippopolis-343": {
+      "title": "Ancient theatre of Philippopolis",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "council-serdica-343": {
+      "title": "Church of Saint George, Sofia",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "marius-victorinus": {
+      "title": "Roman Forum",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-sirmium-351": {
+      "title": "Sirmium",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "council-milan-355": {
+      "title": "Basilica of San Lorenzo, Milan",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "council-sirmium-357": {
+      "title": "Sirmium",
+      "related": [
+        "hilary-poitiers"
+      ]
+    },
+    "eudoxius-antioch": {
+      "title": "Antioch",
+      "related": [
+        "eunomius-cyzicus"
+      ]
+    },
+    "council-ancyra-358": {
+      "title": "Temple of Augustus and Rome",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "council-ariminum-359": {
+      "title": "Arch of Augustus (Rimini)",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "council-seleucia-359": {
+      "title": "Silifke",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "apollinaris-laodicea": {
+      "title": "Laodicea on the Lycus",
+      "related": [
+        "cyril-alexandria"
+      ]
+    },
+    "council-constantinople-360": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "diodore-tarsus": {
+      "title": "Tarsus, Mersin",
+      "related": [
+        "john-chrysostom"
+      ]
+    },
+    "optatus-milevis": {
+      "title": "Mila, Algeria",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-alexandria-362": {
+      "title": "Alexandria",
+      "related": [
+        "athanasius"
+      ]
+    },
+    "council-laodicea-363-381": {
+      "title": "Laodicea on the Lycus",
+      "related": [
+        "basil"
+      ]
+    },
+    "council-lampsacus-364": {
+      "title": "Lapseki",
+      "related": [
+        "emperor-constantius-ii"
+      ]
+    },
+    "priscillian-avila": {
+      "title": "Porta Nigra",
+      "related": [
+        "ambrose"
+      ]
+    },
+    "sabas-goth": {
+      "title": "Buzău River",
+      "related": [
+        "basil"
+      ]
+    },
+    "council-saragossa-380": {
+      "title": "Roman theatre of Zaragoza",
+      "related": [
+        "priscillian-avila",
+        "ambrose"
+      ]
+    },
+    "sarah-desert": {
+      "title": "Wadi El Natrun",
+      "related": [
+        "syncletica-alexandria"
+      ]
+    },
+    "council-aquileia-381": {
+      "title": "Basilica di Santa Maria Assunta, Aquileia",
+      "related": [
+        "ambrose"
+      ]
+    },
+    "constantinople-381": {
+      "title": "Hagia Irene",
+      "related": [
+        "gregory-nazianzus"
+      ]
+    },
+    "council-side-383-390": {
+      "title": "Side, Turkey",
+      "related": [
+        "emperor-theodosius-i"
+      ]
+    },
+    "council-bordeaux-384": {
+      "title": "Palais Gallien",
+      "related": [
+        "ambrose"
+      ]
+    },
+    "theodore-mopsuestia": {
+      "title": "Misis",
+      "related": [
+        "john-chrysostom"
+      ]
+    },
+    "council-hippo-393": {
+      "title": "Hippo Regius",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-carthage-397": {
+      "title": "Basilica of Saint Cyprian",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-toledo-400": {
+      "title": "Toledo, Spain",
+      "related": [
+        "emperor-theodosius-i"
+      ]
+    },
+    "emperor-theodosius-ii": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "pulcheria"
+      ]
+    },
+    "synod-oak-403": {
+      "title": "Kadıköy",
+      "related": [
+        "john-chrysostom"
+      ]
+    },
+    "council-diospolis-415": {
+      "title": "Lod",
+      "related": [
+        "pelagius"
+      ]
+    },
+    "council-milevis-416": {
+      "title": "Mila, Algeria",
+      "related": [
+        "augustine"
+      ]
+    },
+    "julian-eclanum": {
+      "title": "Aeclanum",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-carthage-418": {
+      "title": "Carthage National Museum",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-carthage-419": {
+      "title": "Carthage",
+      "related": [
+        "augustine"
+      ]
+    },
+    "council-rome-430": {
+      "title": "Basilica of Saint Paul Outside the Walls",
+      "related": [
+        "cyril-alexandria"
+      ]
+    },
+    "ephesus-431": {
+      "title": "Church of Mary",
+      "related": [
+        "cyril-alexandria"
+      ]
+    },
+    "ibas-edessa": {
+      "title": "Urfa Castle",
+      "related": [
+        "theodoret-cyrrhus"
+      ]
+    },
+    "council-constantinople-448": {
+      "title": "Hagia Irene",
+      "related": [
+        "eutyches"
+      ]
+    },
+    "council-ephesus-449": {
+      "title": "Church of Mary",
+      "related": [
+        "dioscorus-alexandria"
+      ]
+    },
+    "emperor-marcian": {
+      "title": "Column of Marcian",
+      "related": [
+        "pulcheria"
+      ]
+    },
+    "narsai": {
+      "title": "Church of Saint Jacob of Nisibis",
+      "related": [
+        "ephrem"
+      ]
+    },
+    "chalcedon-451": {
+      "title": "Kadıköy",
+      "related": [
+        "leo-great"
+      ]
+    },
+    "emperor-leo-i": {
+      "title": "Column of Leo",
+      "related": [
+        "emperor-leo-ii"
+      ]
+    },
+    "timothy-aelurus": {
+      "title": "Alexandria",
+      "related": [
+        "dioscorus-alexandria"
+      ]
+    },
+    "emperor-zeno": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-leo-ii"
+      ]
+    },
+    "emperor-basiliscus": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-leo-ii"
+      ]
+    },
+    "council-rome-484": {
+      "title": "Santa Maria Maggiore",
+      "related": [
+        "acacius-constantinople"
+      ]
+    },
+    "council-dvin-506": {
+      "title": "Dvin (ancient city)",
+      "related": [
+        "emperor-anastasius-i"
+      ]
+    },
+    "council-orleans-511": {
+      "title": "Orléans Cathedral",
+      "related": [
+        "caesarius-arles"
+      ]
+    },
+    "emperor-justin-i": {
+      "title": "Hagia Irene",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "barsanuphius-gaza": {
+      "title": "Monastery of Saint Hilarion",
+      "related": [
+        "dorotheus-gaza"
+      ]
+    },
+    "council-orange-529": {
+      "title": "Roman Theatre of Orange",
+      "related": [
+        "caesarius-arles"
+      ]
+    },
+    "leontius-byzantium": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "council-constantinople-536": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "john-ephesus": {
+      "title": "Ephesus",
+      "related": [
+        "emperor-justinian-i"
+      ]
+    },
+    "jacob-baradaeus": {
+      "title": "Urfa Castle",
+      "related": [
+        "severus-antioch"
+      ]
+    },
+    "emperor-maurice": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-phocas"
+      ]
+    },
+    "babai-great": {
+      "title": "Church of Saint Jacob of Nisibis",
+      "related": [
+        "isaac-nineveh"
+      ]
+    },
+    "sergius-constantinople": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-heraclius"
+      ]
+    },
+    "cyrus-alexandria": {
+      "title": "Alexandria",
+      "related": [
+        "sophronius-jerusalem"
+      ]
+    },
+    "council-toledo-633": {
+      "title": "Museum of Councils and Visigothic Culture",
+      "related": [
+        "isidore-seville"
+      ]
+    },
+    "emperor-constantine-iii": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-heraclius"
+      ]
+    },
+    "emperor-heraklonas": {
+      "title": "Hagia Irene",
+      "related": [
+        "emperor-heraclius"
+      ]
+    },
+    "ishoyahb-iii": {
+      "title": "Taq Kasra",
+      "related": [
+        "isaac-nineveh"
+      ]
+    },
+    "lateran-649": {
+      "title": "Archbasilica of Saint John Lateran",
+      "related": [
+        "martin-i"
+      ]
+    },
+    "balthild": {
+      "title": "Chelles Abbey",
+      "related": [
+        "eligius-noyon"
+      ]
+    },
+    "council-hatfield-680": {
+      "title": "Bede",
+      "related": [
+        "theodore-canterbury",
+        "bede"
+      ]
+    },
+    "jacob-edessa": {
+      "title": "Urfa Castle",
+      "related": [
+        "jacob-serugh"
+      ]
+    },
+    "council-trullo-692": {
+      "title": "Great Palace of Constantinople",
+      "related": [
+        "emperor-justinian-ii"
+      ]
+    },
+    "emperor-leontios": {
+      "title": "Hagia Sophia",
+      "related": [
+        "emperor-justinian-ii"
+      ]
+    },
+    "emperor-tiberius-iii": {
+      "title": "Walls of Constantinople",
+      "related": [
+        "emperor-justinian-ii"
+      ]
+    },
+    "emperor-philippikos": {
+      "title": "Hagia Irene",
+      "related": [
+        "emperor-anastasios-ii"
+      ]
+    },
+    "council-rome-731": {
+      "title": "Old St. Peter's Basilica",
+      "related": [
+        "germanus-constantinople"
+      ]
+    },
+    "council-hieria-754": {
+      "title": "Byzantine Iconoclasm",
+      "related": [
+        "emperor-constantine-v"
+      ]
+    },
+    "timothy-i": {
+      "title": "Baghdad",
+      "related": [
+        "isaac-nineveh"
+      ]
+    }
+  },
+  "explicit": {
+    "nicaea": [
+      "Nicaea icon.jpg",
+      "Later icon traditionally depicting the First Council of Nicaea; the creed held in the icon reflects later reception."
+    ],
+    "constantinople-381": [
+      "Costantinopoli 381.jpg",
+      "Later depiction of the First Council of Constantinople."
+    ],
+    "ephesus-431": [
+      "Christian council of Ephèsus in 431.jpg",
+      "Later artwork commemorating the Council of Ephesus."
+    ],
+    "chalcedon-451": [
+      "Fourth ecumenical council of chalcedon - 1876.jpg",
+      "Nineteenth-century artwork of the Council of Chalcedon."
+    ],
+    "tatian": [
+      "Ephrem's Commentary on the Diatessaron.jpg",
+      "Manuscript of Ephrem's commentary on Tatian's Diatessaron; textual context, not a likeness."
+    ],
+    "mani": [
+      "Mani, the prophet.jpg",
+      "Traditional depiction of Mani, not a contemporary likeness."
+    ],
+    "optatus-milevis": [
+      "OPTAT de Schismate DSC06220.jpg",
+      "Edition of Optatus's work on the Donatist schism; textual context."
+    ],
+    "pamphilus-caesarea": [
+      "Porphyrius, Julian, Theodulus at Caesaria (Menologion of Basil II).jpeg",
+      "Byzantine manuscript illumination of Pamphilus's fellow martyrs at Caesarea."
+    ]
+  },
+  "articles": {
+    "hermas-rome": "Hermas (freedman)",
+    "basilides": "Basilides",
+    "carpocrates": "Carpocrates",
+    "cerdo": "Cerdo (gnostic)",
+    "valentinus": "Valentinus (Gnostic)",
+    "hegesippus": "Hegesippus (chronicler)",
+    "montanus": "Montanus (religious leader)",
+    "bardaisan-edessa": "Bardaisan",
+    "apollonius-rome": "Apollonius the Apologist",
+    "noetus-smyrna": "Noetus",
+    "theodotus-byzantium": "Theodotus of Byzantium",
+    "praxeas": "Praxeas",
+    "julius-africanus": "Sextus Julius Africanus",
+    "novatian": "Novatian",
+    "maximilian-tebessa": "Maximilian of Tebessa",
+    "arnobius-sicca": "Arnobius",
+    "crispina-thagora": "Crispina",
+    "abitinian-martyrs": "Martyrs of Abitinae",
+    "phileas-thmuis": "Phileas of Thmuis",
+    "pamphilus-caesarea": "Pamphilus of Caesarea",
+    "amoun-nitria": "Ammon of Egypt",
+    "asterius-sophist": "Asterius the Sophist",
+    "photinus-sirmium": "Photinus",
+    "macedonius-constantinople": "Macedonius I of Constantinople",
+    "eudoxius-antioch": "Eudoxius of Antioch",
+    "diodore-tarsus": "Diodorus of Tarsus",
+    "optatus-milevis": "Optatus",
+    "priscillian-avila": "Priscillian",
+    "sabas-goth": "Sabas the Goth",
+    "sarah-desert": "Sarah of the Desert",
+    "theodore-mopsuestia": "Theodore of Mopsuestia",
+    "emperor-marcian": "Marcian",
+    "narsai": "Narsai",
+    "barsanuphius-gaza": "Barsanuphius",
+    "babai-great": "Babai the Great",
+    "jacob-edessa": "Jacob of Edessa"
+  }
+}
